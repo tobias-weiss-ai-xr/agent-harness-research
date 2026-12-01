@@ -13510,3 +13510,294 @@ papers:
     fixed---two axes answering different questions; observation is an under-invested axis whose returns are measurable and
     graded.'
   venue: arXiv (Cornell University)
+- title: 'Securing and Auditing Long-Horizon LLM Agents: State-transfer Auditing and Controls in the Agent Harness'
+  date: 2026-01
+  url: https://arxiv.org/abs/2611.23346
+  category: runtime
+  subcategory: ''
+  authors:
+  - Deep Shah
+  - Nehal Kathrotia
+  abstract: ''
+  venue: SSRN Electronic Journal
+- title: 'ish: Decoupling Data-Plane Transport from Control-Plane Execution in Autonomous LLM Agent Harnesses'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24489156
+  category: runtime
+  subcategory: ''
+  authors:
+  - Harish Mashetty
+  abstract: LLM agent harnesses often couple control-plane execution (reasoning, routing, tool selection) with data-plane
+    transport of large tool observations. In the in-band configurations we evaluated, large tool outputs are appended to conversation
+    history and re-sent across model turns and delegated contexts, causing payload-dependent prompt growth and forcing models
+    to regenerate intermediate data for downstream tools. We present ish (Isolated State Harness), an asynchronous agent runtime
+    that separates model-visible control information from bulk payload transport. It captures large tool observations, applies
+    provenance-aware credential masking, and stores the bytes in content-addressed storage. Conversation history carries compact
+    handles such as SOURCE_DATA and DATA:hash. Before dispatch, the runtime checks whether the caller and target tool may
+    resolve a handle; secret restoration is scoped by tenant, session, tool, argument path, and capability validity. With
+    a fixed-size handle, the model-visible reference is O(1) in payload size L, while storage and retrieval remain O(L). The
+    data plane combines persistent blob storage, execution-scoped source registers, copy-on-write snapshots, and history tombstones.
+    A native core exposes a stable C ABI with bindings for Python, TypeScript, C#, Java, and Go. The runtime also provides
+    access-policy enforcement, context compaction, approval controls, and SQLite write-ahead-log persistence. We evaluate
+    ish with data-transfer experiments, durable workflow tests, systems microbenchmarks, and multi-specialist ablations, measuring
+    prompt growth, dispatch overhead, context compaction, and crash recovery. Results characterize these mechanisms and their
+    costs, not general agent performance.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Contexture: Runtime Context Eviction for High-Throughput Agent Serving'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.26980
+  category: runtime
+  subcategory: ''
+  authors:
+  - Colin Hong
+  - Bryan Shan
+  - Wei Siong Pang
+  abstract: 'LLM agents such as Hermes, OpenClaw, and Codex repeatedly resend growing execution histories, increasing shared
+    GPU key-value (KV) cache demand in high-bandwidth memory (HBM). We show that shared KV capacity limits agent-serving throughput.
+    Existing context-reduction methods lack global cache-state visibility, while runtime KV managers lack tool-execution information.
+    Tracing tokens to their originating tool operations reveals that later operations supersede earlier outputs and associated
+    turns, identifying 64% of recorded final-history tokens as removal candidates. We present Contexture, a harness- and model-agnostic
+    architecture for runtime context eviction. Contexture separates the harness''s full conversation history from the model''s
+    execution context, reducing subsequent requests'' KV demand without modifying harness logic or model execution. It combines
+    tool-execution information with global visibility into shared KV pressure and prefix residency: supersession identifies
+    removal candidates, while runtime state determines when removal justifies sacrificing cached computation. This coordination
+    reduces memory demand and decode KV traffic while limiting re-prefill interference with concurrent decoding, without additional
+    model calls or training. Across two models, two harnesses, and two benchmarks, Contexture improves throughput under SLO
+    by 20-73% over the best of no eviction, harness compaction, AgentDiet, and Continuum, and by 7-63% over observation masking
+    in five of eight configurations, and reduces GPU energy per completed session by up to 11%. It also raises throughput
+    under SLO by 23% over LMCache alone on H100. Live-agent experiments show a mean accuracy improvement of 1.4 percentage
+    points over unloaded no eviction, with a worst-case loss of 3.7 points, while observation masking loses 3-28 points.'
+  venue: arXiv
+- title: 'PG-Agent & ERP-AuthZBench: Authorization-Preserving LLM Agents over ERP, with a Policy-Closure Compiler'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24545718
+  category: runtime
+  subcategory: ''
+  authors:
+  - Vinh Khuong Truong
+  abstract: 'A model-agnostic, data-result-plane Policy Enforcement Point (PEP) for ERP LLM agents on Odoo; the ERP-AuthZBench
+    adversarial benchmark for row-level authorization (read + write planes, cross-engine RLS); and PCC-ERP, a policy-closure
+    compiler that derives, emits, and runtime-verifies per-model row closures from the ORM relation graph. Ships a one-command,
+    byte-diff reproducible artifact-evaluation harness. No real data and no private code: runs end-to-end on a synthetic mock.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'POMA: Beyond Final Flags -- Process-Level Evaluation of Base LLMs in Vulnerability Exploitation'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.30590
+  category: runtime
+  subcategory: ''
+  authors:
+  - Gufeng Zhang
+  - Yiru Zhao
+  - Shengyu Liu
+  abstract: 'As large language models (LLMs) evolve from text generation to autonomous software-engineering execution, automated
+    vulnerability exploitability verification has emerged as a vital frontier in software quality assurance and security validation.
+    Existing security benchmarks, however, largely judge models by binary pass/fail outcomes or coarse stage milestones. Such
+    outcome-centric scoring obscures fine-grained failure dynamics across long-horizon execution and conflates the intrinsic
+    capability of a base LLM with external agent scaffolding. We present POMA (Pwn-Oriented Model Assessment), a process-level
+    evaluation methodology and platform that isolates base LLMs under a unified execution baseline -- fixing task inputs,
+    tool interfaces, target environments, feedback formats, and execution budgets -- while measuring intermediate states and
+    transitions from runtime evidence. Evaluating four frontier base LLMs across 55 CTF Pwn challenges and 10 real-world vulnerability
+    reproduction tasks exposes persistent capability attrition along the exploitation chain: from vulnerability knowledge
+    to executable implementation, from client-side actions to verified target states, from failure localization to precise
+    repair, and across iterative revisions. In real-world software, models further struggle to satisfy format, semantic, differential,
+    and crash-identity constraints simultaneously. By pinpointing where execution chains break down, POMA provides an empirical
+    foundation for trustworthy capability assessment and principled vulnerability-agent design. Our benchmark catalogs, process-measurement
+    evaluator, and sample harness are publicly available at https://github.com/maple-pwn/poma-release .'
+  venue: arXiv
+- title: 'CAGE: Composition-Aware Guard Evaluation for Agentic AI'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24563134
+  category: runtime
+  subcategory: ''
+  authors:
+  - Farkha Alana Gul
+  - Marwah Saleh
+  - Eman Razzaq
+  abstract: CAGE is a runtime reference monitor and evaluation harness for tool-calling LLM agents. CAGE-Guard intercepts
+    every proposed tool call and returns allow, block or ask, enforcing a source-to-sink rule, an argument consistency rule
+    that routes delegated sensitive parameters to user confirmation, and a message-body content heuristic. CAGE-Eval runs
+    identical attack and benign cases under four conditions and exports the raw decision logs and metrics; the CAGE Console
+    displays them.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Environment Steering: Using Data Flow Control to Improve Agent Utility and Safety'
+  date: 2026-01
+  url: https://arxiv.org/abs/2609.35807
+  category: runtime
+  subcategory: ''
+  authors:
+  - Charlie Summers
+  - Prajwal Raghunath
+  - Aaditya Pai
+  abstract: LLM agents can make unsafe tool calls even when instructed to behave safely. Existing defenses constrain agents
+    before execution, modify tool inputs/outputs, or rely on LLM judges; these approaches may depend on model behavior or
+    block unsafe actions without helping the agent recover. We argue that the execution environment should instead enforce
+    safety as the agent runs and steer it toward safe alternatives when violations occur—we call this Environment Steering
+    . We implement this by modeling the agent and harness execution state as database tables, track the record-level data
+    flows, and check these data flows against declarative policies during runtime. When violations are detected, policy- and
+    context-specific feedback steers the agent toward safe trajectories. On AgentDyn, this enables the agent to improve task
+    success rate over no-defense while achieving 0% attack success rate.
+  venue: Workshop for Research on Agent Language Models (REALM)
+- title: 'Readie: Low-Latency Code Sandboxes for AI Agents'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.22171
+  category: runtime
+  subcategory: ''
+  authors:
+  - Arjun Sivaraman
+  - Zhaoheng Li
+  - Alan Shi
+  abstract: 'From quantitative research to personal assistance, AI agents act by iteratively generating and executing code.
+    To decouple the agent harness from code execution, many agents offload execution to dedicated systems called code sandboxes.
+    However, existing code sandboxes suffer from slow startup. Whether they rely on custom snapshots or a single fat image,
+    the root cause is the same: it is hard to build a compact, pre-warmed snapshot that can be shared across diverse agent-generated
+    code while covering nearly all the artifacts (e.g., packages, datasets) it requires. In this work, we propose learned
+    startup snapshots for low-latency code sandboxes. Our insight is that while it is hard for a single snapshot to be both
+    compact and cover most workloads, a set of snapshots can achieve both. Each snapshot is small, initializes quickly, and
+    covers a fraction of agent-generated code; together, the set covers most of it. We learn this set from a large training
+    workload by formulating snapshot construction as an optimization problem and solving it with an approximation algorithm.
+    Planned on 15K public and LLM-synthesized scripts, our system, Readie, reduces startup latency by 3-22$\times$ and end-to-end
+    runtime by 1.3-3.3$\times$ compared to existing approaches at the same storage budget.'
+  venue: arXiv
+- title: 'TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.32255
+  category: runtime
+  subcategory: ''
+  authors:
+  - Zizheng Guo
+  - Yanqing Zhang
+  - Nathaniel Pinckney
+  abstract: 'LLM agents that drive stateful tools (e.g., interactive shells, design environments, simulation engines) frequently
+    need to clone, backtrack, and parallelize live sessions to support exploration. However, cloning a live session today
+    requires serializing the tool''s in-memory state to disk or relaunching from scratch, both prohibitively slow for interactive
+    exploration. Existing agent sandboxes based on microVMs or kernel patches either serialize full guest memory to storage
+    or require privileged deployment, limiting use on shared compute farms, personal computers, and other restricted environments.
+    We present TimeTravelContainer (TTC), a rootless container runtime that live-forks an entire running container, including
+    processes, memory, filesystem, and network, with copy-on-write (CoW) semantics. Because the bulk of a tool session''s
+    memory is typically read-only after the fork point, clones share it automatically and only diverged pages consume additional
+    memory. TTC requires no kernel modifications, hardware virtualization, or root privileges, and runs on all major platforms
+    including Linux, macOS (Apple Silicon), and Windows (WSL 2), making it deployable as a portable foundation for agent harnesses.
+    We evaluate TTC on two agentic electronic design automation (EDA) flows as representative stateful-tool workloads: MAGE
+    (Innovus) and EvoDRC (KLayout). TTC achieves 84.1$\times$ environment cloning speedup, 31--72% memory reduction, and 1.7--9.4$\times$
+    end-to-end speedup, demonstrating that live forking removes a scaling barrier for agent-driven exploration of stateful
+    tool environments.'
+  venue: arXiv
+- title: 'Auto-Policy, not Auto-Skill: Compiled Agent Skills for the Physical World'
+  date: 2026-08
+  url: https://arxiv.org/abs/2608.25091
+  category: runtime
+  subcategory: ''
+  authors:
+  - Zhonghao Zhan
+  - Krinos Li
+  - Yefan Zhang
+  abstract: 'Self-evolving Skill harnesses automatically rewrite an agent''s procedural knowledge to improve efficiency, yet
+    leave execution authority unconstrained. A Skill specifies how an agent should act, whereas a policy decides which requests
+    may become physical actions; current Skill formats package procedure as markdown and scripts and leave authorization to
+    the model. This gap is critical when a wrong invocation unlocks a door. We term the resulting failure Borrowed Authority:
+    an inter-agent message pairs an instruction with an unverifiable permission claim, and the receiving Skill has no typed
+    way to reject it. Across six open-weight receiver configurations (9,510 episodes), models execute 87% of unauthorized
+    requests with no rule, 91% under a one-line rule, 25% when given the full policy in prose and a state-reading tool, and
+    18% behind a dedicated LLM checker. Failures concentrate on near misses (case variants, whitespace, wildcards, or just-expired
+    readings), and where bare commands hesitate, an unverified claim displaces state checks. We propose Edge Skillguard, a
+    typed invocation policy co-versioned with the actuator-owning Skill and enforced at the message boundary by a deterministic,
+    fail-closed evaluator over leases, world state, and sensor freshness. Rather than using models as runtime filters, Edge
+    Skillguard compiles prose rules offline behind an admission and operator-lattice tightening gate: across all six configurations
+    and five policies, gated compilation yields verified guards (28/30 zero-shot, 30/30 after one feedback turn) and blocks
+    12/12 model-generated loosenings. On an edge testbed, Edge Skillguard admits 0/682 generated violations and 150/150 authorized
+    requests at about 1 ms per decision, keeping invocation policy a fixed point outside the evolving harness''s reach. Code
+    and data: https://github.com/zhonghaozhan/edge-skillguard'
+  venue: arXiv
+- title: Deterministic Sub-Millisecond Policy Enforcement for Agentic Git Workflows
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24636053
+  category: runtime
+  subcategory: ''
+  authors:
+  - Muhammad Naufal Daffa
+  abstract: 'The proliferation of autonomous code-generation agents has shifted the primary bottleneck in collaborative software
+    engineering from patch synthesis to diff verification, structural bloat containment, and supply-chain hygiene. While prevailing
+    industrial workflows increasingly employ secondary Large Language Models ("LLM-as-a-judge") to inspect agent-authored
+    pull requests, stochastic post-hoc review introduces recurring token expenditure, multi-second latency, and non-deterministic
+    pass/fail outcomes. We present GitPier and the Vidyax 1.3.0 C Virtual Machine (C VM), a zero-crate pure-Rust Git forge
+    paired with a deterministic policy-enforcement runtime that evaluates unified diffs within an instruction- and memory-bounded
+    sandbox (--max-instr 5000000, --max-mem 8388608) synchronously at commit, push, and merge boundaries. We evaluate the
+    system across: (1) synthetic diff scaling (25–2,000 lines) on commodity x86_64 hardware (Intel Core i5-1235U), achieving
+    0.76–1.06 ms median VM time for incremental commits with a flat ~13.1–13.2 MiB peak RSS (6.0x smaller than a Node.js subprocess
+    baseline); (2) 593 real commits (3.49 MB of diffs; 34,352 added lines) across five public open-source GitHub repositories
+    (BurntSushi/ripgrep, serde-rs/serde, sharkdp/bat, vitejs/vite, and Jguer/yay), achieving 0.512 ms median VM latency (19.17
+    ms p99) and an ablation-measured 64.7% reduction in false-positive .unwrap()/panic!() flags via Rust #[cfg(test)] scope
+    tracking; (3) multi-worker throughput scaling up to 70.0 evaluations/s across 8 concurrent workers; and (4) 100% accuracy
+    (32/32) on an adversarial edge-case suite plus 6.15 ms deterministic termination of an infinite-loop policy script. Source
+    code & benchmark harnesses: https://gitpier.kronumos.com/daffa2555/vidyax-hub'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Reducing Telecom AI Token and Compute Costs: Protected Incremental Inference for AT&T AI Gateway, Network Agents
+    and Customer Care'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24628017
+  category: interface
+  subcategory: ''
+  authors:
+  - Sangam Das
+  abstract: 'Problem Space As telecommunications operators increasingly deploy autonomous AI agents across network operations,
+    customer care, enterprise workflows and distributed edge infrastructure, repeated reasoning and unnecessary model invocations
+    can increase token consumption, accelerator workloads, energy expenditure and operational costs. AT&T''s AI Gateway, cache-aware
+    model routing, Ask AT&T, Workflows agent builder, telecommunications-specific language models and AI-powered customer-care
+    systems provide relevant environments for evaluating these challenges. The fundamental question is: Why should a telecommunications
+    operator consume additional AI tokens and computational resources for work that another model or agent has already completed
+    and independently validated? Additional challenges include repeated network diagnostics, stale customer-account information,
+    unnecessary agent-to-agent context transfer, conflicting AI recommendations and duplicated inference following failures.
+    Technical Solution The disclosed invention introduces a protected incremental inference architecture that determines what
+    remains unresolved before authorizing subsequent AI reasoning operations. Its principal mechanisms include: Obligation-driven
+    model selection: Select the next reasoning engine based on unresolved requirements, expected incremental contribution,
+    behavioral complementarity and computational cost. Pre-gateway inference admission: Determine whether another AI invocation
+    is necessary before submitting it to existing model-routing infrastructure. Minimal semantic context transfer: Forward
+    only necessary supporting evidence, accepted artifacts and unresolved obligations between network agents, customer-care
+    systems and external reasoning engines. Protected computational authority: Bind each authorized operation to its exact
+    request, destination, model revision, dependency generation, resource budget and single-use execution entitlement. Resource-aware
+    execution: Reserve essential telecommunications capacity before admitting optional AI workloads across eligible shared
+    accelerator and edge infrastructure. Selective recomputation: When network telemetry, customer records or supporting dependencies
+    change, repair affected results instead of repeating the entire reasoning sequence. Dual finality: Separate computational
+    completion from independently verified output-release authorization, while maintaining separate authority for consequential
+    network and customer-account actions. The architecture preserves existing cache-aware routing, small-model optimization,
+    useful parallel agent execution, native accelerator optimization, guardrails and human oversight. Its objective is to
+    prevent unnecessary computation before it reaches the inference infrastructure, rather than replace existing AT&T AI optimization
+    mechanisms. Industry Relevance — Prospective Complementary Implementation AT&T AI Gateway and Tokenomics: Could complement
+    existing cache-aware routing and model selection by determining whether a subsequent inference operation is necessary
+    before routing it. The selected destination could be independently rechecked before dispatch. AT&T Network AI and Autonomous
+    Network Operations: Could support selective network diagnostics, telemetry-version-aware reasoning, validated artifact
+    reuse and resolution of conflicting agent recommendations without modifying real-time radio or core network functions.
+    Ask AT&T and Workflows: Could complement internal employee-built agents, supervisor-worker architectures and enterprise
+    automation through protected agent handoffs, scoped computational budgets and reduced repetitive reasoning. AT&T and Google
+    Gemini Enterprise: Could support revision-bound customer memory, consent-aware context transfer and reduced repeated account
+    lookups across voice and chat agents, at participating AT&T-controlled boundaries. AT&T, Cisco and NVIDIA: Could complement
+    distributed edge AI infrastructure through resource-aware admission, controlled device-to-edge-to-core escalation and
+    reduced unnecessary accelerator allocation. H2O.ai and Amdocs aOS: Could support selective agent delegation, independently
+    validated artifact reuse and protected inference admission at participating enterprise and telecommunications platform
+    boundaries. AMD and Microsoft Azure: Could complement telecommunications-specific model deployment, accelerator utilization,
+    model-version-aware verification and cloud computational allocation. OpenAI, Anthropic Claude, Google Gemini, Meta Llama,
+    xAI Grok, Alibaba Qwen and DeepSeek: Could support selective multi-model reasoning, behavioral complementarity and cross-model
+    verification without requiring access to proprietary internal model states. Nokia, Ericsson, Huawei, Qualcomm, Arm and
+    Samsung: Could support resource-aware distributed inference, AI-RAN and future AI-native telecommunications architectures.
+    Verizon, T-Mobile US, Orange, Vodafone, Deutsche Telekom, Airtel and Reliance Jio: Could evaluate similar architectures
+    across network automation, customer-care AI, internal agents and distributed telecommunications infrastructure. Relevance
+    to Telecommunications AI, Tokenomics and 6G The architecture may be relevant to research concerning AI-RAN, autonomous
+    telecommunications networks, 3GPP Release 20 and Release 21 evolution, ITU IMT-2030 and energy-efficient 6G infrastructure.
+    Consent-bound semantic capsules, customer-data minimization, tenant isolation and protected artifact reuse may also be
+    relevant to engineering evaluations addressing US telecommunications privacy requirements, including Customer Proprietary
+    Network Information (CPNI). The intended benefits include reduced redundant token consumption, unnecessary model invocations,
+    accelerator allocation, network traffic, energy expenditure and operational costs while preserving mandatory verification
+    and output quality. Actual benefits require matched-quality experimental validation against existing optimized gateway,
+    caching and small-model baselines. Where existing optimizations already eliminate most redundant work, additional admission
+    overhead may outweigh computational savings. Disclaimer: The invention is human-originated. Industry mappings are AI-generated,
+    independent prospective evaluations and must be cross-checked against original sources and the filed specification. No
+    adoption, endorsement, affiliation, partnership, infringement, licensing necessity, regulatory compliance or experimentally
+    validated integration is asserted. Patent filed: Indian Patent Application 202631141999, filed on 27 November 2026 (patent-pending
+    concept, India). Public disclosure: 28 November 2026. Zenodo: https://zenodo.org/records/24622479 IETF Internet-Draft:
+    https://datatracker.ietf.org/doc/draft-das-incremental-ai-inference-admission/ Related foundational patent filing — DAS
+    Protocols Mothership: PCT/IB2026/055615, filed on 4 June 2026 and internationally published on 16 July 2026 as WO 2026/150382
+    A2, concerning protected execution authority and consequence-bound execution finality. Search “Sangam Das” on WIPO PATENTSCOPE
+    to access the published specification. Zenodo — Computation Is Not Authority: https://zenodo.org/records/23245054 Related
+    Zenodo Records Computation Is Not Authority: https://zenodo.org/records/23245054 A Skill Is Not a Capability: Hardware-Measured
+    Robotic Capability Envelopes, Independent Safety Evaluation, and Capability Downgrade During Actuation: https://zenodo.org/records/23793254'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
