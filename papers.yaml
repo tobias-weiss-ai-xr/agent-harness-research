@@ -13847,3 +13847,84 @@ papers:
     out of the box, with setup notes for Claude Code and Windsurf. Case studies in agy evaluate WeaveMX across rapid pipeline
     synthesis and production-scale interactive asset generation.
   venue: arXiv
+- title: 'Web3D-Benchmark: Replication Package and Evaluation Harness for Autonomous LLM Agents in Interactive Web-3D Software
+    Evolution and Procedural 3D Asset Generation'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24705661
+  category: runtime
+  subcategory: ''
+  authors:
+  - Muhamad Keenan Ario
+  abstract: 'This repository contains the complete replication package, experimental harness, hidden evaluation suite, reference
+    3D assets, aggregated datasets, and statistical analysis scripts for Web3D-Benchmark, an empirical software engineering
+    study evaluating autonomous Large Language Model (LLM) coding agents on interactive Web-3D application development, software
+    evolution, and procedural 3D asset generation. Experimental Design The benchmark evaluates 5 LLM agents: anthropic/claude-sonnet-5.5,
+    openai/gpt-5.6-terra, deepseek/deepseek-v4-pro-0813, google/gemini-3.8-flash, and z-ai/glm-5.3. Orchestrated via Hermes
+    Agent and OpenRouter under controlled execution policies (disabled persistent memory, web search, subagents, image generation,
+    and model fallback). Each model is evaluated across 3 progressive 3D scenarios × 5 repetitions, resulting in 75 trajectories,
+    225 primary snapshots, spanning 3 cumulative evolution stages:Scenarios: `S1_desk_lamp` (Desk Lamp), `S2_office_chair`
+    (Ergonomic Office Chair), and `S3_robot_arm` (Articulated Robot Arm). Stage V0 (Greenfield 3D Viewer): Build an interactive
+    React + TypeScript + Vite + Three.js (React Three Fiber / Drei) viewer loading a reference glTF 2.0 (`.glb`) asset with
+    lighting, orbit/zoom/reset controls, responsive layout, error handling, and a mandatory `window.__SCENE_DEBUG__` testability
+    contract. Stage V1 (Interactive Feature Evolution): Extend V0 with per-node material/color switching, dynamic 3D hotspot
+    annotations, and camera viewpoint presets while maintaining zero V0 regressions. Stage V2 (Procedural 3D Generation &
+    Contract Integration): Author a headless Blender Python (`bpy`) script from a structured geometric specification, export
+    a validated `.glb` asset conforming to the V1 mesh naming contract, and integrate it into the web application. When V1
+    fails to build, an isolated fallback path (`v2_fallback`) is executed on a gold-standard Canonical V1 baseline to measure
+    standalone 3D generation capability without cascading frontend failures. Evaluation Metrics RQ1 — Functional Correctness
+    & Regression: Production build success rate, hidden Playwright Functional Pass Rate (FPR), and V0 regression failure counts.
+    RQ2 — Static Code Quality & Runtime Performance: SonarQube static metrics (NCLOC, code smell density, p90 cyclomatic complexity,
+    code duplication) and hardware-accelerated Chromium WebGL profiling (p95 frame time, median FPS, asset loading time, peak
+    memory). RQ3 — Procedural 3D Asset Quality: Asset Generation Success Rate (AGSR), Khronos `gltf-validator` error counts,
+    automated geometry requirement compliance (required node coverage, grounding, bounding box tolerance, triangle budget),
+    multi-start ICP aligned Chamfer Distance, and 8-view Blender Cycles rendered visual similarity (Multi-view SSIM, LPIPS,
+    and CLIP-Score). Supporting Metrics: Input/output token usage, API cost (USD), wall-clock execution time, tool call counts,
+    failed tool calls, and build/repair iterations. Repository Structure `starter-repo/`, Frozen Vite + React + TypeScript
+    + Three.js baseline template with `src/types/debug.ts`. `scenarios/`, Prompt specifications (`architecture.md`, `specification.md`,
+    `evolution_01.md`, `evolution_02.md`), reference `.glb` assets, 8-view reference renders, and `canonical_v1/` baselines
+    for S1–S3. `harness/`, Controlled Hermes configuration (`hermes_config.yaml`) and experiment orchestrator (`run_experiment.py`).
+    `evaluator/`, Hidden RQ1 Playwright suite (`rq1_functional/`), RQ2 SonarQube and Chromium profiler (`rq2_quality_perf/`),
+    RQ3 3D geometry/visual evaluator (`rq3_3d_assets/`), SQLite session metrics parser (`parse_supporting_metrics.py`), and
+    batch runner (`evaluate_all.py`). `results/`, Aggregated experimental metrics (`master_dataset.csv`) and per-snapshot
+    evaluation summaries. `analysis/`, Statistical inference and visualization pipeline (`analyze_results.py`) implementing
+    Linear Mixed-Effects Models (LMM), Kruskal-Wallis tests, Holm-adjusted pairwise Mann-Whitney U tests, Cliff''s Delta effect
+    sizes, cost–quality Pareto frontier plots, and LaTeX table generation. `runs/`, Trajectory run for each model on each
+    stage. Reproducibility Notes Protocol Freeze: Locked at Git tag `v1.1-experiment-freeze`. Execution Environment: Evaluated
+    using a hybrid local setup on Apple Silicon (macOS) combining native Chromium/Metal GPU profiling, Blender Cycles (Metal),
+    PyTorch (MPS), and containerized SonarQube. Privacy & Security: All API keys, `.env` files, and local credentials have
+    been excluded from this archive. Provided with .env.example for the local credential name only without the value.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'AIM–TRACE–CAP: a taxonomy and systematic review of the harness improvement process for large language model agents'
+  date: 2026-12
+  url: https://doi.org/10.21203/rs.3.rs-11900955/v1
+  category: runtime
+  subcategory: ''
+  authors:
+  - Mahd Hindi
+  - Salah Bouktif
+  abstract: 'Large language model (LLM) agents depend on a harness: the runtime software that manages their tools, memory,
+    context, and execution. Researchers increasingly improve this harness, but existing studies use different terms, modification
+    methods, and evaluation practices, making their results difficult to compare. This paper presents a PRISMA-guided systematic
+    review of 70 harness-improvement systems reported in studies published from 2023 to August 2026. We define harness improvement
+    and introduce AIM–TRACE–CAP, an eleven-dimensional taxonomy organized into three groups: purpose and activation; modification
+    design; and control and assessment. It records the objective, trigger, timing, target, revision method, agency, improver
+    changeability, evidence, constraints, acceptance rule, and claimed payoff. We justify each dimension against the reviewed
+    systems and classify all 70 systems in a single system-level matrix. Our synthesis compares how these dimensions combine
+    in reported improvement processes. We then examine the benchmarks used to evaluate these systems and compare reported
+    evaluation practices. A key finding is that a better score on tasks used during improvement does not, on its own, show
+    that the updated harness works on unseen tasks. Likewise, successful task completion does not prove that a failure was
+    diagnosed correctly or that previous capabilities were preserved. We provide practical guidance for choosing benchmarks
+    and designing evaluations that match the claim being made. Together, the taxonomy and evaluation analysis help researchers
+    understand harness-improvement methods and assess the evidence for their reported benefits.'
+  venue: Research Square
+- title: 'Living-off-the-Agent, Enforcing MCP-to-Kernel Capability Boundaries: Cross-Layer Runtime Detection and Boundary
+    Delimitation on Autonomous Coding Agents'
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.7777181
+  category: runtime
+  subcategory: ''
+  authors:
+  - Jeremy Canale
+  - F. Soulis
+  abstract: ''
+  venue: SSRN Electronic Journal
