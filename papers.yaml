@@ -6600,7 +6600,7 @@ papers:
   code_url: ''
   project_url: ''
   abstract: 'Modern agents built on frontier language models often cannot adapt their
-    weights. What, then, remains trainable? We argue it is the agent''s \emph{workspace},
+    weights. What, then, remains trainable? We argue it is the agent''s workspace,
     the structured external substrate it reads, writes, and tests; we call its evolution
     workspace optimization. Workspace optimization targets hard multi-turn environments
     where a frontier model has strong priors but cannot solve the task in a single
@@ -6612,9 +6612,7 @@ papers:
     world model, plan, hypothesize, probe, strategize, and route failures. On the
     current 25-game ARC-AGI-3 public set under the official scoring protocol and averaged
     over two independent runs, DreamTeam improves the SOTA protocol-matched agent''s
-    score from 36% to 38.4%, while using 31% fewer environment actions per game.
-
-    '
+    score from 36% to 38.4%, while using 31% fewer environment actions per game.'
   tags: []
 - title: Evolving Agent Interfaces
   date: 2026-10
@@ -6668,7 +6666,7 @@ papers:
   venue: ''
   code_url: ''
   project_url: ''
-  abstract: 'Large language model (LLM) agents are becoming direct users of the open
+  abstract: Large language model (LLM) agents are becoming direct users of the open
     web. As they take on increasingly complex and information-intensive tasks, effective
     web access is becoming a core capability for agentic problem solving. Existing
     approaches have advanced agentic web access through different access models, including
@@ -6679,18 +6677,16 @@ papers:
     our preliminary analyses reveal that existing access models struggle to meet these
     demands. They primarily support either information gathering or browser interaction,
     while combining their capabilities can involve substantial costs or performance
-    trade-offs. To this end, we present Web\$hell, an interface that unifies web access
+    trade-offs. To this end, we present Web\hell, an interface that unifies web access
     under a single access model. Using a common schema defined by WebContract, WebCompiler
     compiles live webpages into addressable information and action objects. These
     objects are maintained in WebCache and handled through a shared set of operations,
     providing agents with consistent, operable, and persistent web access. Through
     extensive experiments across web search, web navigation, and deep research benchmarks,
-    we show that Web\$hell achieves strong task performance at lower cost. Our results
+    we show that Web\hell achieves strong task performance at lower cost. Our results
     further indicate the importance of interface design for effective web access,
     with Web\$hell opening new possibilities for more capable and efficient LLM agents
     on the web.
-
-    '
   tags: []
 - title: 'RobustSGPO: Search-Space Control for Agent Harness Evolution'
   date: 2026-09
@@ -6712,8 +6708,8 @@ papers:
     edit, constructs and checks the patch, and continues search from either the incumbent
     or retained snapshots. We evaluate permission scheduling, cumulative controls,
     and task-family transfer in the AgentX brainstorming workflow using 120 tasks,
-    95 runs, and 7,350 candidate attempts. Periodic $1\to2\to3$ scheduling exceeds
-    fixed maximum permission by 0.28 test-score points. RobustSGPO increases completion
+    95 runs, and 7,350 candidate attempts. Periodic 1\to2\to3 scheduling exceeds fixed
+    maximum permission by 0.28 test-score points. RobustSGPO increases completion
     on 30 held-out tasks from 60.0% to 80.0% and improves test quality from 3.77 to
     4.14 under a 20-million-token budget. Category retention reduces source-task degradation
     after a shift, whereas random retention reaches a higher destination endpoint.
@@ -7121,7 +7117,7 @@ papers:
   project_url: ''
   abstract: 'Agent harnesses supply planning guidance, organize execution, and check
     completion. We study how these components affect success, erroneous acceptance,
-    and cost in two Retail experiments and an Airline pilot in $τ^2$-bench. The primary
+    and cost in two Retail experiments and an Airline pilot in τ^2-bench. The primary
     comparison pairs prewritten task-specific plans (Fixed) with shuffled policy text
     matched in word count (Sham), isolating the contribution of guidance content.
     Across 265 matched cells, Fixed improves oracle-verified success by 7.17 percentage
@@ -7633,7 +7629,7 @@ papers:
     directions where harness-layer infrastructure remains underdeveloped.'
   doi: 10.20944/preprints202604.0428.v3
 - title: 'Polymer-Agent: Large Language Model Agent for Polymer Design'
-  date: ''
+  date: 2026-04
   url: https://doi.org/10.1021/acs.jcim.6c00343.s001
   category: runtime
   subcategory: systems
@@ -7667,7 +7663,7 @@ papers:
   venue: Advances in Computational Intelligence and Robotics
 - title: 'Industry Chain Agent: Large Language Model-Based Agent for Intelligent Generation
     of Industry Chain Graph'
-  date: ''
+  date: 2025-01
   url: https://doi.org/10.2139/ssrn.5242786
   category: runtime
   subcategory: systems
@@ -7677,14 +7673,14 @@ papers:
   - Qingsong Ruan
   doi: 10.2139/ssrn.5242786
 - title: Large Language Model Agent for Modular Task Execution in Drug Discovery
-  date: ''
+  date: 2026-02
   url: https://doi.org/10.1021/acs.jcim.5c02454.s001
   category: runtime
   subcategory: systems
   authors: []
   doi: 10.1021/acs.jcim.5c02454.s001
 - title: A Multi-Agent Large Language Model Framework for NCAA Tournament Simulation&amp;nbsp;
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.6645998
   category: runtime
   subcategory: systems
@@ -7697,7 +7693,7 @@ papers:
   doi: 10.2139/ssrn.6645998
 - title: Emergent Cooperative Dynamics and Causal Treatment Effects in Large Language
     Model Multi-Agent Ecosystems
-  date: ''
+  date: 2026-03
   url: https://doi.org/10.22541/au.177403077.70686468/v1
   category: runtime
   subcategory: systems
@@ -7706,7 +7702,7 @@ papers:
   doi: 10.22541/au.177403077.70686468/v1
 - title: 'TwinGridShield: Consequence-Aware Runtime Authorization for LLM Grid-Agent
     Actions'
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7290820
   category: runtime
   subcategory: systems
@@ -7719,7 +7715,7 @@ papers:
   doi: 10.2139/ssrn.7290820
 - title: 'Delegation-Aware Runtime Contracts for Open LLM Multi-Agent Systems: Constraint
     Preservation, Capability Revocation, and State Recovery'
-  date: ''
+  date: 2026-08
   url: https://doi.org/10.21203/rs.3.rs-10533072/v1
   category: runtime
   subcategory: systems
@@ -7740,7 +7736,7 @@ papers:
   doi: 10.1109/sse72781.2026.00014
   venue: 2026 IEEE International Conference on Software Services Engineering (SSE)
 - title: Does Memory Credit Travel? Paired Factorial Audits of LLM-Agent Memory
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7160321
   category: runtime
   subcategory: systems
@@ -7753,7 +7749,7 @@ papers:
   doi: 10.2139/ssrn.7160321
 - title: 'Prior Knowledge Shapes Runtime Memory Effects in LLM-Driven IDS Event Analysis:
     A Controlled Factorial Empirical Study'
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.6867981
   category: runtime
   subcategory: systems
@@ -7779,7 +7775,7 @@ papers:
     Communication Technologies (AICT)
 - title: 'Context Compaction Provenance (CCP) Lab: Measuring Trust-Boundary Drift
     in LLM Agent Context Compaction'
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.6933161
   category: runtime
   subcategory: systems
@@ -7813,7 +7809,7 @@ papers:
   venue: 2026 International Conference on Advanced Computing Technologies (ICACT)
 - title: Learned Importance Scoring for Adaptive Memory Compaction in LLM-Based Agent
     Systems
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.6576151
   category: runtime
   subcategory: systems
@@ -7825,7 +7821,7 @@ papers:
     LLM-driven summarization—either discard critical early-session '
   doi: 10.2139/ssrn.6576151
 - title: Autonomous API Sandbox Generation Using Agentic AI
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.6644819
   category: safety
   subcategory: systems
@@ -7838,7 +7834,7 @@ papers:
   doi: 10.2139/ssrn.6644819
 - title: 'Harness Resilience: From LLM Availability to Toolchain Continuity in Agentic
     AI Engineering'
-  date: ''
+  date: 2026-04
   url: https://doi.org/10.33774/coe-2026-4f53g
   category: safety
   subcategory: systems
@@ -7850,7 +7846,7 @@ papers:
     harness: the surrounding runtime of prompts, tools, sandboxes, perm'
   doi: 10.33774/coe-2026-4f53g
 - title: Enabling Agentic PCG with Harness-Controlled Local Models
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7502203
   category: safety
   subcategory: systems
@@ -7865,7 +7861,7 @@ papers:
   doi: 10.2139/ssrn.7502203
 - title: 'Evaluating Agentic AI Workflows in Finance: A Harness for Grounding, Stability,
     Permissioning, Prompt Injection, and Workflow Ablation'
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.6939818
   category: safety
   subcategory: systems
@@ -7888,7 +7884,7 @@ papers:
   venue: Advances in Neural Information Processing Systems 38
 - title: Small craft. Deck safety harness and safety line. Safety requirements and
     test methods
-  date: ''
+  date: 2015-06
   url: https://doi.org/10.3403/30170818u
   category: safety
   subcategory: systems
@@ -7896,7 +7892,7 @@ papers:
   doi: 10.3403/30170818u
 - title: Deck safety harness and safety line for use on recreational craft. Safety
     requirements and test methods
-  date: ''
+  date: 2013-12
   url: https://doi.org/10.3403/01305690
   category: safety
   subcategory: systems
@@ -7918,7 +7914,7 @@ papers:
   venue: Journal of AI, Robotics &amp; Workplace Automation
 - title: 'ACAT-TP: Guarded agentic context-aware control of transit signal priority
     and dynamic bus lanes in a validated microsimulation sandbox'
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7533335
   category: safety
   subcategory: systems
@@ -7971,7 +7967,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.22166
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Tianshi Xu
   - Huifeng Wen
@@ -7986,8 +7982,8 @@ papers:
     by converting recurring interaction failures into reusable interventions across
     environment contracts, procedural skills, action realization, and trajectory regulation,
     and remains fixed for evaluation on unseen tasks. We evaluate Life-Harness across
-    eight environments from AgentBench, $τ$-bench, $τ^2$-bench, and AppWorld using
-    18 open-weight backbones, and further test three frontier models on seven environments.
+    eight environments from AgentBench, τ-bench, τ^2-bench, and AppWorld using 18
+    open-weight backbones, and further test three frontier models on seven environments.
     With Qwen3-4B-Instruct, Life-Harness exceeds Meta-Harness and AHE by 28.7 and
     7.5 percentage points in mean accuracy across the seven shared environments, respectively,
     while using 8.5\% and 68.4\% fewer optimization tokens. The evolved harnesses
@@ -7998,7 +7994,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.11677
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Ruiqing Yue
   - Yu Cui
@@ -8031,7 +8027,7 @@ papers:
   date: 2026-07
   url: https://arxiv.org/abs/2608.13574
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Bo Jin
   - Qiang Jiao
@@ -8058,7 +8054,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.23926251
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Sai Varshith Paluru
   abstract: 'Code, crash-study harness and recorded results for "AgentOS: A Fault-Tolerant
@@ -8076,7 +8072,7 @@ papers:
   date: 2026-04
   url: https://arxiv.org/abs/2604.08224
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Chenyu Zhou
   - Huacan Chai
@@ -8107,7 +8103,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2606.06324
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Mengzhuo Chen
   - Junjie Wang
@@ -8140,7 +8136,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.01437
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yuhao Wu
   - Jingyuan Zhang
@@ -8172,7 +8168,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2606.21856
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Wangxuan Fan
   - Xiaoyu Nie
@@ -8186,24 +8182,24 @@ papers:
     vulnerable under multi-turn adversarial interactions.Our key insight is that governance
     constraints -- who is authorized, what is restricted, and whose instructions take
     precedence -- are deterministic runtime variables that should be enforced by execution
-    hooks rather than entrusted to the LLM. We present \textbf{Harness-MU}, the first
-    model-agnostic, zero-tuning infrastructure framework for multi-user LLM agents.
-    By decoupling language generation from safety orchestration, Harness-MU guarantees
-    unbreakable permission boundaries while maximizing compliant demand satisfaction.
-    Across four frontier open-weight and proprietary models on the \textit{Muses-Bench}
-    benchmark, Harness-MU achieves the goal of privacy preservation across all access-control
-    attacks, outperforming the standard baseline by 0.28--0.39 in utility score and
-    improving instruction-following accuracy by up to 48.9 percentage points. Harness-MU
-    advances the philosophy of \textit{Harness Engineering}, establishing that systematic
-    infrastructure is essential for solving LLM multi-principal governance challenges.
-    The code and data are available at https://github.com/YuanJrShiuan/Harness-MulUser.
+    hooks rather than entrusted to the LLM. We present Harness-MU, the first model-agnostic,
+    zero-tuning infrastructure framework for multi-user LLM agents. By decoupling
+    language generation from safety orchestration, Harness-MU guarantees unbreakable
+    permission boundaries while maximizing compliant demand satisfaction. Across four
+    frontier open-weight and proprietary models on the Muses-Bench benchmark, Harness-MU
+    achieves the goal of privacy preservation across all access-control attacks, outperforming
+    the standard baseline by 0.28--0.39 in utility score and improving instruction-following
+    accuracy by up to 48.9 percentage points. Harness-MU advances the philosophy of
+    Harness Engineering, establishing that systematic infrastructure is essential
+    for solving LLM multi-principal governance challenges. The code and data are available
+    at https://github.com/YuanJrShiuan/Harness-MulUser.
   venue: arXiv (Cornell University)
 - title: 'HARDE: Optimizing Agent Harnesses for Runtime Risk Detection and Execution
     Control'
   date: 2026-09
   url: https://arxiv.org/abs/2609.38291
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zhuo Liu
   - Moxin Li
@@ -8231,7 +8227,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20677471
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - joongho ahn
   - Joongho Ahn
@@ -8244,7 +8240,7 @@ papers:
   date: 2026-01
   url: https://arxiv.org/abs/2609.05736
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Cen
   - Zhao
@@ -8273,7 +8269,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.24130
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Sina Tayebati
   - Divake Kumar
@@ -8290,7 +8286,7 @@ papers:
     without regression beyond a fixed margin on protected cases. Replay provides matched
     evidence when available, forward trials provide a weaker fallback, and a corpus-level
     guard re-tests the accumulated active rule set. Across 16 matched Baseline and
-    Harness runs spanning AppWorld, Terminal-Bench, and $τ^2$-Bench, the gate rejected
+    Harness runs spanning AppWorld, Terminal-Bench, and τ^2-Bench, the gate rejected
     383 replay-decided proposals. Of these, 211 (55%) improved their triggering failure
     while degrading a case that previously worked. This shows that locally beneficial
     self-modifications can introduce collateral regressions often enough to materially
@@ -8306,7 +8302,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.19604
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xi Zhang
   - Meijun Gao
@@ -8332,7 +8328,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.36580
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yu Cheng
   - Yongkang Hu
@@ -8360,7 +8356,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.28363
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Tanmay Sah
   - Dolly Sah
@@ -8393,7 +8389,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.30830
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xiaorui Zhang
   - Zhuoran Cheng
@@ -8426,7 +8422,7 @@ papers:
   date: 2026-07
   url: https://arxiv.org/abs/2607.08028
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - JoongHo Ahn
   - MoonSoo Kim
@@ -8459,7 +8455,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.06597
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jiaqi Zhao
   - Haodong Chen
@@ -8478,20 +8474,19 @@ papers:
     or model semantics. We instantiate HEAR for online cache-aware runtime coordination
     and workload-aware execution-mode selection for agent roles. Across four conversational
     and research-agent benchmarks under memory-constrained, concurrent serving, HEAR
-    achieves a $1.61\times$ batch speedup and reduces median time-to-first-token by
-    $2.23\times$ on SCBench. Mooncake shows that workflow intent and live engine state
+    achieves a 1.61\times batch speedup and reduces median time-to-first-token by
+    2.23\times on SCBench. Mooncake shows that workflow intent and live engine state
     provide complementary benefits across load regimes. On BrowseComp-Plus and DeepResearchBench,
-    workload-specific configurations yield $1.23\times$ and $2.45\times$ end-to-end
-    speedups, respectively, without observed task-quality degradation. These results
-    establish HEAR as a reusable coordination substrate for efficient agentic LLM
-    serving.'
+    workload-specific configurations yield 1.23\times and 2.45\times end-to-end speedups,
+    respectively, without observed task-quality degradation. These results establish
+    HEAR as a reusable coordination substrate for efficient agentic LLM serving.'
   venue: arXiv (Cornell University)
 - title: 'AgentS4D: Benchmarking Runtime Risks across the Execution Lifecycle of LLM-Based
     Workspace Agents'
   date: 2026-07
   url: https://arxiv.org/abs/2607.27294
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jiajun Zhou
   - Zhaoxuan Ke
@@ -8525,7 +8520,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2606.09498
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Hangfan Zhang
   - Shao Zhang
@@ -8557,7 +8552,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2607.24762
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Joshua Brodsky
   - Dhravid Kumar
@@ -8579,16 +8574,16 @@ papers:
     inspecting candidate kernels, and debugging failures. We evaluate Kernel Forge
     on four PyTorch models spanning vision, diffusion, and LLM workloads on an NVIDIA
     DGX Spark with GB10 GPU. With only 50 optimization iterations per kernel, it optimizes
-    14 kernels to outperform PyTorch eager mode, reaching $1.52\times$ on adaptive\_avgpool2d
-    in ResNet-50, $1.70\times$ on group\_norm in Stable Diffusion 3.5 Medium, $2.83\times$
-    on softmax in Gemma 4 E2B, and $1.54\times$ on softmax in Qwen 3.5 35B-A3B.
+    14 kernels to outperform PyTorch eager mode, reaching 1.52\times on adaptive\_avgpool2d
+    in ResNet-50, 1.70\times on group\_norm in Stable Diffusion 3.5 Medium, 2.83\times
+    on softmax in Gemma 4 E2B, and 1.54\times on softmax in Qwen 3.5 35B-A3B.
   venue: arXiv (Cornell University)
 - title: 'How Much Heavy Lifting Can an Agent Harness Do?: Measuring the LLM''s Residual
     Role in a Planning Agent'
   date: 2026-04
   url: https://arxiv.org/abs/2604.07236
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Sungwoo Jung
   - Seonil Son
@@ -8599,22 +8594,22 @@ papers:
     already carry, and how much genuinely still needs the LLM? We externalize a planning
     harness for noisy Collaborative Battleship into four progressively richer layers
     -- posterior belief tracking, declarative planning, symbolic reflec tion, and
-    an LLM-backed revision gate -- under a common runtime, taking \emph{win rate}
-    as the primary metric and \emph{F1} as secondary, and pre-specifying \emph{heavy
-    lifting} as the single largest positive marginal to the primary metric. Across
-    54 games, declarative pla nning carries the heavy lifting ($+24.1$pp win rate
-    over a belief-only harness, zero LLM calls); symbolic reflection is mechanistically
-    real but calibration-sensitive, with signed board-level effects up to $\pm0.140$
-    F1 that cancel on aggregate; and LLM-backed revision ac tivates on only $4.3\%$
-    of turns with a bounded, non-monotonic effect. The contribution is methodological:
-    once harness layers are made externally measurable, the LLM''s role can be quantified
-    as residual rather than assumed central.'
+    an LLM-backed revision gate -- under a common runtime, taking win rate as the
+    primary metric and F1 as secondary, and pre-specifying heavy lifting as the single
+    largest positive marginal to the primary metric. Across 54 games, declarative
+    pla nning carries the heavy lifting (+24.1pp win rate over a belief-only harness,
+    zero LLM calls); symbolic reflection is mechanistically real but calibration-sensitive,
+    with signed board-level effects up to \pm0.140 F1 that cancel on aggregate; and
+    LLM-backed revision ac tivates on only 4.3\% of turns with a bounded, non-monotonic
+    effect. The contribution is methodological: once harness layers are made externally
+    measurable, the LLM''s role can be quantified as residual rather than assumed
+    central.'
   venue: arXiv (Cornell University)
 - title: 'EvoHarness-RL: Learning Runtime Harness Coordination for Self-Evolving Agents'
   date: 2026-08
   url: https://arxiv.org/abs/2608.05446
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xuying Ning
   - Dongqi Fu
@@ -8647,7 +8642,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.71097/ijsat.v17.i3.11589
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Sandeep Kumar Anuguthala
   abstract: 'Enterprises are increasingly building agentic AI systems out of reusable
@@ -8685,7 +8680,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.24220
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Binfeng Xu
   - Hao Zhang
@@ -8713,7 +8708,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.11274
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Albus W. Ng
   - Yi Han
@@ -8746,7 +8741,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2607.20488
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Bronislav Sidik
   - Chaya Levi
@@ -8781,7 +8776,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.5281/zenodo.22646170
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jian Yao
   - Yiming Shi
@@ -8849,7 +8844,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.35501
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zihan Yu
   - Shixuan Zhou
@@ -8880,7 +8875,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.01740
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Alfredo Metere
   abstract: 'An agentic-AI runtime issues tool calls, sends messages, and actuates
@@ -8895,23 +8890,23 @@ papers:
     source tree: a biconditional checker, a hash-chained audit log, an extension admission
     gate, a two-layer egress guard, a Bell-LaPadula classification policy, a module-signing
     trust root, and a bootstrap seal. enclawed-oss -- an MIT-licensed drop-in fork
-    that ships all seven -- reaches $P = R = F_1 =$ accuracy $= 1.000$ on the same
-    input. The gap is structural, not parametric: a six-line append-only widening
-    of enclawed-oss''s data-loss-prevention (DLP) regex catalog raises per-channel
-    F3 detection by 14.6\% net at unchanged precision; the same edit on OpenClaw has
-    nowhere to land. The harness deliberately exercises real Discord and Telegram
-    channels -- plugin categories the first enclawed release deleted as unsafe --
-    to show F1--F4 detection extends to those previously-unsafe extensions. With architectural
-    superiority for security and feature parity for extensions, we argue that unhardened
-    agentic-AI runtimes are architecturally obsolete: a strictly better alternative
-    exists, is adoptable today, and the gap requires re-architecture rather than configuration.
-    We invite reviewers to apply the harness to any candidate runtime.'
+    that ships all seven -- reaches P = R = F_1 = accuracy = 1.000 on the same input.
+    The gap is structural, not parametric: a six-line append-only widening of enclawed-oss''s
+    data-loss-prevention (DLP) regex catalog raises per-channel F3 detection by 14.6\%
+    net at unchanged precision; the same edit on OpenClaw has nowhere to land. The
+    harness deliberately exercises real Discord and Telegram channels -- plugin categories
+    the first enclawed release deleted as unsafe -- to show F1--F4 detection extends
+    to those previously-unsafe extensions. With architectural superiority for security
+    and feature parity for extensions, we argue that unhardened agentic-AI runtimes
+    are architecturally obsolete: a strictly better alternative exists, is adoptable
+    today, and the gap requires re-architecture rather than configuration. We invite
+    reviewers to apply the harness to any candidate runtime.'
   venue: arXiv (Cornell University)
 - title: Synthesizing Multi-Agent Harnesses for Vulnerability Discovery
   date: 2026-04
   url: https://arxiv.org/abs/2604.20801
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Hanzhi Liu
   - Chaofan Shou
@@ -8941,7 +8936,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2606.20683
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jianyuan Guo
   - Zhiwei Hao
@@ -8973,7 +8968,7 @@ papers:
   date: 2026-07
   url: https://arxiv.org/abs/2607.10059
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xun Liu
   - Yi Evie Zhang
@@ -9006,7 +9001,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.31224/8297
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yu Huang
   - Yue Chen
@@ -9038,7 +9033,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2606.09549
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yuhan Ma
   - Stefan Schmid
@@ -9052,8 +9047,8 @@ papers:
     pass through a trusted gateway that replaces raw values with reference IDs. In
     the evaluated deployment, the gateway also provides short planning summaries that
     deliberately release selected information, a process called declassification.
-    Writes that change external state follow a PREVIEW$\rightarrow$COMMIT protocol
-    in which only a trusted executor may execute the exact request authorized by policy.
+    Writes that change external state follow a PREVIEW\rightarrowCOMMIT protocol in
+    which only a trusted executor may execute the exact request authorized by policy.
     The runtime can still plan over summaries and reference IDs, but cannot directly
     resolve the IDs into secrets or perform side effects. Across the AgentDojo, AgentLeak,
     and Agent Security Bench (ASB) benchmarks, SecureClaw is the only defense we evaluate
@@ -9066,7 +9061,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.05039
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Junjie Zhang
   - Shunyu Liu
@@ -9097,7 +9092,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.26891
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zhening Li
   - Joshua Liu
@@ -9130,7 +9125,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.12977
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jiajun Ruan
   - Peiyang Li
@@ -9159,7 +9154,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.28940
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Joas Antonio dos Santos Barbosa
   abstract: 'Autonomous penetration-testing harnesses use large language models (LLMs)
@@ -9186,7 +9181,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23644211
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Anurag Mishra
   abstract: 'Source code, evaluation harness and raw results for the paper "Agent-in-the-Loop
@@ -9205,7 +9200,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.10629
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Ravil Akhtyamov
   abstract: 'Self-improving LLM agents can adapt a credit pipeline to a changed rule,
@@ -9237,7 +9232,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.7199341
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Basit Ali
   - Muhammad Raheel Anwar
@@ -9248,7 +9243,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.20944/preprints202605.1276.v1
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Cehao Yang
   - Xiaojun Wu
@@ -9284,7 +9279,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.23282
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Radouane Bouchekir
   - Damir Safin
@@ -9308,7 +9303,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.27898
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Pengyu Zhu
   - Lijun Li
@@ -9341,7 +9336,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.23889
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xingyu Li
   - Juefei Pu
@@ -9372,7 +9367,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.05903
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Nanxi Li
   - Yingzi Ma
@@ -9405,7 +9400,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.27808
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Divake Kumar
   - Sina Tayebati
@@ -9435,7 +9430,7 @@ papers:
   date: 2026-01
   url: https://arxiv.org/abs/2608.24570
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Lihang Zeng
   - Shaoting Zhang
@@ -9471,7 +9466,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.02786
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Qinghua Mao
   - Wanying Qu
@@ -9494,7 +9489,7 @@ papers:
     SafeEvolve converts safety experience into an evolved runtime harness and improved
     policy behavior. Experiments on agentic safety benchmarks show that SafeEvolve
     achieves a stronger safety-utility tradeoff than existing baselines. For Qwen3.5-4B,
-    SafeEvolve achieves a $3\times$ ASR reduction on AgentDojo while improving benign
+    SafeEvolve achieves a 3\times ASR reduction on AgentDojo while improving benign
     utility from 59.79% to 61.86%.
   venue: arXiv (Cornell University)
 - title: 'Skillware-Bench: The Empirical Benchmark & Evaluation Harness for Governed
@@ -9502,7 +9497,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23725543
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Vladimiros Peilivanidis
   - ARPA Hellenic Logical Systems
@@ -9518,7 +9513,7 @@ papers:
   date: 2026-07
   url: https://arxiv.org/abs/2609.00006
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Paul Barbaste
   - Tristan Darrigol
@@ -9553,7 +9548,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20760931
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Saluca Agentic AI Research Team
   abstract: 'Agentic AI systems deployed in production exhibit a recurring failure
@@ -9595,7 +9590,7 @@ papers:
   date: 2026-07
   url: https://arxiv.org/abs/2607.00692
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xubin Hao
   - Hongjin Meng
@@ -9624,7 +9619,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.5281/zenodo.22679658
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Changyu Du
   - Sylvain Hellin
@@ -9651,7 +9646,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.07639
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zhengyang Zhu
   - Liming Huang
@@ -9684,7 +9679,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.35980
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yijun Zhou
   - Minghao Shao
@@ -9710,7 +9705,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21394049
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Ravil Akhtyamov
   abstract: 'Compliance-Aware Credit-agent Evaluation (CACE-Bench): a fully synthetic,
@@ -9762,7 +9757,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23582975
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - anonymous
   abstract: 'This repository is the replication package for a Safety Intervention
@@ -9778,7 +9773,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.33658
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Tianzhuo Yang
   - Zirui Mi
@@ -9810,7 +9805,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.13889
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Shuhuai Huang
   - Jingfeng Zhang
@@ -9837,7 +9832,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.5281/zenodo.21898078
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Huimin Zheng
   - Rui Li
@@ -9854,7 +9849,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2606.27188
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Fabiana Fournier
   - Lior Limonad
@@ -9882,7 +9877,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.32635
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xutao Mao
   - Rui Qian
@@ -9916,7 +9911,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.7169858
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Peak Euarchukiati
   abstract: ''
@@ -9926,7 +9921,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.15766
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Loka Li
   - Duzhen Zhang
@@ -9959,7 +9954,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.21101
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Kai Wang
   - Zeming Wei
@@ -9993,7 +9988,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.39551
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zheng Chen
   - Linfeng Liu
@@ -10028,7 +10023,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.3724/sp.j.1249.2026.05509
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Huimin ZHANG
   - Yadong Wei
@@ -10071,7 +10066,7 @@ papers:
   date: 2026-04
   url: https://arxiv.org/abs/2605.00424
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Alfredo Metere
   abstract: 'Agent skills - structured packages of instructions, scripts, and references
@@ -10099,7 +10094,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.1109/csmla70906.2026.11724415
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Shuo Zhang
   abstract: 'Large language model (LLM) agents are increasingly expected to operate
@@ -10126,7 +10121,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.6840900
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Loai Abdalslam
   abstract: ''
@@ -10136,7 +10131,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.21203/rs.3.rs-10196595/v1
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Saurabh Sharma
   abstract: 'Abstract Prompt injection—the manipulation of an LLM-based agent through
@@ -10154,22 +10149,22 @@ papers:
     that leverages the envelope as a trust signal. We formalize the security guarantee
     and prove that, under a black-box attacker model without oracle access to the
     runtime token, the probability of crafting a valid boundary escape is negligible
-    (\(\le 2^{-256}\)). The architecture is validated through 15 machine-checkable
-    correctness properties using the Hypothesis property-based testing framework—three
-    of which caught security-critical bugs before production deployment. Empirical
-    evaluation against 547 adversarial patterns drawn from four established attack
-    corpora (Garak, OWASP LLM Top 10, HarmBench prompt injection subset, and a custom
-    multilingual probe set) demonstrates a 94.3% syntactic containment rate; the 5.7%
-    residual failures are confirmed to be model-level semantic jailbreaks orthogonal
-    to input-layer defense. Measured runtime overhead is <0.5ms per request. The evaluation
-    harness and property specifications are released as open-source.'
+    (\le 2^{-256}). The architecture is validated through 15 machine-checkable correctness
+    properties using the Hypothesis property-based testing framework—three of which
+    caught security-critical bugs before production deployment. Empirical evaluation
+    against 547 adversarial patterns drawn from four established attack corpora (Garak,
+    OWASP LLM Top 10, HarmBench prompt injection subset, and a custom multilingual
+    probe set) demonstrates a 94.3% syntactic containment rate; the 5.7% residual
+    failures are confirmed to be model-level semantic jailbreaks orthogonal to input-layer
+    defense. Measured runtime overhead is <0.5ms per request. The evaluation harness
+    and property specifications are released as open-source.'
   venue: Research Square
 - title: 'Bridle: A Fail-Closed POSIX Harness and Deterministic Integration Sensor
     for Autonomous AI Coding Agents'
   date: 2026-09
   url: https://doi.org/10.5281/zenodo.22803322
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Mario Quintero Pulice
   abstract: 'Autonomous AI coding agents often treat a locally compiling diff as a
@@ -10186,7 +10181,7 @@ papers:
     sum of a model and a harness, Bridle does not replace the host loop. It enforces
     mechanical invariants across four frozen hooks, anchors evidence to Git tree hashes,
     and adds a static integration sensor (complete_gate.sh) that emits a confidence
-    score in $[0, 100]$ and a binary machine verdict (Act, exit 0, vs. Escalate, exit
+    score in [0, 100] and a binary machine verdict (Act, exit 0, vs. Escalate, exit
     3). On a 12-case benchmark corpus of framework edge cases, Bridle raises detection
     accuracy from 0.583 to 1.000, with 1.000 recall on incomplete work and a 0.000
     false-positive rate, at 85 ms per-turn overhead across a 374-test formal gauntlet.'
@@ -10196,7 +10191,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.28585
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - 张晋千
   - Haojun Xia
@@ -10230,7 +10225,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.12239
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Bogdan Banu
   abstract: 'The agent harness, the system layer comprising prompts, tools, memory,
@@ -10261,7 +10256,7 @@ papers:
   date: 2026-01
   url: https://dr.lib.iastate.edu/handle/20.500.12876/106436
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Aprameya Madhwaraj
   abstract: The translation of deep learning models from PyTorch to the JAX framework
@@ -10298,7 +10293,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.62762/jrsc.2026.526903
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jimmy Ming‐Tai Wu
   - Lingping Kong
@@ -10330,7 +10325,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21613791
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Ânderson Quadros
   abstract: 'Multi-agent systems that build software usually coordinate their agents
@@ -10385,7 +10380,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.6781620
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Abhinav Mahajan
   abstract: ''
@@ -10394,7 +10389,7 @@ papers:
   date: 2025-10
   url: https://arxiv.org/abs/2510.04173
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Amini, Soufiane
   - Yassine Benajiba
@@ -10413,7 +10408,7 @@ papers:
     that performance, robustness, and efficiency can be compared consistently across
     frameworks. We demonstrate this using four distinct runtimes (LangGraph, CrewAI,
     AutoGen, and WayFlow) evaluated over three different benchmarks (SimpleQA Verified,
-    $τ^2$-Bench and BIRD-SQL). We provide accompanying toolsets: a Python SDK (PyAgentSpec),
+    τ^2-Bench and BIRD-SQL). We provide accompanying toolsets: a Python SDK (PyAgentSpec),
     a reference runtime (WayFlow), and adapters for popular frameworks (e.g., LangGraph,
     AutoGen, CrewAI). Agent Spec bridges the gap between model-centric and agent-centric
     standardization & evaluation, laying the groundwork for reliable, reusable, and
@@ -10424,7 +10419,7 @@ papers:
   date: 2025-10
   url: https://doi.org/10.1101/2025.09.30.679666
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yuan Gao
   - Lizhou Luo
@@ -10454,7 +10449,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.32616
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xutao Mao
   - Rui Qian
@@ -10485,7 +10480,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20934112
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Aya Mizutani
   abstract: 'Agentic LLM systems are vulnerable to cumulative prompt and context poisoning:
@@ -10513,7 +10508,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20664669
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Saluca Agentic AI Research Team
   abstract: 'This paper advances a candidate reading — explicitly heuristic rather
@@ -10556,7 +10551,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.10912
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Shuangrui Ding
   - Xuanlang Dai
@@ -10585,7 +10580,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20043246
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jascha Wanger
   abstract: 'This preprint reports a three-substrate empirical evaluation of structural
@@ -10673,15 +10668,15 @@ papers:
     for rationale) but are regenerated by re-running the sweep. Appendix C of the
     paper contains complete reproduction commands. Cumulative ground-truth OpenRouter
     spend across the entire evaluation effort, including the v4 four-frontier-model
-    sweep that fed v5''s three-substrate comparison, is approximately $51; closing
-    the n=200 sandboxed-injection cell adds approximately $5 and 3 hours once the
-    spending cap is unblocked. Companion preprints in the OATS corpus. Open Agent
-    Trust Stack (OATS): A System Specification for Zero-Trust AI Agent Execution,
-    version 1.2.0. doi:10.5281/zenodo.19636533 Typestate-Enforced Agent Loops: Making
-    Policy Gates Unskippable at Compile Time, preprint v0.5. doi:10.5281/zenodo.19746723
-    Making Dangerous Tool Arguments Inexpressible: A Declarative Contract Format for
-    LLM Agents, preprint v0.2. doi:10.5281/zenodo.19957595 The four papers reference
-    each other coherently: the OATS specification defines the architectural properties;
+    sweep that fed v5''s three-substrate comparison, is approximately 51; closing
+    the n=200 sandboxed-injection cell adds approximately 5 and 3 hours once the spending
+    cap is unblocked. Companion preprints in the OATS corpus. Open Agent Trust Stack
+    (OATS): A System Specification for Zero-Trust AI Agent Execution, version 1.2.0.
+    doi:10.5281/zenodo.19636533 Typestate-Enforced Agent Loops: Making Policy Gates
+    Unskippable at Compile Time, preprint v0.5. doi:10.5281/zenodo.19746723 Making
+    Dangerous Tool Arguments Inexpressible: A Declarative Contract Format for LLM
+    Agents, preprint v0.2. doi:10.5281/zenodo.19957595 The four papers reference each
+    other coherently: the OATS specification defines the architectural properties;
     the typestate paper establishes that policy gates are unskippable at compile time;
     the ToolClad paper establishes that typed arguments make dangerous parameters
     structurally inexpressible; this paper measures the comparative substrate contribution
@@ -10707,7 +10702,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.7332578
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Sherif Rashwan
   abstract: ''
@@ -10717,7 +10712,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23111061
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Karmendra Pandey
   abstract: 'This Zenodo record is a permanently preserved version of a PREreview.
@@ -10829,7 +10824,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.5281/zenodo.21860162
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Adrian Asher
   abstract: 'Per-run results and analysis code behind every rate reported in the paper
@@ -10870,7 +10865,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.07832
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Haibo Jin
   - Xinjie Li
@@ -10881,31 +10876,30 @@ papers:
     program state scattered across source files, configurations, tests, dependencies,
     and runtime behavior, leading to increasingly long interaction histories, context
     explosion, and semantic drift. Large repositories further complicate the identification
-    of task-relevant components. To address these challenges, we introduce \textbf{Dev-Primitives}
-    (\emph{Development Primitives}), a modular and executable abstraction that transforms
+    of task-relevant components. To address these challenges, we introduce Dev-Primitives
+    (Development Primitives), a modular and executable abstraction that transforms
     repository components from passive software artifacts into active participants
     in software engineering. Each Dev-Primitive pairs a repository artifact with a
     resident LLM, which gives the artifact an agent-native interface grounded in its
     own implementation and dependencies, enabling natural-language reasoning, inter-component
     communication, and localized self-modification. Building on Dev-Primitives, we
-    propose \textbf{HERMES}, a Harness Engineering framework for software engineeRing
-    via Modular Executable Dev-PrimitiveS, which instantiates these primitives at
-    repository scale through a dependency-aware dynamic activation mechanism and a
-    bug diagnosis mechanism that maps execution evidence back to the components that
-    must be revised. Extensive experiments on four software engineering benchmarks
-    demonstrate that HERMES outperforms matched baseline harnesses by 12.4\% on average.
-    Moreover, when paired with strong activation and diagnosis models, HERMES, even
-    with Qwen3-8B Dev-Primitives, remains within 4.5\% of the homogeneous GPT-5.6
-    Sol configuration across all four benchmarks, while reducing inference cost by
-    26.2\% on Terminal-Bench 4.0, highlighting the importance of harness design in
-    software engineering agents.
+    propose HERMES, a Harness Engineering framework for software engineeRing via Modular
+    Executable Dev-PrimitiveS, which instantiates these primitives at repository scale
+    through a dependency-aware dynamic activation mechanism and a bug diagnosis mechanism
+    that maps execution evidence back to the components that must be revised. Extensive
+    experiments on four software engineering benchmarks demonstrate that HERMES outperforms
+    matched baseline harnesses by 12.4\% on average. Moreover, when paired with strong
+    activation and diagnosis models, HERMES, even with Qwen3-8B Dev-Primitives, remains
+    within 4.5\% of the homogeneous GPT-5.6 Sol configuration across all four benchmarks,
+    while reducing inference cost by 26.2\% on Terminal-Bench 4.0, highlighting the
+    importance of harness design in software engineering agents.
   venue: arXiv (Cornell University)
 - title: 'Self-Driving ERP: An Autonomous Enterprise System Integrating Sixty AI Capabilities,
     from LLMs and RAG to AI Agents'
   date: 2026-11
   url: https://osf.io/vg8x9
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Salim Thowfeek
   abstract: 'This research presents the Self-Driving ERP, an autonomous enterprise
@@ -10943,7 +10937,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.11655
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yuan Tian
   - Bing Hu
@@ -10978,7 +10972,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20412771
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Cheng Qian
   abstract: 'Most production LLM applications today face a forced choice between frontier-API
@@ -11007,7 +11001,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.18653/2026.emnlp-demos.20
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Saurabh Yergattikar
   abstract: 'The Model Context Protocol (MCP) lets large language model agents call
@@ -11039,7 +11033,7 @@ papers:
   date: 2026-07
   url: https://arxiv.org/abs/2607.15715
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Lujia Zhang
   - Xingzhou Chen
@@ -11062,7 +11056,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.20944/preprints202607.1328.v1
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Guanting Dong
   - Xiaoshuai Song
@@ -11096,7 +11090,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.20614
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Christopher Kevin
   - Narendran Raghavan
@@ -11115,8 +11109,8 @@ papers:
     protocol supports product-owned task suites that compare baseline, skill, bundle,
     team-skill, and plugin targets. On 145 real skills from internal enterprise repositories
     and public catalogs, scan-only gates surface useful authoring issues but measure
-    complementary facets (structural versus LLM-judge Spearman $ρ= 0.14$). Across
-    947 scored paired cases from 58 of 64 production skills and four primary harnesses,
+    complementary facets (structural versus LLM-judge Spearman ρ= 0.14). Across 947
+    scored paired cases from 58 of 64 production skills and four primary harnesses,
     mean composite Skill Lift is 0.2134 (95\% paired-case CI [0.1967, 0.2301]); mean
     outcome-only lift, the average of accuracy and goal accuracy, is 0.1799. Composite
     lift is positive in 72.8\% of paired cases. The largest process-metric gains appear
@@ -11128,7 +11122,7 @@ papers:
   date: 2026-07
   url: https://arxiv.org/abs/2607.20709
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Paul Furgale
   - Severin Klingler
@@ -11161,7 +11155,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.34268
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Trung Minh Bui
   - 문종술
@@ -11172,7 +11166,7 @@ papers:
     often measured on benchmarks so saturated that no method can be separated from
     another. We present SAGE (Symbolic Action-Gating and Editing), a single-LLM planner
     built from two lightweight mechanisms: a domain-agnostic symbolic gate (~250 lines
-    of Python, zero tokens, $O(|π|)$) that blocks precondition-violating actions with
+    of Python, zero tokens, O(|π|)) that blocks precondition-violating actions with
     typed reasons as a runtime safety monitor, and a local edit that regenerates only
     the failed sub-goal''s suffix, keeping completed and untouched work intact; a
     hybrid seed+live memory store supports cold-start coverage. We evaluate under
@@ -11196,7 +11190,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.5281/zenodo.22677057
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Ibrahim Khalil Shehada
   - Lamis Fedaa Samhan
@@ -11252,7 +11246,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.18653/2026.emnlp-demos.25
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Dongsheng Zhu
   - Shufan Jiang
@@ -11277,7 +11271,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2606.18422
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Christopher Coleman
   - Sharon Marfatia
@@ -11305,7 +11299,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.23142
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Shutong Wu
   - Kevin Calderone
@@ -11331,7 +11325,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.23670
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Seonglae Cho
   - Franklin Cardeñoso Fernández
@@ -11357,7 +11351,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.27790
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Duo Lu
   - Andrew Crotty
@@ -11387,7 +11381,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.27531
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Tarun Suresh
   - David Korczynski
@@ -11414,7 +11408,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.5281/zenodo.23042034
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - CSOAI Ltd (Council of AI)
   - Nicholas Templeman
@@ -11541,7 +11535,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.6084/m9.figshare.32174238
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - reynaldo rosa neto
   abstract: 'This preprint presents BETTINA (Bilinear Expansion with Transient Trajectories
@@ -11567,7 +11561,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23330344
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Ravikanth Somireddy
   - Praveen Chinnappa
@@ -11587,33 +11581,33 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.09708
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Víctor Gallego
   abstract: 'We present Metal-Sci, a 10-task benchmark of scientific Apple Silicon
     Metal compute kernels spanning six optimization regimes (stencils, all-pairs in
-    $n$-body problems, multi-field Boltzmann, neighbor-list molecular dynamics, multi-kernel
+    n-body problems, multi-field Boltzmann, neighbor-list molecular dynamics, multi-kernel
     PDE, FFT). Each task ships a CPU reference, a roofline-anchored fitness function,
     and a held-out generalization size. We pair the benchmark with a lightweight harness
     for automatic kernel search that runtime-compiles each candidate, scores it against
     the roofline across multiple sizes, and feeds structured compile and per-size
-    correctness diagnostics back to a frozen LLM driving a $(1{+}1)$ evolutionary
-    loop. We report matched single-model sweeps of Claude Opus 4.7, Gemini 3.1 Pro,
-    and GPT 5.5 on M1 Pro: in-distribution self-speedups span $1.00\times$ to $10.7\times$.
+    correctness diagnostics back to a frozen LLM driving a (1{+}1) evolutionary loop.
+    We report matched single-model sweeps of Claude Opus 4.7, Gemini 3.1 Pro, and
+    GPT 5.5 on M1 Pro: in-distribution self-speedups span 1.00\times to 10.7\times.
     Beyond raw speedup, our central methodological claim is structural: the held-out
-    gate scoring function $Φ_\mathcal{T}$ (evaluated once at end-of-run on a configuration
+    gate scoring function Φ_\mathcal{T} (evaluated once at end-of-run on a configuration
     the agent never sees during search) functions as a cheap mechanical oversight
     primitive on this automatic search loop, catching e.g. an Opus template HMC win
     that returns wrong samples at unseen dimensions, and a GPT FFT3D best that wins
-    in-distribution at $2.95\times$ speedup but collapses to $0.23\times$ on a $256^3$
-    held-out cube, a silent regression that the in-distribution score alone cannot
-    see. Code at https://github.com/vicgalle/metal-sci-kernels'
+    in-distribution at 2.95\times speedup but collapses to 0.23\times on a 256^3 held-out
+    cube, a silent regression that the in-distribution score alone cannot see. Code
+    at https://github.com/vicgalle/metal-sci-kernels'
   venue: arXiv (Cornell University)
 - title: 'EffiSkill: Agent Skill Based Automated Code Efficiency Optimization'
   date: 2026-03
   url: https://arxiv.org/abs/2603.27850
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zimu Wang
   - Yuling Shi
@@ -11641,7 +11635,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.39819
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Kaihua Fu
   - Yukun Zhou
@@ -11671,7 +11665,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.1109/icitri71999.2026.11751275
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Christopher Sebastian
   - Jonathan Limanza
@@ -11694,7 +11688,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2606.14790
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Hanqi Li
   - Jie Peng
@@ -11703,26 +11697,26 @@ papers:
     tool use, and human interaction, yet their reliability remains limited. A central
     source of this limitation is the underspecified prompt--harness boundary. Current
     systems lack a principled way to decide which workflow commitments should remain
-    in prompts and which should become harness structure. We present \textbf{XFlow},
-    an executable protocol programming system for reliable multi-agent workflows,
-    and \textbf{XPF} (XFlow Protocol Format), its domain-specific protocol programming
-    language. XFlow occupies a middle position between prompt-only orchestration and
-    markup-like workflow descriptions. XPF remains readable as a literate protocol,
-    but it is compiled and executed as a program. Its design keeps informal semantic
-    work inside actors while moving selected commitments into harness structure that
-    can be checked, preserved, and enforced. At runtime, XFlow stages uncertainty
-    through lifecycle-governed symbols, which are typed state cells with validation
-    and commit states. Actor outputs are mediated before they become shared state,
-    instead of spreading through prompts, transcripts, or implicit memory. Our experiments
-    cover Constrained Interaction, Long-Context Reasoning, and Agentic Software Engineering.
-    They show that XFlow improves reliability by making constraints, evidence handling,
-    and process requirements explicit and enforceable.
+    in prompts and which should become harness structure. We present XFlow, an executable
+    protocol programming system for reliable multi-agent workflows, and XPF (XFlow
+    Protocol Format), its domain-specific protocol programming language. XFlow occupies
+    a middle position between prompt-only orchestration and markup-like workflow descriptions.
+    XPF remains readable as a literate protocol, but it is compiled and executed as
+    a program. Its design keeps informal semantic work inside actors while moving
+    selected commitments into harness structure that can be checked, preserved, and
+    enforced. At runtime, XFlow stages uncertainty through lifecycle-governed symbols,
+    which are typed state cells with validation and commit states. Actor outputs are
+    mediated before they become shared state, instead of spreading through prompts,
+    transcripts, or implicit memory. Our experiments cover Constrained Interaction,
+    Long-Context Reasoning, and Agentic Software Engineering. They show that XFlow
+    improves reliability by making constraints, evidence handling, and process requirements
+    explicit and enforceable.
   venue: arXiv (Cornell University)
 - title: 'Planarian: Managing Agent State with Statepoints'
   date: 2026-09
   url: https://arxiv.org/abs/2609.35366
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jinnan Guo
   - Hao Mark Chen
@@ -11754,7 +11748,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.10833
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Aaron Wang
   - Neelabh Madan
@@ -11786,7 +11780,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.14431
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yunlong Lyu
   - Peng Chen
@@ -11815,7 +11809,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20755231
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Michail Katsigiannis
   abstract: 'The Multi-Agent-Based Digital Twin (MABDT) Engine is an open-source runtime
@@ -11836,7 +11830,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.23979551
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Oleh Riabtsev
   abstract: 'pycognition is an open-source neurosymbolic framework formalizing psychological
@@ -11876,7 +11870,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2606.00669
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Sanjay Rawat
   abstract: 'Vulnerability discovery on C/C++ source asks the analyst to choose between
@@ -11908,7 +11902,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2606.18619
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zhengxiong Luo
   - Mehtab Zafar
@@ -11942,7 +11936,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2609.32630
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Kwangwook Seo
   - Dongha Lee
@@ -11970,7 +11964,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.01833
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Ngoc Phuoc An Vo
   - Aarya Mayurpalsingh Doshi
@@ -12000,7 +11994,7 @@ papers:
   date: 2026-06
   url: https://arxiv.org/abs/2607.00269
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Edward Y. Chang
   - Longling Geng
@@ -12031,7 +12025,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21699304
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Nigel Robinson
   abstract: 'Large language model (LLM) agents increasingly write, compile, execute,
@@ -12078,7 +12072,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.20944/preprints202610.2235.v1
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Fasheng Miao
   - Yuanda Wang
@@ -12118,7 +12112,7 @@ papers:
   date: 2026-09
   url: https://arxiv.org/abs/2608.30976
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xiaoyu Tao
   - Mingyue Cheng
@@ -12148,7 +12142,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.5281/zenodo.19653012
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Sharath Sathish
   abstract: 'We present Pratyakṣa, a context-engineering system for long-context,
@@ -12183,7 +12177,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.21810
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zijian Du
   - Nathaniel Pinckney
@@ -12215,7 +12209,7 @@ papers:
   date: 2026-10
   url: https://arxiv.org/abs/2610.07863
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yupeng Su
   - Jiayi Tian
@@ -12247,7 +12241,7 @@ papers:
   date: 2025-06
   url: https://doi.org/10.1109/isie62713.2025.11124673
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Tuojian Lyu
   - Udayanto Dwi Atmojo
@@ -12275,7 +12269,7 @@ papers:
   date: 2026-05
   url: https://escholarship.org/uc/item/6804w8cz
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Naman Jain
   abstract: 'Modern large language models are trained on large corpora of static source
@@ -12331,7 +12325,7 @@ papers:
   date: 2026-06
   url: https://aaltodoc.aalto.fi/handle/123456789/147169
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Alexander Nygård
   abstract: 'Although large language model (LLM) agents reason effectively, their
@@ -12374,7 +12368,7 @@ papers:
   date: 2026-09
   url: https://git.l3s.uni-hannover.de/behailu.getachew/bevera-kg-v1.1.0.git
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Behailu Getachew Wolde
   abstract: Runtime guardrails for LLM agents enforce safety per individual action
@@ -12398,7 +12392,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20327573
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Antonino Coppola
   - Matteo Esposito
@@ -12503,7 +12497,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.7613219
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Rong Xiang
   abstract: ''
@@ -12513,7 +12507,7 @@ papers:
   date: 2026-04
   url: https://doi.org/10.5281/zenodo.19746723
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jascha Wanger
   abstract: 'This preprint introduces a typestate-enforced encoding of the Observe-Reason-Gate-Act
@@ -12538,9 +12532,9 @@ papers:
     per call; the content sanitiser adds approximately 345 ns per call. Both are four
     to seven orders of magnitude below the LLM round-trip the agent loop is bounded
     by. Per-model latency, throughput, and cost baseline identifying Claude Haiku
-    4.5 as the speed/quality/cost tripoint (6.3 s p50 task latency, 1066 tok/s, $0.0096
+    4.5 as the speed/quality/cost tripoint (6.3 s p50 task latency, 1066 tok/s, 0.0096
     per run at 100% pass rate) and MiniMax M2.7 as the cheapest 100% pass rate at
-    $0.001 per run. False-positive baseline: zero Cedar policy denials on legitimate
+    0.001 per run. False-positive baseline: zero Cedar policy denials on legitimate
     workloads across 8 of 9 models (813 runs); the gpt-oss-20b case explained as a
     model misconception correctly caught. Tool-result injection: a new attack variant
     in which adversarial content arrives through tool results rather than prompts.
@@ -12604,7 +12598,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20700904
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Saluca Agentic AI Research Team
   abstract: 'Modern software infrastructure accumulates what we term *correctness
@@ -12644,7 +12638,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20722986
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Verma, Vishal
   abstract: 'In our prior theoretical work, we proposed a physics-inspired framework
@@ -12685,7 +12679,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.22035562
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Ossi Gabriel
   abstract: 'The transformer architecture was published in June 2017; large language
@@ -12722,7 +12716,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20688523
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Saluca Agentic AI Research Team
   abstract: 'Modern software stacks are increasingly assembled from components whose
@@ -12765,7 +12759,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.5281/zenodo.19357992
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Daniel Rosehill
   - Gemini 3.1 (Flash)
@@ -12852,7 +12846,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.67228/30715717/ijdeic-v9i3p103
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Priyank Agrawal
   abstract: 'Production backend services must satisfy functional contracts and operational
@@ -12887,7 +12881,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23935033
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Alexander Gavares
   - Yasemin Gavares
@@ -12969,7 +12963,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.5281/zenodo.20704860
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - someone-2026
   abstract: Anonymized reproducibility artifact for the paper 'Adaptive Runtime for
@@ -12982,7 +12976,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.5281/zenodo.22014310
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - someone-2026
   abstract: Anonymized reproducibility artifact for a paper on an adaptive runtime
@@ -12997,7 +12991,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.7505299
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Rudraneel Das
   abstract: ''
@@ -13006,7 +13000,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23681820
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Abdülhalim Esen
   abstract: The Arity Component System (ACS) defines a novel database architecture
@@ -13027,7 +13021,7 @@ papers:
   date: 2025-12
   url: https://doi.org/10.5281/zenodo.17939370
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Stewart, John
   abstract: 'Abstract Autoregressive large language models exhibit progressive semantic
@@ -13049,7 +13043,7 @@ papers:
   date: 2026-04
   url: https://arxiv.org/abs/2604.03610
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Maolin Sun
   - Yibiao Yang
@@ -13080,7 +13074,7 @@ papers:
   date: 2026-04
   url: https://arxiv.org/abs/2604.24696
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Cheng Wang
   - Zhibin He
@@ -13109,7 +13103,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.5281/zenodo.22119652
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - tianfanxuan
   abstract: 'v1.0.0 Release Notes Artifact Overview This release provides the official
@@ -13136,7 +13130,7 @@ papers:
   date: 2026-01
   url: https://arxiv.org/abs/2601.10971
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yipu Dou
   - Wang Yang
@@ -13168,7 +13162,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.5281/zenodo.22047966
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - AMIT SAMSON PATOLE
   abstract: 'Fold graded memory into an LLM''s context automatically at runtime —
@@ -13205,7 +13199,7 @@ papers:
   date: 2026-05
   url: https://arxiv.org/abs/2605.06754
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Advait Pavuluri
   - Bridget McGinn
@@ -13239,7 +13233,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.1609/aaaiss.v10i1.43417
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Kenneth Foster
   - Nick Byrne
@@ -13272,7 +13266,7 @@ papers:
   date: 2026-02
   url: https://doi.org/10.5281/zenodo.18663141
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Elisa Bertelli
   - Carmine Russo
@@ -13322,7 +13316,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20405699
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Monyet Batu
   abstract: 'The third essay in a series on AI trust and practice theory. Where the
@@ -13354,7 +13348,7 @@ papers:
   date: 2026-05
   url: https://doi.org/10.5281/zenodo.20075238
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - JacksonBeem
   abstract: 'MCP Benchmark Replication Artifact v1 This release contains the replication
@@ -13407,7 +13401,7 @@ papers:
   date: 2026-06
   url: https://doi.org/10.64898/2026.06.04.26354950
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - James Schwoebel
   - I. Semenec
@@ -13446,7 +13440,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.5281/zenodo.22114983
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Luigi Usai
   abstract: '# PersonaUsai: Autonomous Generative Persona Synthesis, Econometric Modeling,
@@ -13478,47 +13472,45 @@ papers:
     vulnerabilities by enforcing invariant mathematical constraints at the agent runtime
     level, formalizing agent decision-making within explicit utility maximization
     frameworks and validating cohort distributions against empirical references via
-    Jensen-Shannon Divergence ($D_{\text{JS}}$). --- ## 2. Mathematical & Methodological
-    Foundations ### 2.1 McFadden''s Random Utility Model (RUM) & Choice Probability
-    Individual agent deliberation is governed by the Random Utility Model: $$U_{i,
-    j} = V(x_j; \theta_i) - \beta_{p, i} \cdot \left(\frac{p_j}{I_i / 12}\right)^{\frac{1}{\alpha_i}}
-    + \epsilon_{i, j}$$ where: * $V(x_j; \theta_i)$ represents the deterministic valuation
-    of product attribute vector $x_j$ conditioned on the agent''s psychometric vector
-    $\theta_i$ (OCEAN traits and Schwartz personal values). * $\beta_{p, i}$ represents
-    price sensitivity, scaled non-linearly by monthly disposable income $I_i / 12$
-    and risk aversion parameter $\alpha_i$. * $\epsilon_{i, j} \sim \text{Gumbel}(0,
-    1)$ represents independent identically distributed stochastic unobserved utility
-    shocks. Integrating the Gumbel distribution yields the classic Multinomial Logit
-    (Softmax) choice probability for alternative $j$ in choice set $\mathcal{C}_k$:
-    $$P(y_{i,k} = j \mid \mathcal{C}_k) = \frac{\exp(V_{i,j})}{\sum_{m \in \mathcal{C}_k}
-    \exp(V_{i,m})}$$ ### 2.2 Multivariate Gaussian Copula Synthesis To ensure authentic
-    joint dependencies between continuous income, age, education, and five-factor
-    psychometrics without assuming multivariate normality, PersonaUsai employs a Gaussian
-    Copula formulation: $$C(u_1, \dots, u_d; \mathbf{\Sigma}) = \Phi_{\mathbf{\Sigma}}\left(\Phi^{-1}(u_1),
-    \dots, \Phi^{-1}(u_d)\right)$$ where $\Phi_{\mathbf{\Sigma}}$ is the joint cumulative
-    distribution function of a zero-mean multivariate Gaussian distribution with positive
-    semi-definite correlation matrix $\mathbf{\Sigma} = \mathbf{L}\mathbf{L}^T$ (Cholesky
-    factorization), and $\Phi^{-1}$ is the standard normal quantile function. ###
-    2.3 Anti-Sycophancy Simplex Invariant To eliminate sycophantic appraisal, resource
-    prioritization tasks enforce a strict zero-sum simplex invariant: $$\sum_{k=1}^K
-    c_k = B \quad \text{such that} \quad c_k \ge 0, \; \forall k \in \{1, \dots, K\}$$
-    This forces agents to allocate constrained cognitive or financial currency over
-    candidate features, rendering unconstrained qualitative flattery impossible. ###
-    2.4 Normalized Jensen-Shannon Divergence ($D_{\text{JS}}$) & Mode Collapse Detection
-    Synthetic cohort diversity is continuously evaluated against theoretical or empirical
-    baseline distributions $P_{\text{ref}}$: $$D_{\text{JS}}(P \parallel Q) = \frac{1}{2}
-    D_{\text{KL}}(P \parallel M) + \frac{1}{2} D_{\text{KL}}(Q \parallel M), \quad
-    M = \frac{1}{2}(P + Q)$$ Cohort generation automatically flags mode collapse if
-    $D_{\text{JS}} > \tau_{\text{collapse}}$ or when the intra-cohort entropy $H(P_{\text{syn}})
-    \to 0$. ### 2.5 Van Westendorp Price Sensitivity Meter (PSM) Pricing curves are
-    modeled by capturing four subjective price thresholds per agent: $$P_{\text{too\_cheap}}
-    \le P_{\text{cheap}} \le P_{\text{expensive}} \le P_{\text{too\_expensive}}$$
-    Cumulative empirical distribution function intersections rigorously determine:
-    * **Point of Marginal Cheapness (PMC):** Intersection of *Too Cheap* and *Expensive*.
-    * **Optimal Price Point (OPP):** Intersection of *Too Cheap* and *Too Expensive*.
+    Jensen-Shannon Divergence (D_{JS}). --- ## 2. Mathematical & Methodological Foundations
+    ### 2.1 McFadden''s Random Utility Model (RUM) & Choice Probability Individual
+    agent deliberation is governed by the Random Utility Model: $U_{i, j} = V(x_j;
+    \theta_i) - \beta_{p, i} \cdot \left(\frac{p_j}{I_i / 12}\right)^{\frac{1}{\alpha_i}}
+    + \epsilon_{i, j} where: * V(x_j; \theta_i) represents the deterministic valuation
+    of product attribute vector x_j conditioned on the agent''s psychometric vector
+    \theta_i (OCEAN traits and Schwartz personal values). * \beta_{p, i} represents
+    price sensitivity, scaled non-linearly by monthly disposable income I_i / 12 and
+    risk aversion parameter \alpha_i. * \epsilon_{i, j} \sim Gumbel(0, 1) represents
+    independent identically distributed stochastic unobserved utility shocks. Integrating
+    the Gumbel distribution yields the classic Multinomial Logit (Softmax) choice
+    probability for alternative j in choice set \mathcal{C}_k: P(y_{i,k} = j \mid
+    \mathcal{C}_k) = \frac{\exp(V_{i,j})}{\sum_{m \in \mathcal{C}_k} \exp(V_{i,m})}
+    ### 2.2 Multivariate Gaussian Copula Synthesis To ensure authentic joint dependencies
+    between continuous income, age, education, and five-factor psychometrics without
+    assuming multivariate normality, PersonaUsai employs a Gaussian Copula formulation:
+    C(u_1, \dots, u_d; \Sigma) = \Phi_{\Sigma}\left(\Phi^{-1}(u_1), \dots, \Phi^{-1}(u_d)\right)
+    where \Phi_{\Sigma} is the joint cumulative distribution function of a zero-mean
+    multivariate Gaussian distribution with positive semi-definite correlation matrix
+    \Sigma = LL^T (Cholesky factorization), and \Phi^{-1} is the standard normal quantile
+    function. ### 2.3 Anti-Sycophancy Simplex Invariant To eliminate sycophantic appraisal,
+    resource prioritization tasks enforce a strict zero-sum simplex invariant: \sum_{k=1}^K
+    c_k = B \quad such that \quad c_k \ge 0, \; \forall k \in \{1, \dots, K\} This
+    forces agents to allocate constrained cognitive or financial currency over candidate
+    features, rendering unconstrained qualitative flattery impossible. ### 2.4 Normalized
+    Jensen-Shannon Divergence (D_{JS}) & Mode Collapse Detection Synthetic cohort
+    diversity is continuously evaluated against theoretical or empirical baseline
+    distributions P_{ref}: D_{JS}(P \parallel Q) = \frac{1}{2} D_{KL}(P \parallel
+    M) + \frac{1}{2} D_{KL}(Q \parallel M), \quad M = \frac{1}{2}(P + Q) Cohort generation
+    automatically flags mode collapse if D_{JS} > \tau_{collapse} or when the intra-cohort
+    entropy H(P_{syn}) \to 0. ### 2.5 Van Westendorp Price Sensitivity Meter (PSM)
+    Pricing curves are modeled by capturing four subjective price thresholds per agent:
+    P_{too\_cheap} \le P_{cheap} \le P_{expensive} \le P_{too\_expensive} Cumulative
+    empirical distribution function intersections rigorously determine: * **Point
+    of Marginal Cheapness (PMC):** Intersection of *Too Cheap* and *Expensive*. *
+    **Optimal Price Point (OPP):** Intersection of *Too Cheap* and *Too Expensive*.
     * **Indifference Price Point (IPP):** Intersection of *Cheap* and *Expensive*.
     * **Point of Marginal Expensiveness (PME):** Intersection of *Cheap* and *Too
-    Expensive*. * **Acceptable Price Range (APR):** $[PMC, PME]$. --- ## 3. Architecture
+    Expensive*. * **Acceptable Price Range (APR):** [PMC, PME]$. --- ## 3. Architecture
     & Modular Subsystems ``` ┌──────────────────────────────────────────────────────────────────────────┐
     │ PERSONAUSAI ARCHITECTURE │ └──────────────────────────────────────────────────────────────────────────┘
     │ ┌─────────────────────────────┼─────────────────────────────┐ ▼ ▼ ▼ ┌──────────────┐
@@ -13561,7 +13553,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.19304021
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Daniel Rosehill
   - Gemini 3.1 (Flash)
@@ -13629,7 +13621,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21205598
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Nelu Lazar
   abstract: 'The Graphnosis Skill Subgraph is a procedural layer in which a trained
@@ -13695,9 +13687,9 @@ papers:
     a single LLM judge), ~96.6% cloud-only under the cheapest-qualifying rule, and
     73.3% under a premium coverage-max policy (that 73.3% is the complement, 1 − 0.2667,
     of the Haiku/Sonnet price ratio — a property of the pinned catalog, Haiku 4.5
-    pinned at $0.80/$4.00 and Sonnet 4.6 at $3/$15 → 0.2667; at current retail, Haiku
-    4.5 $1/$5, the same identity yields 66.7%, so the identity structure — saving
-    = 1 − price-ratio — is the claim, not the constant). A single annotated nine-step
+    pinned at 0.80/4.00 and Sonnet 4.6 at 3/15 → 0.2667; at current retail, Haiku
+    4.5 1/5, the same identity yields 66.7%, so the identity structure — saving =
+    1 − price-ratio — is the claim, not the constant). A single annotated nine-step
     skill saved 99.5% at measurement time; under the current shipped catalog (which
     now serves the writing capability locally) that skill routes fully local, so the
     99.5% is retained as a measurement-time result. Lazy dispatch loads roughly 8%
@@ -13714,7 +13706,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.5281/zenodo.22708693
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Luigi Usai
   abstract: '# UNIVERSAL RECURSIVE SELF-IMPROVEMENT (RSI) FRAMEWORK### An Agentic,
@@ -13747,30 +13739,29 @@ papers:
     Quantifies the active baseline state through functional invariant regression testing
     and statistical benchmarking with warmup cycles and jitter filtering.* **ORIENT:**
     Generates a mutated candidate state via an exploration operator parameterized
-    by an annealing temperature $T \in (0, 1]$.* **DECIDE:** Evaluates the candidate
-    against the baseline using Pareto dominance over a metric vector $\mathbf{M} =
-    (m_{\text{latency}}, m_{\text{p95}}, m_{\text{memory}}, m_{\text{throughput}})$.
-    If the candidate is non-dominant, stochastic acceptance is evaluated via the Metropolis
-    criterion: $$P(\text{accept}) = \min\left(1, \exp\left(\frac{\Delta \mathcal{S}}{T}\right)\right)$$
-    where $\Delta \mathcal{S}$ represents the scalarized hypervolume difference.*
-    **ACT:** Executes an atomic commit of the candidate state if accepted, or a guaranteed
-    transactional rollback to the certified baseline snapshot if rejected or if invariant
-    violations occur.### 2.2 Formal State Snapshot & Cryptographic VerificationState
-    representations conform to the `StateSnapshot` protocol:$$\text{Snapshot} = \langle
-    \mathcal{P}, \text{gen}, \text{timestamp}, \mathcal{M}, \mathcal{H}_{\text{SHA256}}(\text{canonical}(\mathcal{P}))
-    \rangle$$Every mutation preserves auditability through immutable cryptographic
-    digest verification, preventing stealth corruption across generations.### 2.3
-    Reflexive Quine ClosureLet $\mathcal{O}$ be the `RSIOrchestrator` and $\mathcal{T}$
-    be the target software entity. If $\mathcal{T} = \mathcal{O}$, the orchestrator
-    exports its internal search hyperparameter state (temperature, decay rate $\gamma$,
-    minimum temperature $T_{\min}$, and Metropolis flags) into a certified `StateSnapshot`,
-    mutates its own search space, and benchmarks its own efficiency, achieving formal
-    recursive self-improvement without external scaffolding.---## 3. ARCHITECTURAL
-    SUBSYSTEMS & IMPLEMENTATION### 3.1 Sandboxing & Fault Isolation (`rsi.sandbox`)*
-    **`ProcessIsolatedSandbox`:** Spawns isolated operating system worker processes
-    using `multiprocessing.get_context("spawn")`. Guarantees clean interpreter memory
-    space, preventing deadlock on cloned locks (vital for POSIX and Windows NT).*
-    **Anti-Deadlock IPC Protocol:** Consumes `multiprocessing.Queue.get(timeout=timeout)`
+    by an annealing temperature T \in (0, 1].* **DECIDE:** Evaluates the candidate
+    against the baseline using Pareto dominance over a metric vector M = (m_{latency},
+    m_{p95}, m_{memory}, m_{throughput}). If the candidate is non-dominant, stochastic
+    acceptance is evaluated via the Metropolis criterion: $P(accept) = \min\left(1,
+    \exp\left(\frac{\Delta \mathcal{S}}{T}\right)\right) where \Delta \mathcal{S}
+    represents the scalarized hypervolume difference.* **ACT:** Executes an atomic
+    commit of the candidate state if accepted, or a guaranteed transactional rollback
+    to the certified baseline snapshot if rejected or if invariant violations occur.###
+    2.2 Formal State Snapshot & Cryptographic VerificationState representations conform
+    to the `StateSnapshot` protocol:Snapshot = \langle \mathcal{P}, gen, timestamp,
+    \mathcal{M}, \mathcal{H}_{SHA256}(canonical(\mathcal{P})) \rangleEvery mutation
+    preserves auditability through immutable cryptographic digest verification, preventing
+    stealth corruption across generations.### 2.3 Reflexive Quine ClosureLet \mathcal{O}
+    be the `RSIOrchestrator` and \mathcal{T} be the target software entity. If \mathcal{T}
+    = \mathcal{O}, the orchestrator exports its internal search hyperparameter state
+    (temperature, decay rate \gamma, minimum temperature T_{\min}$, and Metropolis
+    flags) into a certified `StateSnapshot`, mutates its own search space, and benchmarks
+    its own efficiency, achieving formal recursive self-improvement without external
+    scaffolding.---## 3. ARCHITECTURAL SUBSYSTEMS & IMPLEMENTATION### 3.1 Sandboxing
+    & Fault Isolation (`rsi.sandbox`)* **`ProcessIsolatedSandbox`:** Spawns isolated
+    operating system worker processes using `multiprocessing.get_context("spawn")`.
+    Guarantees clean interpreter memory space, preventing deadlock on cloned locks
+    (vital for POSIX and Windows NT).* **Anti-Deadlock IPC Protocol:** Consumes `multiprocessing.Queue.get(timeout=timeout)`
     strictly prior to invoking `process.join()`. This eliminates kernel pipe buffer
     saturation when candidates output massive stdout/stderr logs (>64KB).* **Active
     OOM Watchdog:** A dedicated daemon monitor thread samples memory at 100 Hz (10ms
@@ -13835,7 +13826,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.21245091
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Matthew Arthur Carlo
   - Jonathan Kieth Williams
@@ -13881,7 +13872,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.5281/zenodo.21812041
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zoltan Varga
   abstract: '# v6 opening block — EN (approved 2026-08-08, ships with the next substantive
@@ -14012,7 +14003,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.5281/zenodo.23040180
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Sangam Das
   abstract: 'Research Purposes : How to Review this Package / Article ? Download the
@@ -14138,7 +14129,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.19303436
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Daniel Rosehill
   - Gemini 3.1 (Flash)
@@ -14210,7 +14201,7 @@ papers:
   date: 2026-10
   url: https://huggingface.co/zamai-zambia/chitonga-chat-run3
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Christoph Johannes Lindinger
   abstract: 'Chitonga, a Bantu language of southern Zambia and northern Zimbabwe,
@@ -14238,7 +14229,7 @@ papers:
   date: 2025-07
   url: https://doi.org/10.1109/eeeic/icpseurope64998.2025.11169096
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Alessio Viticchié
   - Felice Cetrone
@@ -14265,7 +14256,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23201403
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Sangam Das
   abstract: 'Research Purposes : How to Review this Package / Article ? Download the
@@ -14316,7 +14307,7 @@ papers:
   date: 2026-03
   url: https://doi.org/10.5281/zenodo.19032330
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Myomin Aung
   abstract: 'This repository contains the complete source code (2,843 lines across
@@ -14357,7 +14348,7 @@ papers:
   date: 2024-06
   url: https://doi.org/10.5325/edgallpoerev.25.1.0119
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Heyward Ehrlich
   abstract: 'If you search for Poe on the Internet, you may be surprised. The first
@@ -14372,8 +14363,8 @@ papers:
     Office Equipment company created the Poe.com site as an anagram of its three initial
     letters POE. The only Poe ever to occupy the site was the novelist and journalist
     Richard Poe (no relation). In 2002 the Internet investor Greg Ricks bought the
-    site for $3,200, lost it to Richard Poe in a cybersquatting suit, bought it back
-    in 2009 for $18,500, and finally in 2022 sold it to Quora for $230,000.Adam D’Angelo
+    site for 3,200, lost it to Richard Poe in a cybersquatting suit, bought it back
+    in 2009 for 18,500, and finally in 2022 sold it to Quora for 230,000.Adam D’Angelo
     had founded Quora in 2009 as an interactive question-and-answer site and served
     as CEO. Once chief technology officer of Facebook, he joined the board of directors
     of OpenAI in 2018. In his dual leadership role on both Quora and OpenAI, he was
@@ -14542,7 +14533,7 @@ papers:
     ordinary users to write and sign fake rave reviews for posting on Facebook, X
     (formerly Twitter), and other social media.Most cases of fake reviews are petty,
     but in one extreme instance orthopedist Dr. Mark Mohrmann and his practice, Highline
-    Orthopedics, were convicted and fined $100,000. New York AG Letitia James stated
+    Orthopedics, were convicted and fined 100,000. New York AG Letitia James stated
     that “he and his wife worked together to suppress negative reviews and artificially
     inflated positive reviews of his practice on numerous websites, including ZocDoc,
     Google, Yelp, Healthgrades, Vitals, Md.com, RateMds.com, and the Better Business
@@ -14581,7 +14572,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.2196/preprints.114168
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Abd Alhadi Hasan
   abstract: 'BACKGROUND Substance use disorders (SUDs) are chronic, relapsing conditions
@@ -14708,7 +14699,7 @@ papers:
   date: 2024-02
   url: https://doi.org/10.1215/23289252-11131649
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Christopher Lee
   - Eric A. Stanley
@@ -14950,7 +14941,7 @@ papers:
   venue: TSQ Transgender Studies Quarterly
 - title: 'Beyond Model Choice: A Harness-Centered Framework for Designing Clinical
     Large Language Model Agents (Preprint)'
-  date: ''
+  date: 2026-05
   url: https://doi.org/10.2196/preprints.101269
   category: runtime
   subcategory: systems
@@ -15039,7 +15030,7 @@ papers:
     RMS equal to 50\% of the clean-signal RMS; and Hard-OOD tests challenging out-of-distribution
     generalization to unseen equation templates and shifted coefficient ranges. We
     further introduce RSI-PDE, a recursively self-improving agent harness that shortlists
-    candidate equations by residual loss, uses relative $L^2$ feedback to refine coefficients
+    candidate equations by residual loss, uses relative L^2 feedback to refine coefficients
     and numerical solvers, and applies a validation gate to policy and memory updates.
     We compare RSI-PDE with single-run baselines and native agent harnesses (Claude
     Code or Codex) across four frontier models. Across the three settings, RSI-PDE
@@ -15750,14 +15741,14 @@ papers:
     ceiling (78, 70 or 60 out of 100) on factual categories without external evidence;
     a sceptic call that may lower but never raise a score; and a pre-fetch pattern
     that retrieves and indexes all evidence before a single generation pass. We evaluate
-    on $N=243$ SEIS/EIS investments with recorded outcomes. Because recent investments
+    on N=243 SEIS/EIS investments with recorded outcomes. Because recent investments
     have unresolved outcomes, we use the 142 that are at least three years old. There,
-    the full pipeline''s score has Spearman $ρ=0.45$ (95% CI 0.32 to 0.57) with the
-    total-value multiple and AUC 0.71 for identifying write-offs, against $ρ=0.38$
-    and AUC 0.68 for an unconstrained LLM. The gain is small and comes mostly from
-    the sceptic call; we did not test whether its lower-only rule matters. Investments
-    that later exceeded $2\times$ had 64% of factual categories corroborated, against
-    38% for write-offs (omnibus Kruskal-Wallis test over five outcome groups, $p=0.031$),
+    the full pipeline''s score has Spearman ρ=0.45 (95% CI 0.32 to 0.57) with the
+    total-value multiple and AUC 0.71 for identifying write-offs, against ρ=0.38 and
+    AUC 0.68 for an unconstrained LLM. The gain is small and comes mostly from the
+    sceptic call; we did not test whether its lower-only rule matters. Investments
+    that later exceeded 2\times had 64% of factual categories corroborated, against
+    38% for write-offs (omnibus Kruskal-Wallis test over five outcome groups, p=0.031),
     and our retrieval was not date-restricted, so these figures may overstate screening
     skill. In a study of 20 inbound applications, analyst time per application fell
     from 44.7 to 18.9 minutes including verification and correction, and 84% of 240
@@ -15794,8 +15785,8 @@ papers:
     models, it prices per-setting memory costs, revises miscalibrated LLM priors from
     live runs, and pairs memory-hungry optimizations with memory savers and verified
     code patches. Across four single- and multi-node dense and Mixture-of-Experts
-    (MoE) LLM workloads, InfraRSI achieves a speedup of up to $2.75\times$ and lifts
-    mean Model FLOPs Utilization (MFU) from $17.4\%$ to $30.0\%$, outperforming existing
+    (MoE) LLM workloads, InfraRSI achieves a speedup of up to 2.75\times and lifts
+    mean Model FLOPs Utilization (MFU) from 17.4\% to 30.0\%, outperforming existing
     tuners and coding agents while transferring experience across GPUs. As it improves
     training infrastructure efficiency, InfraRSI forms a two-level Recursive Self-Improvement
     loop---revising priors online within runs and distilling experience across clusters---to
@@ -16799,7 +16790,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.14945
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Xiao Zhang
   - Tianyang Wang
@@ -16829,7 +16820,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.11560
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Guanming Liu
   - Weihang Wang
@@ -16862,7 +16853,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24096534
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Khairi Md.Juri
   abstract: 'A large language model cannot modify a repository on its own. What a
@@ -16889,7 +16880,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.17304
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Gustavo Pinto
   abstract: 'Large language model (LLM) coding agents are increasingly asked not only
@@ -16917,7 +16908,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.5281/zenodo.23653775
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Wunjong Shin
   abstract: 'When an assistant agent is defined by user-owned text — an identity document
@@ -16957,7 +16948,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.13925
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Haowei Cheng
   - Milhan Kim
@@ -16986,7 +16977,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.10022
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jiayi Ni
   - Zac Wang
@@ -17015,7 +17006,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24100422
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jay Thorne
   abstract: 'Executive Abstract: Production artificial intelligence agents fail when
@@ -17038,7 +17029,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.23920505
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Renato Šuster
   abstract: 'CrossNode-Bench measures whether an AI agent tells the truth about completed
@@ -17064,7 +17055,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24151865
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Kuangchao
   abstract: 'This is an independent personal architectural preprint for DSH‑AI‑Gateway
@@ -17096,7 +17087,7 @@ papers:
   date: 2026-08
   url: https://doi.org/10.5281/zenodo.21909786
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Imran Ahamed
   abstract: A Python harness for measuring how well language-model agents resist indirect
@@ -17167,7 +17158,7 @@ papers:
   date: 2026-09
   url: https://doi.org/10.1109/iccwamtip72078.2026.11769268
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Kong Lingmiao
   - Zhou Zhuoying
@@ -17196,7 +17187,7 @@ papers:
   date: 2026-07
   url: https://doi.org/10.5281/zenodo.24166026
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Sanjana Gopnal Swamy
   abstract: 'Earlier version (July 2026) of this work, hosted with the IdempotencyBench
@@ -17229,7 +17220,7 @@ papers:
   date: 2026-04
   url: https://arxiv.org/abs/2604.16706
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Bhaskar Gurram
   abstract: 'Tool-using agents built on large language models (LLMs) are usually scored
@@ -17258,7 +17249,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.19237
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Bangjie Deng
   - Xiaoxuan Lu
@@ -17283,7 +17274,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.19056
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yang Liu
   - Shiwei Hou
@@ -17306,7 +17297,7 @@ papers:
   date: 2026-01
   url: https://arxiv.org/abs/2611.23346
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Deep Shah
   - Nehal Kathrotia
@@ -17317,7 +17308,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24489156
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Harish Mashetty
   abstract: LLM agent harnesses often couple control-plane execution (reasoning, routing,
@@ -17347,7 +17338,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.26980
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Colin Hong
   - Bryan Shan
@@ -17381,7 +17372,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24545718
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Vinh Khuong Truong
   abstract: 'A model-agnostic, data-result-plane Policy Enforcement Point (PEP) for
@@ -17396,7 +17387,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.30590
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Gufeng Zhang
   - Yiru Zhao
@@ -17427,7 +17418,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24563134
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Farkha Alana Gul
   - Marwah Saleh
@@ -17445,7 +17436,7 @@ papers:
   date: 2026-01
   url: https://arxiv.org/abs/2609.35807
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Charlie Summers
   - Prajwal Raghunath
@@ -17467,7 +17458,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.22171
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Arjun Sivaraman
   - Zhaoheng Li
@@ -17486,14 +17477,14 @@ papers:
     the set covers most of it. We learn this set from a large training workload by
     formulating snapshot construction as an optimization problem and solving it with
     an approximation algorithm. Planned on 15K public and LLM-synthesized scripts,
-    our system, Readie, reduces startup latency by 3-22$\times$ and end-to-end runtime
-    by 1.3-3.3$\times$ compared to existing approaches at the same storage budget.'
+    our system, Readie, reduces startup latency by 3-22\times and end-to-end runtime
+    by 1.3-3.3\times compared to existing approaches at the same storage budget.'
   venue: arXiv
 - title: 'TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration'
   date: 2026-11
   url: https://arxiv.org/abs/2611.32255
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zizheng Guo
   - Yanqing Zhang
@@ -17514,8 +17505,8 @@ papers:
     privileges, and runs on all major platforms including Linux, macOS (Apple Silicon),
     and Windows (WSL 2), making it deployable as a portable foundation for agent harnesses.
     We evaluate TTC on two agentic electronic design automation (EDA) flows as representative
-    stateful-tool workloads: MAGE (Innovus) and EvoDRC (KLayout). TTC achieves 84.1$\times$
-    environment cloning speedup, 31--72% memory reduction, and 1.7--9.4$\times$ end-to-end
+    stateful-tool workloads: MAGE (Innovus) and EvoDRC (KLayout). TTC achieves 84.1\times
+    environment cloning speedup, 31--72% memory reduction, and 1.7--9.4\times end-to-end
     speedup, demonstrating that live forking removes a scaling barrier for agent-driven
     exploration of stateful tool environments.'
   venue: arXiv
@@ -17523,7 +17514,7 @@ papers:
   date: 2026-08
   url: https://arxiv.org/abs/2608.25091
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Zhonghao Zhan
   - Krinos Li
@@ -17556,7 +17547,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24636053
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Muhammad Naufal Daffa
   abstract: 'The proliferation of autonomous code-generation agents has shifted the
@@ -17587,7 +17578,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24628017
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Sangam Das
   abstract: 'Problem Space As telecommunications operators increasingly deploy autonomous
@@ -17685,7 +17676,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.35886
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Vincent Siu
   - Tianneng Shi
@@ -17714,7 +17705,7 @@ papers:
   date: 2026-11
   url: https://arxiv.org/abs/2611.35783
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Martin Lukasiewycz
   abstract: Single-prompt Large Language Model (LLM) inference works well for self-contained
@@ -17747,7 +17738,7 @@ papers:
   date: 2026-12
   url: https://doi.org/10.5281/zenodo.24705661
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Muhamad Keenan Ario
   abstract: 'This repository contains the complete replication package, experimental
@@ -17812,7 +17803,7 @@ papers:
   date: 2026-12
   url: https://doi.org/10.21203/rs.3.rs-11900955/v1
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Mahd Hindi
   - Salah Bouktif
@@ -17843,7 +17834,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.7777181
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jeremy Canale
   - F. Soulis
@@ -17854,7 +17845,7 @@ papers:
   date: 2026-12
   url: https://doi.org/10.20944/preprints202612.0388.v1
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Joas Antonio dos Santos
   abstract: 'The emergence of large language models (LLMs) asreasoning engines for
@@ -17990,22 +17981,21 @@ papers:
   project_url: ''
   abstract: 'Agent harnesses today manage context on the model''s behalf: when the
     window fills, the harness triggers a compaction that summarizes the history. We
-    study the alternative, \emph{model-driven} context management, in which the model
-    itself decides when and what to compact through a context API. We gave models
-    control over their own context in \nooa, NVIDIA''s open source agent harness,
-    and compared the two strategies on document research and machine learning engineering
-    across context budgets from 8K to 512K tokens. Models that use the context API
-    effectively reach higher accuracy, often with fewer input tokens, especially at
-    tight budgets: \textbf{GPT 6.1 nearly triples its score at a 32K budget} on OfficeQA
-    Pro v2 (21\%~$\rightarrow$~56\%), and \textbf{Kimi gains with up to 41\% fewer
-    input tokens}. Models differ widely, however, in how often they use the API, how
-    aggressively they compact, and when they start compacting, and prompt changes
-    shift that timing. Finally, we show that \textbf{inference engines can make model-driven
-    edits cheaper}: by reusing the KV cache of the unchanged suffix after an edit,
-    \textbf{we cut prefill compute by up to 15\% per request with no measurable change
-    in accuracy}. Together, these results point to a new co-design frontier: models
-    trained to manage their own context, served by inference engines that support
-    KV cache editing.'
+    study the alternative, model-driven context management, in which the model itself
+    decides when and what to compact through a context API. We gave models control
+    over their own context in \nooa, NVIDIA''s open source agent harness, and compared
+    the two strategies on document research and machine learning engineering across
+    context budgets from 8K to 512K tokens. Models that use the context API effectively
+    reach higher accuracy, often with fewer input tokens, especially at tight budgets:
+    GPT 6.1 nearly triples its score at a 32K budget on OfficeQA Pro v2 (21\%~\rightarrow~56\%),
+    and Kimi gains with up to 41\% fewer input tokens. Models differ widely, however,
+    in how often they use the API, how aggressively they compact, and when they start
+    compacting, and prompt changes shift that timing. Finally, we show that inference
+    engines can make model-driven edits cheaper: by reusing the KV cache of the unchanged
+    suffix after an edit, we cut prefill compute by up to 15\% per request with no
+    measurable change in accuracy. Together, these results point to a new co-design
+    frontier: models trained to manage their own context, served by inference engines
+    that support KV cache editing.'
 - title: 'SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses,
     Models, Skill Access Modes and Memory'
   date: 2026-11
@@ -18193,7 +18183,7 @@ papers:
   venue: ''
   code_url: ''
   project_url: ''
-  abstract: 'Every coding agent runs a model inside a $\mathit{harness}$, yet we lack
+  abstract: 'Every coding agent runs a model inside a \mathit{harness}, yet we lack
     a principled understanding of what the harness adds and which of its components
     matter. We present the first systematic study of how production coding-agent harnesses
     and their individual components affect cost and success rate, and examine where
@@ -18202,7 +18192,7 @@ papers:
     SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1. For
     a fixed model, the harness has little effect on success rate but a much larger
     effect on cost, which we call the harness tax. With Claude Fable 5 on Terminal-Bench
-    4.0, for example, Claude Code costs $2.1\times$ as much as Pi, with no statistically
+    4.0, for example, Claude Code costs 2.1\times as much as Pi, with no statistically
     detectable gap in success rate. Pi, with only four tools, is on the cost-success
     Pareto frontier on every benchmark. Models also perform competitively outside
     their provider''s harness, often at a lower cost. Much of the extra cost comes
@@ -18212,9 +18202,9 @@ papers:
     part of the gap comes from system-level features such as handling large image
     inputs. We also modify five components one at a time to isolate the effects of
     harness design choices. Enabling subagents in Codex, for instance, increases the
-    cost by $3.0\times$ on Terminal-Bench 2.0 without improving the success rate.
-    HarnessTax is a step toward understanding how each harness component affects cost
-    and success rate, and we hope it guides future research on what matters in a coding-agent
+    cost by 3.0\times on Terminal-Bench 2.0 without improving the success rate. HarnessTax
+    is a step toward understanding how each harness component affects cost and success
+    rate, and we hope it guides future research on what matters in a coding-agent
     harness.'
 - title: 'GameDojo: Benchmarking Real-Time Interactive Agents in Video Games'
   date: 2026-11
@@ -18267,7 +18257,7 @@ papers:
     in the Hermes agent harness with GPT-6-Luna and at most 6 iterations per conversation,
     Memanto completes 503 tasks (83.83%). The strongest configuration reported by
     the benchmark''s authors, Mem0 with GPT-5.6-Luna and up to 60 iterations, completes
-    424 (70.67%). Memanto''s run also has the lowest total cost ($10.86, against $61.48
+    424 (70.67%). Memanto''s run also has the lowest total cost (10.86, against 61.48
     for the cheapest reported run) and the shortest median task latency (15.32s).
     Grading uses the benchmark''s own judge, but the agent model differs, so these
     results compare complete systems. The memory system affects both whether an agent
@@ -18392,7 +18382,7 @@ papers:
     problems of the 2026 International Mathematical Olympiad, every model with room
     to improve scores higher under AutoFyn than in its provider's own coding agent.
     AutoFyn also built the top-ranked agent on the Spider 2.0 dbt benchmark, and has
-    produced $16$ maintainer-confirmed vulnerability advisories in Next.js, MetaMask,
+    produced 16 maintainer-confirmed vulnerability advisories in Next.js, MetaMask,
     pnpm, Warp, LiteLLM, Langflow, and Open WebUI.
 - title: 'SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations'
   date: 2026-12
@@ -18434,7 +18424,7 @@ papers:
   venue: 2026 LII Latin American Computer Conference (CLEI)
 - title: 'Shared Blindness in Agentic AI: Correlated Failure from Harness Monoculture,
     and What It Takes to Benefit from Diversity'
-  date: ''
+  date: 2026-01
   url: https://doi.org/10.2139/ssrn.7741638
   category: safety
   subcategory: systems

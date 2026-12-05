@@ -153,18 +153,18 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**443 papers** across **9 categories**.  
-Sources: **arXiv** 327 (74%).  
+**550 papers** across **9 categories**.  
+Sources: **arXiv** 415 (75%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| runtime | **353** | 334 | ████████████ |
-| safety | **30** | 22 | █░░░░░░░░░░░ |
+| runtime | **458** | 450 | ████████████ |
+| safety | **31** | 28 | █░░░░░░░░░░░ |
 | method | **21** | 21 | █░░░░░░░░░░░ |
 | evaluation | **13** | 13 | █░░░░░░░░░░░ |
-| interface | **12** | 9 | █░░░░░░░░░░░ |
+| interface | **13** | 10 | █░░░░░░░░░░░ |
 | context | **8** | 8 | █░░░░░░░░░░░ |
 | application | **2** | 2 | █░░░░░░░░░░░ |
 | orchestration | **2** | 2 | █░░░░░░░░░░░ |
@@ -174,17 +174,19 @@ Sources: **arXiv** 327 (74%).
 
 | Year | Papers | |
 |------|--------|-|
+| 2013 | 1 | █░░░░░░░░░░░ |
+| 2015 | 1 | █░░░░░░░░░░░ |
 | 2024 | 2 | █░░░░░░░░░░░ |
-| 2025 | 10 | █░░░░░░░░░░░ |
-| 2026 | 412 | ████████████ |
+| 2025 | 11 | █░░░░░░░░░░░ |
+| 2026 | 535 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Runtime | 353 | 27.8/mo | 95% | 4766 |
-| Safety | 30 | 1.8/mo | 73% | 2173 |
-| Interface | 12 | 0.8/mo | 75% | 875 |
+| Runtime | 458 | 37.5/mo | 98% | 5623 |
+| Safety | 31 | 2.3/mo | 90% | 2790 |
+| Interface | 13 | 0.8/mo | 77% | 977 |
 | Application | 2 | 0.2/mo | 100% | 100 |
 | Context | 8 | 0.7/mo | 100% | 100 |
 | Evaluation | 13 | 1.1/mo | 100% | 100 |
@@ -196,29 +198,29 @@ Sources: **arXiv** 327 (74%).
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| orchestration | 32 | 1.07 |
-| control plane | 3 | 1.07 |
-| meta access | 1 | 1.07 |
-| harness | 395 | 1.05 |
-| tool | 200 | 1.04 |
-| runtime | 207 | 1.03 |
-| context | 133 | 1.03 |
-| agent | 412 | 1.01 |
+| orchestration | 36 | 1.03 |
+| control plane | 3 | 1.03 |
+| meta access | 1 | 1.03 |
+| tool | 253 | 1.02 |
+| context | 164 | 1.02 |
+| harness | 503 | 1.01 |
+| runtime | 250 | 1.01 |
+| agent | 534 | 1.0 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
-| arXiv (Cornell University) | 85 |
-| Zenodo (CERN European Organization for Nuclear Research) | 54 |
-| SSRN Electronic Journal | 7 |
-| Preprints.org | 6 |
+| arXiv (Cornell University) | 93 |
+| Zenodo (CERN European Organization for Nuclear Research) | 67 |
+| SSRN Electronic Journal | 9 |
+| Preprints.org | 7 |
+| arXiv | 7 |
 | Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP) | 2 |
+| Research Square | 2 |
 | Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP) | 2 |
 | CIKM 2026 | 1 |
 | SIGIR 2026 | 1 |
-| NeurIPS 2026. Code | 1 |
-| CRAN: Contributed Packages | 1 |
 
 ### Research gaps (thinnest cells)
 
@@ -230,7 +232,7 @@ Sources: **arXiv** 327 (74%).
 | `application/method` | 2 |
 | `method/experiment` | 2 |
 
-*Generated 2026-11 by `scripts/standard_stats.py`.*
+*Generated 2026-12 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 

@@ -1,22 +1,22 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-11-10  
-**Window:** since 2025-11 — 413 of 443 papers
+**Generated:** 2026-12-05  
+**Window:** since 2025-12 — 536 of 550 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| orchestration | 32 | 32 | 1.1× |
-| control plane | 3 | 3 | 1.1× |
-| meta access | 1 | 1 | 1.1× |
-| agent | 412 | 439 | 1.0× |
-| harness | 395 | 405 | 1.0× |
-| runtime | 207 | 215 | 1.0× |
-| tool | 200 | 206 | 1.0× |
-| context | 133 | 139 | 1.0× |
-| permission | 17 | 19 | 1.0× |
-| sandbox | 29 | 33 | 0.9× |
+| agent | 534 | 546 | 1.0× |
+| harness | 503 | 509 | 1.0× |
+| tool | 253 | 254 | 1.0× |
+| runtime | 250 | 254 | 1.0× |
+| context | 164 | 165 | 1.0× |
+| sandbox | 42 | 43 | 1.0× |
+| orchestration | 36 | 36 | 1.0× |
+| permission | 21 | 22 | 1.0× |
+| control plane | 3 | 3 | 1.0× |
+| meta access | 1 | 1 | 1.0× |
 
 ## 📈 Fastest-Growing Cells
 

@@ -60,22 +60,22 @@
   {
    "id": "interface",
    "name": "Interfaces & Meta-Access",
-   "count": 12,
+   "count": 13,
    "trajectory": {
     "2024": 2,
     "2025": 1,
-    "2026": 9
+    "2026": 10
    },
    "momentum": {
     "id": "interface",
     "name": "Interface",
-    "total": 12,
-    "recent": 9,
+    "total": 13,
+    "recent": 10,
     "prior": 1,
-    "growth_pct": 800.0,
-    "recent_share": 0.75,
+    "growth_pct": 900.0,
+    "recent_share": 0.769,
     "papers_per_month": 0.8,
-    "score": 875.0
+    "score": 976.9
    }
   },
   {
@@ -119,41 +119,43 @@
   {
    "id": "runtime",
    "name": "Agent Runtimes & Harnesses",
-   "count": 353,
+   "count": 458,
    "trajectory": {
-    "2025": 8,
-    "2026": 333
+    "2025": 9,
+    "2026": 449
    },
    "momentum": {
     "id": "runtime",
     "name": "Runtime",
-    "total": 353,
-    "recent": 334,
-    "prior": 7,
-    "growth_pct": 4671.4,
-    "recent_share": 0.946,
-    "papers_per_month": 27.8,
-    "score": 4766.0
+    "total": 458,
+    "recent": 450,
+    "prior": 8,
+    "growth_pct": 5525.0,
+    "recent_share": 0.983,
+    "papers_per_month": 37.5,
+    "score": 5623.3
    }
   },
   {
    "id": "safety",
    "name": "Safety, Permissions & Sandboxing",
-   "count": 30,
+   "count": 31,
    "trajectory": {
+    "2013": 1,
+    "2015": 1,
     "2025": 1,
-    "2026": 22
+    "2026": 28
    },
    "momentum": {
     "id": "safety",
     "name": "Safety",
-    "total": 30,
-    "recent": 22,
+    "total": 31,
+    "recent": 28,
     "prior": 1,
-    "growth_pct": 2100.0,
-    "recent_share": 0.733,
-    "papers_per_month": 1.8,
-    "score": 2173.3
+    "growth_pct": 2700.0,
+    "recent_share": 0.903,
+    "papers_per_month": 2.3,
+    "score": 2790.3
    }
   },
   {
@@ -178,9 +180,9 @@
  ],
  "subcategories": [
   {
-   "id": "",
-   "name": "",
-   "count": 176
+   "id": "application",
+   "name": "Application",
+   "count": 210
   },
   {
    "id": "development",
@@ -205,7 +207,7 @@
   {
    "id": "systems",
    "name": "Systems",
-   "count": 197
+   "count": 270
   },
   {
    "id": "theory",
@@ -215,14 +217,29 @@
  ],
  "timeline": [
   [
+   "2013-12",
+   "safety",
+   "systems"
+  ],
+  [
+   "2015-06",
+   "safety",
+   "systems"
+  ],
+  [
    "2024-02",
    "interface",
-   ""
+   "application"
   ],
   [
    "2024-06",
    "interface",
-   ""
+   "application"
+  ],
+  [
+   "2025-01",
+   "runtime",
+   "systems"
   ],
   [
    "2025-01",
@@ -232,12 +249,12 @@
   [
    "2025-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2025-07",
    "interface",
-   ""
+   "application"
   ],
   [
    "2025-09",
@@ -257,12 +274,12 @@
   [
    "2025-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2025-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2025-10",
@@ -272,82 +289,97 @@
   [
    "2025-12",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "application"
   ],
   [
    "2026-01",
@@ -355,14 +387,74 @@
    "systems"
   ],
   [
-   "2026-02",
+   "2026-01",
    "runtime",
-   ""
+   "systems"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "safety",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "safety",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "safety",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "safety",
+   "systems"
+  ],
+  [
+   "2026-01",
+   "safety",
+   "systems"
   ],
   [
    "2026-02",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-02",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-02",
+   "runtime",
+   "systems"
   ],
   [
    "2026-02",
@@ -387,22 +479,27 @@
   [
    "2026-03",
    "interface",
-   ""
+   "application"
   ],
   [
    "2026-03",
    "interface",
-   ""
+   "application"
   ],
   [
    "2026-03",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-03",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-03",
+   "runtime",
+   "systems"
   ],
   [
    "2026-03",
@@ -432,37 +529,57 @@
   [
    "2026-04",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-04",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-04",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-04",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-04",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-04",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-04",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-04",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-04",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-04",
+   "runtime",
+   "systems"
   ],
   [
    "2026-04",
@@ -486,12 +603,7 @@
   ],
   [
    "2026-04",
-   "runtime",
-   "systems"
-  ],
-  [
-   "2026-04",
-   "runtime",
+   "safety",
    "systems"
   ],
   [
@@ -517,117 +629,122 @@
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-05",
    "runtime",
    "method"
+  ],
+  [
+   "2026-05",
+   "runtime",
+   "systems"
   ],
   [
    "2026-05",
@@ -747,117 +864,122 @@
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-06",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-06",
+   "runtime",
+   "systems"
   ],
   [
    "2026-06",
@@ -937,87 +1059,97 @@
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-07",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-07",
+   "runtime",
+   "application"
   ],
   [
    "2026-07",
    "runtime",
    "method"
+  ],
+  [
+   "2026-07",
+   "runtime",
+   "systems"
   ],
   [
    "2026-07",
@@ -1127,107 +1259,122 @@
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-08",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-08",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-08",
+   "runtime",
+   "application"
   ],
   [
    "2026-08",
    "runtime",
    "method"
+  ],
+  [
+   "2026-08",
+   "runtime",
+   "systems"
   ],
   [
    "2026-08",
@@ -1362,7 +1509,7 @@
   [
    "2026-09",
    "interface",
-   ""
+   "application"
   ],
   [
    "2026-09",
@@ -1402,172 +1549,182 @@
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-09",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-09",
+   "runtime",
+   "application"
   ],
   [
    "2026-09",
    "runtime",
    "method"
+  ],
+  [
+   "2026-09",
+   "runtime",
+   "systems"
   ],
   [
    "2026-09",
@@ -1762,17 +1919,17 @@
   [
    "2026-10",
    "interface",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "interface",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "interface",
-   ""
+   "application"
   ],
   [
    "2026-10",
@@ -1832,97 +1989,102 @@
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "application"
   ],
   [
    "2026-10",
@@ -2211,6 +2373,146 @@
   ],
   [
    "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
    "safety",
    "method"
   ],
@@ -2262,6 +2564,11 @@
   [
    "2026-11",
    "interface",
+   "application"
+  ],
+  [
+   "2026-11",
+   "interface",
    "method"
   ],
   [
@@ -2272,27 +2579,317 @@
   [
    "2026-11",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-11",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-11",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-11",
    "runtime",
-   ""
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
   ],
   [
    "2026-11",
    "runtime",
    "method"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
   ],
   [
    "2026-11",
@@ -2332,28 +2929,71 @@
   [
    "2026-11",
    "safety",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
    "systems"
   ]
  ],
  "venues": [
   {
    "name": "arXiv (Cornell University)",
-   "papers": 85
+   "papers": 93
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 54
+   "papers": 67
   },
   {
    "name": "SSRN Electronic Journal",
-   "papers": 7
+   "papers": 9
   },
   {
    "name": "Preprints.org",
-   "papers": 6
+   "papers": 7
+  },
+  {
+   "name": "arXiv",
+   "papers": 7
   },
   {
    "name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "papers": 2
+  },
+  {
+   "name": "Research Square",
    "papers": 2
   },
   {
@@ -2387,86 +3027,78 @@
   {
    "name": "2025 IEEE 19th International Conference on Application of Information and Communication Technologies (AICT)",
    "papers": 1
-  },
-  {
-   "name": "2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)",
-   "papers": 1
-  },
-  {
-   "name": "2026 International Conference on Advanced Computing Technologies (ICACT)",
-   "papers": 1
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "orchestration",
-   "recent": 32,
-   "total": 32,
-   "burst_score": 1.07,
-   "recent_share": 0.0775
+   "recent": 36,
+   "total": 36,
+   "burst_score": 1.03,
+   "recent_share": 0.0672
   },
   {
    "keyword": "control plane",
    "recent": 3,
    "total": 3,
-   "burst_score": 1.07,
-   "recent_share": 0.0073
+   "burst_score": 1.03,
+   "recent_share": 0.0056
   },
   {
    "keyword": "meta access",
    "recent": 1,
    "total": 1,
-   "burst_score": 1.07,
-   "recent_share": 0.0024
-  },
-  {
-   "keyword": "harness",
-   "recent": 395,
-   "total": 405,
-   "burst_score": 1.05,
-   "recent_share": 0.9564
+   "burst_score": 1.03,
+   "recent_share": 0.0019
   },
   {
    "keyword": "tool",
-   "recent": 200,
-   "total": 206,
-   "burst_score": 1.04,
-   "recent_share": 0.4843
-  },
-  {
-   "keyword": "runtime",
-   "recent": 207,
-   "total": 215,
-   "burst_score": 1.03,
-   "recent_share": 0.5012
+   "recent": 253,
+   "total": 254,
+   "burst_score": 1.02,
+   "recent_share": 0.472
   },
   {
    "keyword": "context",
-   "recent": 133,
-   "total": 139,
-   "burst_score": 1.03,
-   "recent_share": 0.322
+   "recent": 164,
+   "total": 165,
+   "burst_score": 1.02,
+   "recent_share": 0.306
+  },
+  {
+   "keyword": "harness",
+   "recent": 503,
+   "total": 509,
+   "burst_score": 1.01,
+   "recent_share": 0.9384
+  },
+  {
+   "keyword": "runtime",
+   "recent": 250,
+   "total": 254,
+   "burst_score": 1.01,
+   "recent_share": 0.4664
   },
   {
    "keyword": "agent",
-   "recent": 412,
-   "total": 439,
-   "burst_score": 1.01,
-   "recent_share": 0.9976
-  },
-  {
-   "keyword": "permission",
-   "recent": 17,
-   "total": 19,
-   "burst_score": 0.96,
-   "recent_share": 0.0412
+   "recent": 534,
+   "total": 546,
+   "burst_score": 1.0,
+   "recent_share": 0.9963
   },
   {
    "keyword": "sandbox",
-   "recent": 29,
-   "total": 33,
-   "burst_score": 0.94,
-   "recent_share": 0.0702
+   "recent": 42,
+   "total": 43,
+   "burst_score": 1.0,
+   "recent_share": 0.0784
+  },
+  {
+   "keyword": "permission",
+   "recent": 21,
+   "total": 22,
+   "burst_score": 0.98,
+   "recent_share": 0.0392
   }
  ]
 }

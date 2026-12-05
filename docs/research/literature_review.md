@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-10  
-**Corpus:** 443 papers across 9 categories
+**Generated:** 2026-12-05  
+**Corpus:** 550 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Agent Runtimes & Harnesses | 353 |
-| 2 | Safety, Permissions & Sandboxing | 30 |
+| 1 | Agent Runtimes & Harnesses | 458 |
+| 2 | Safety, Permissions & Sandboxing | 31 |
 | 3 | Methods & Architectures | 21 |
-| 4 | Evaluation & Benchmarks | 13 |
-| 5 | Interfaces & Meta-Access | 12 |
+| 4 | Interfaces & Meta-Access | 13 |
+| 5 | Evaluation & Benchmarks | 13 |
 | 6 | Context & State Management | 8 |
 | 7 | Applications | 2 |
 | 8 | Surveys & Taxonomies | 2 |
 
-**Time span:** 2024–2026 (median year 2025)
-**Dominant aspects:** Systems (197),  (176), Methods & Architectures (53)
+**Time span:** 2013–2026 (median year 2024)
+**Dominant aspects:** Systems (270), Applications (210), Methods & Architectures (53)
 
 ---
 
@@ -29,9 +29,9 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Runtime | 353 | 334 | 7 | +4671% | 95% | 27.8 |
-| Safety | 30 | 22 | 1 | +2100% | 73% | 1.8 |
-| Interface | 12 | 9 | 1 | +800% | 75% | 0.8 |
+| Runtime | 458 | 450 | 8 | +5525% | 98% | 37.5 |
+| Safety | 31 | 28 | 1 | +2700% | 90% | 2.3 |
+| Interface | 13 | 10 | 1 | +900% | 77% | 0.8 |
 | Application | 2 | 2 | 0 | — | 100% | 0.2 |
 | Context | 8 | 8 | 0 | — | 100% | 0.7 |
 | Evaluation | 13 | 13 | 0 | — | 100% | 1.1 |
@@ -61,19 +61,19 @@
 
 ### Agent Runtimes & Harnesses (`runtime`)
 
-**Corpus size:** 353 papers
+**Corpus size:** 458 papers
 
 **Recent papers:**
 
-- [2026-11] Can Coding Agents Sustain Continual Evolution without Forgetting? — https://arxiv.org/abs/2611.03219
-- [2026-11] ScienceVision: Can AI Observe and Reason Like a Scientist? — https://arxiv.org/abs/2611.04087
-- [2026-11] HLSClaw: Bringing Vibe Coding to High-Level Synthesis through Skill-Based Agentic Harness — https://arxiv.org/abs/2611.02784
+- [2026-12] Web3D-Benchmark: Replication Package and Evaluation Harness for Autonomous LLM Agents in Intera — https://doi.org/10.5281/zenodo.24705661
+- [2026-12] AIM–TRACE–CAP: a taxonomy and systematic review of the harness improvement process for large la — https://doi.org/10.21203/rs.3.rs-11900955/v1
+- [2026-12] AI Harness Engineering for Cybersecurity: A Reference Architecture and Development Methodology — https://doi.org/10.20944/preprints202612.0388.v1
 
 ---
 
 ### Safety, Permissions & Sandboxing (`safety`)
 
-**Corpus size:** 30 papers
+**Corpus size:** 31 papers
 
 **Recent papers:**
 
@@ -95,6 +95,18 @@
 
 ---
 
+### Interfaces & Meta-Access (`interface`)
+
+**Corpus size:** 13 papers
+
+**Recent papers:**
+
+- [2026-11] The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Cha — https://arxiv.org/abs/2611.08428
+- [2026-11] Reducing Telecom AI Token and Compute Costs: Protected Incremental Inference for AT&T AI Gatewa — https://doi.org/10.5281/zenodo.24628017
+- [2026-10] Evolving Agent Interfaces — https://arxiv.org/abs/2610.28601
+
+---
+
 ### Evaluation & Benchmarks (`evaluation`)
 
 **Corpus size:** 13 papers
@@ -104,18 +116,6 @@
 - [2026-11] Do Agents Still Follow the Rules? Benchmarking Rule Compliance under Agent Context Compaction — https://arxiv.org/abs/2611.03223
 - [2026-10] Complex Agents, Shallow Tests: Demystifying and Enhancing Test Adequacy of Agent Harness in the — https://arxiv.org/abs/2610.04921
 - [2026-10] Trial by Trace: Benchmarking AI Agent Harnesses for Reliability and Failure Attribution — https://arxiv.org/abs/2610.32285
-
----
-
-### Interfaces & Meta-Access (`interface`)
-
-**Corpus size:** 12 papers
-
-**Recent papers:**
-
-- [2026-11] The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Cha — https://arxiv.org/abs/2611.08428
-- [2026-10] Evolving Agent Interfaces — https://arxiv.org/abs/2610.28601
-- [2026-10] Web$hell: A Unified Interface for Agentic Web Access — https://arxiv.org/abs/2610.13416
 
 ---
 
