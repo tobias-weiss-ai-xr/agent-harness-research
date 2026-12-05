@@ -113,8 +113,36 @@ SUBCATEGORY_RULES = [
 SUBCATEGORY_FALLBACK = "application"
 
 
-def classify_subcategory(title, abstract=""):
-    """Assign a subcategory using keyword rules against title + abstract."""
+def classify_subcategory(title, abstract="", cfg=None, category=None):
+    """Assign a subcategory.
+
+    With a taxonomy ``cfg`` (dict with ``taxonomy.subcategories`` and
+    optional ``subcategory_keywords``) only labels that are actually
+    configured are returned: keyword match first, then a
+    category-scoped fallback (first configured subcategory of the
+    given category, else the first configured one).  Template labels
+    like "application"/"method" are never emitted in cfg mode.
+
+    Without ``cfg`` the generic keyword rules below apply (portable
+    fallback for repos whose taxonomy uses template labels).
+    """
+    if cfg:
+        subs = (cfg.get("taxonomy") or {}).get("subcategories") or []
+        valid = [s.get("id") for s in subs if s.get("id")]
+        text = f"{title} {abstract}".lower()
+        for rule in (cfg.get("subcategory_keywords") or []):
+            rid = rule.get("id")
+            if rid not in valid:
+                continue
+            for kw in rule.get("keywords", []):
+                if kw and kw.lower() in text:
+                    return rid
+        if category:
+            for s in subs:
+                if s.get("category") == category and s.get("id"):
+                    return s["id"]
+        for sid in valid:
+            return sid
     t_lower = title.lower()
     text = f"{title} {abstract}".lower()
     for subcat, keywords, title_only in SUBCATEGORY_RULES:

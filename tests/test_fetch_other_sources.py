@@ -7,9 +7,17 @@ gate that keeps dateless entries out of papers.yaml (validate_papers.py
 rejects them and fails CI).
 """
 
+import os
+import sys
 from datetime import datetime
 
-from fetch_other_sources import (
+# Self-sufficient import: not every repo's conftest.py puts scripts/fetch
+# on sys.path, so resolve the path relative to this file.
+sys.path.insert(
+    0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                    "scripts", "fetch"))
+
+from fetch_other_sources import (  # noqa: E402
     crossref_date,
     has_valid_date,
     is_usable_entry,
