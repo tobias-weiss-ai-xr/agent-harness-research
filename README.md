@@ -153,14 +153,14 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**550 papers** across **9 categories**.  
+**552 papers** across **9 categories**.  
 Sources: **arXiv** 415 (75%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| runtime | **458** | 450 | ████████████ |
+| runtime | **460** | 452 | ████████████ |
 | safety | **31** | 28 | █░░░░░░░░░░░ |
 | method | **21** | 21 | █░░░░░░░░░░░ |
 | evaluation | **13** | 13 | █░░░░░░░░░░░ |
@@ -178,13 +178,13 @@ Sources: **arXiv** 415 (75%).
 | 2015 | 1 | █░░░░░░░░░░░ |
 | 2024 | 2 | █░░░░░░░░░░░ |
 | 2025 | 11 | █░░░░░░░░░░░ |
-| 2026 | 535 | ████████████ |
+| 2026 | 537 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Runtime | 458 | 37.5/mo | 98% | 5623 |
+| Runtime | 460 | 37.7/mo | 98% | 5648 |
 | Safety | 31 | 2.3/mo | 90% | 2790 |
 | Interface | 13 | 0.8/mo | 77% | 977 |
 | Application | 2 | 0.2/mo | 100% | 100 |
@@ -198,14 +198,14 @@ Sources: **arXiv** 415 (75%).
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| orchestration | 36 | 1.03 |
+| orchestration | 37 | 1.03 |
 | control plane | 3 | 1.03 |
 | meta access | 1 | 1.03 |
-| tool | 253 | 1.02 |
+| tool | 255 | 1.02 |
 | context | 164 | 1.02 |
-| harness | 503 | 1.01 |
-| runtime | 250 | 1.01 |
-| agent | 534 | 1.0 |
+| harness | 505 | 1.01 |
+| runtime | 252 | 1.01 |
+| agent | 536 | 1.0 |
 
 ### Top venues
 

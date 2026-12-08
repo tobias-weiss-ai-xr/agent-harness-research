@@ -119,21 +119,21 @@
   {
    "id": "runtime",
    "name": "Agent Runtimes & Harnesses",
-   "count": 458,
+   "count": 460,
    "trajectory": {
     "2025": 9,
-    "2026": 449
+    "2026": 451
    },
    "momentum": {
     "id": "runtime",
     "name": "Runtime",
-    "total": 458,
-    "recent": 450,
+    "total": 460,
+    "recent": 452,
     "prior": 8,
-    "growth_pct": 5525.0,
+    "growth_pct": 5550.0,
     "recent_share": 0.983,
-    "papers_per_month": 37.5,
-    "score": 5623.3
+    "papers_per_month": 37.7,
+    "score": 5648.3
    }
   },
   {
@@ -179,6 +179,11 @@
   }
  ],
  "subcategories": [
+  {
+   "id": "",
+   "name": "",
+   "count": 2
+  },
   {
    "id": "application",
    "name": "Application",
@@ -290,6 +295,11 @@
    "2025-12",
    "runtime",
    "application"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   ""
   ],
   [
    "2026-01",
@@ -2934,6 +2944,11 @@
   [
    "2026-12",
    "runtime",
+   ""
+  ],
+  [
+   "2026-12",
+   "runtime",
    "application"
   ],
   [
@@ -3032,10 +3047,10 @@
  "keyword_bursts": [
   {
    "keyword": "orchestration",
-   "recent": 36,
-   "total": 36,
+   "recent": 37,
+   "total": 37,
    "burst_score": 1.03,
-   "recent_share": 0.0672
+   "recent_share": 0.0688
   },
   {
    "keyword": "control plane",
@@ -3053,36 +3068,36 @@
   },
   {
    "keyword": "tool",
-   "recent": 253,
-   "total": 254,
+   "recent": 255,
+   "total": 256,
    "burst_score": 1.02,
-   "recent_share": 0.472
+   "recent_share": 0.474
   },
   {
    "keyword": "context",
    "recent": 164,
    "total": 165,
    "burst_score": 1.02,
-   "recent_share": 0.306
+   "recent_share": 0.3048
   },
   {
    "keyword": "harness",
-   "recent": 503,
-   "total": 509,
+   "recent": 505,
+   "total": 511,
    "burst_score": 1.01,
-   "recent_share": 0.9384
+   "recent_share": 0.9387
   },
   {
    "keyword": "runtime",
-   "recent": 250,
-   "total": 254,
+   "recent": 252,
+   "total": 256,
    "burst_score": 1.01,
-   "recent_share": 0.4664
+   "recent_share": 0.4684
   },
   {
    "keyword": "agent",
-   "recent": 534,
-   "total": 546,
+   "recent": 536,
+   "total": 548,
    "burst_score": 1.0,
    "recent_share": 0.9963
   },
@@ -3091,14 +3106,14 @@
    "recent": 42,
    "total": 43,
    "burst_score": 1.0,
-   "recent_share": 0.0784
+   "recent_share": 0.0781
   },
   {
    "keyword": "permission",
-   "recent": 21,
-   "total": 22,
+   "recent": 22,
+   "total": 23,
    "burst_score": 0.98,
-   "recent_share": 0.0392
+   "recent_share": 0.0409
   }
  ]
 }
