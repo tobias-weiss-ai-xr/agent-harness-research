@@ -1,0 +1,3027 @@
+{
+  "count": 163,
+  "concepts": [
+    {
+      "term": "Agent Runtimes & Harnesses",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 460,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "runtime"
+      },
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "runtime/theory"
+      ],
+      "papers": 460
+    },
+    {
+      "term": "runtime",
+      "kind": "curated",
+      "seed": true,
+      "df": 352,
+      "match": {
+        "type": "text",
+        "forms": [
+          "runtime"
+        ]
+      },
+      "papers": 352,
+      "top_cells": [
+        "runtime/application",
+        "runtime/systems",
+        "safety/method",
+        "method/method"
+      ]
+    },
+    {
+      "term": "evaluation",
+      "kind": "curated",
+      "seed": true,
+      "df": 291,
+      "match": {
+        "type": "text",
+        "forms": [
+          "evaluation"
+        ]
+      },
+      "papers": 291,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "large language",
+      "kind": "emergent",
+      "seed": false,
+      "df": 290,
+      "match": {
+        "type": "text",
+        "forms": [
+          "large language"
+        ]
+      },
+      "papers": 290,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "benchmark",
+      "kind": "curated",
+      "seed": true,
+      "df": 279,
+      "match": {
+        "type": "text",
+        "forms": [
+          "benchmark"
+        ]
+      },
+      "papers": 279,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "language models",
+      "kind": "emergent",
+      "seed": false,
+      "df": 248,
+      "match": {
+        "type": "text",
+        "forms": [
+          "language models"
+        ]
+      },
+      "papers": 248,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "memory",
+      "kind": "curated",
+      "seed": true,
+      "df": 224,
+      "match": {
+        "type": "text",
+        "forms": [
+          "memory"
+        ]
+      },
+      "papers": 224,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "agent harness",
+      "kind": "curated",
+      "seed": true,
+      "df": 215,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent harness"
+        ]
+      },
+      "papers": 215,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "agent harnesses",
+      "kind": "emergent",
+      "seed": false,
+      "df": 191,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent harnesses"
+        ]
+      },
+      "papers": 191,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "verification",
+      "kind": "curated",
+      "seed": true,
+      "df": 190,
+      "match": {
+        "type": "text",
+        "forms": [
+          "verification"
+        ]
+      },
+      "papers": 190,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "multi-agent",
+      "kind": "curated",
+      "seed": true,
+      "df": 153,
+      "match": {
+        "type": "text",
+        "forms": [
+          "multi-agent"
+        ]
+      },
+      "papers": 153,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "retrieval",
+      "kind": "curated",
+      "seed": true,
+      "df": 140,
+      "match": {
+        "type": "text",
+        "forms": [
+          "retrieval"
+        ]
+      },
+      "papers": 140,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "evaluation/experiment",
+        "method/method"
+      ]
+    },
+    {
+      "term": "safety",
+      "kind": "curated",
+      "seed": true,
+      "df": 135,
+      "match": {
+        "type": "text",
+        "forms": [
+          "safety"
+        ]
+      },
+      "papers": 135,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/method",
+        "safety/systems"
+      ]
+    },
+    {
+      "term": "claude code",
+      "kind": "emergent",
+      "seed": false,
+      "df": 134,
+      "match": {
+        "type": "text",
+        "forms": [
+          "claude code"
+        ]
+      },
+      "papers": 134,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "tool calls",
+      "kind": "emergent",
+      "seed": false,
+      "df": 132,
+      "match": {
+        "type": "text",
+        "forms": [
+          "tool calls"
+        ]
+      },
+      "papers": 132,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "coding agents",
+      "kind": "emergent",
+      "seed": false,
+      "df": 124,
+      "match": {
+        "type": "text",
+        "forms": [
+          "coding agents"
+        ]
+      },
+      "papers": 124,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "recovery",
+      "kind": "curated",
+      "seed": true,
+      "df": 118,
+      "match": {
+        "type": "text",
+        "forms": [
+          "recovery"
+        ]
+      },
+      "papers": 118,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "software engineering",
+      "kind": "emergent",
+      "seed": false,
+      "df": 117,
+      "match": {
+        "type": "text",
+        "forms": [
+          "software engineering"
+        ]
+      },
+      "papers": 117,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "tool use",
+      "kind": "curated",
+      "seed": true,
+      "df": 116,
+      "match": {
+        "type": "text",
+        "forms": [
+          "tool use"
+        ]
+      },
+      "papers": 116,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "audit",
+      "kind": "curated",
+      "seed": true,
+      "df": 112,
+      "match": {
+        "type": "text",
+        "forms": [
+          "audit"
+        ]
+      },
+      "papers": 112,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "natural language",
+      "kind": "emergent",
+      "seed": false,
+      "df": 108,
+      "match": {
+        "type": "text",
+        "forms": [
+          "natural language"
+        ]
+      },
+      "papers": 108,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "context/method"
+      ]
+    },
+    {
+      "term": "orchestration",
+      "kind": "curated",
+      "seed": true,
+      "df": 100,
+      "match": {
+        "type": "text",
+        "forms": [
+          "orchestration"
+        ]
+      },
+      "papers": 100,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "while preserving",
+      "kind": "emergent",
+      "seed": false,
+      "df": 97,
+      "match": {
+        "type": "text",
+        "forms": [
+          "while preserving"
+        ]
+      },
+      "papers": 97,
+      "top_cells": [
+        "runtime/systems",
+        "safety/method",
+        "method/method",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "per task",
+      "kind": "emergent",
+      "seed": false,
+      "df": 97,
+      "match": {
+        "type": "text",
+        "forms": [
+          "per task"
+        ]
+      },
+      "papers": 97,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/method",
+        "evaluation/method"
+      ]
+    },
+    {
+      "term": "coding agent",
+      "kind": "emergent",
+      "seed": false,
+      "df": 94,
+      "match": {
+        "type": "text",
+        "forms": [
+          "coding agent"
+        ]
+      },
+      "papers": 94,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "evaluation/method"
+      ]
+    },
+    {
+      "term": "failure modes",
+      "kind": "emergent",
+      "seed": false,
+      "df": 93,
+      "match": {
+        "type": "text",
+        "forms": [
+          "failure modes"
+        ]
+      },
+      "papers": 93,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "percentage points",
+      "kind": "emergent",
+      "seed": false,
+      "df": 91,
+      "match": {
+        "type": "text",
+        "forms": [
+          "percentage points"
+        ]
+      },
+      "papers": 91,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "sandbox",
+      "kind": "curated",
+      "seed": true,
+      "df": 89,
+      "match": {
+        "type": "text",
+        "forms": [
+          "sandbox"
+        ]
+      },
+      "papers": 89,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/systems",
+        "method/method"
+      ]
+    },
+    {
+      "term": "reproducibility",
+      "kind": "curated",
+      "seed": true,
+      "df": 85,
+      "match": {
+        "type": "text",
+        "forms": [
+          "reproducibility"
+        ]
+      },
+      "papers": 85,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "context/method",
+        "method/method"
+      ]
+    },
+    {
+      "term": "grounding",
+      "kind": "curated",
+      "seed": true,
+      "df": 83,
+      "match": {
+        "type": "text",
+        "forms": [
+          "grounding"
+        ]
+      },
+      "papers": 83,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "interface/method"
+      ]
+    },
+    {
+      "term": "agentic harness",
+      "kind": "curated",
+      "seed": true,
+      "df": 82,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agentic harness"
+        ]
+      },
+      "papers": 82,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "success rate",
+      "kind": "emergent",
+      "seed": false,
+      "df": 80,
+      "match": {
+        "type": "text",
+        "forms": [
+          "success rate"
+        ]
+      },
+      "papers": 80,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/method",
+        "method/method"
+      ]
+    },
+    {
+      "term": "harness design",
+      "kind": "emergent",
+      "seed": false,
+      "df": 78,
+      "match": {
+        "type": "text",
+        "forms": [
+          "harness design"
+        ]
+      },
+      "papers": 78,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "tool call",
+      "kind": "emergent",
+      "seed": false,
+      "df": 77,
+      "match": {
+        "type": "text",
+        "forms": [
+          "tool call"
+        ]
+      },
+      "papers": 77,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "language agents",
+      "kind": "emergent",
+      "seed": false,
+      "df": 75,
+      "match": {
+        "type": "text",
+        "forms": [
+          "language agents"
+        ]
+      },
+      "papers": 75,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/method",
+        "evaluation/method"
+      ]
+    },
+    {
+      "term": "task success",
+      "kind": "emergent",
+      "seed": false,
+      "df": 75,
+      "match": {
+        "type": "text",
+        "forms": [
+          "task success"
+        ]
+      },
+      "papers": 75,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "evaluation/experiment",
+        "method/method"
+      ]
+    },
+    {
+      "term": "while keeping",
+      "kind": "emergent",
+      "seed": false,
+      "df": 75,
+      "match": {
+        "type": "text",
+        "forms": [
+          "while keeping"
+        ]
+      },
+      "papers": 75,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "safety/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "task completion",
+      "kind": "emergent",
+      "seed": false,
+      "df": 73,
+      "match": {
+        "type": "text",
+        "forms": [
+          "task completion"
+        ]
+      },
+      "papers": 73,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "interface/method"
+      ]
+    },
+    {
+      "term": "claude opus",
+      "kind": "emergent",
+      "seed": false,
+      "df": 72,
+      "match": {
+        "type": "text",
+        "forms": [
+          "claude opus"
+        ]
+      },
+      "papers": 72,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "context/method"
+      ]
+    },
+    {
+      "term": "foundation models",
+      "kind": "emergent",
+      "seed": false,
+      "df": 69,
+      "match": {
+        "type": "text",
+        "forms": [
+          "foundation models"
+        ]
+      },
+      "papers": 69,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "application/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "lifecycle",
+      "kind": "curated",
+      "seed": true,
+      "df": 68,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lifecycle"
+        ]
+      },
+      "papers": 68,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/method",
+        "safety/experiment"
+      ]
+    },
+    {
+      "term": "context window",
+      "kind": "curated",
+      "seed": true,
+      "df": 68,
+      "match": {
+        "type": "text",
+        "forms": [
+          "context window"
+        ]
+      },
+      "papers": 68,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "context/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "agent loop",
+      "kind": "emergent",
+      "seed": false,
+      "df": 68,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent loop"
+        ]
+      },
+      "papers": 68,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "frontier models",
+      "kind": "emergent",
+      "seed": false,
+      "df": 65,
+      "match": {
+        "type": "text",
+        "forms": [
+          "frontier models"
+        ]
+      },
+      "papers": 65,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "agent execution",
+      "kind": "emergent",
+      "seed": false,
+      "df": 65,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent execution"
+        ]
+      },
+      "papers": 65,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "evaluation protocol",
+      "kind": "emergent",
+      "seed": false,
+      "df": 65,
+      "match": {
+        "type": "text",
+        "forms": [
+          "evaluation protocol"
+        ]
+      },
+      "papers": 65,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "evaluation/method",
+        "application/method"
+      ]
+    },
+    {
+      "term": "execution feedback",
+      "kind": "emergent",
+      "seed": false,
+      "df": 63,
+      "match": {
+        "type": "text",
+        "forms": [
+          "execution feedback"
+        ]
+      },
+      "papers": 63,
+      "top_cells": [
+        "runtime/systems",
+        "method/systems",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "context management",
+      "kind": "curated",
+      "seed": true,
+      "df": 61,
+      "match": {
+        "type": "text",
+        "forms": [
+          "context management"
+        ]
+      },
+      "papers": 61,
+      "top_cells": [
+        "runtime/systems",
+        "evaluation/experiment",
+        "method/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "navigation",
+      "kind": "curated",
+      "seed": true,
+      "df": 61,
+      "match": {
+        "type": "text",
+        "forms": [
+          "navigation"
+        ]
+      },
+      "papers": 61,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "interface/method",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "self-improvement",
+      "kind": "curated",
+      "seed": true,
+      "df": 60,
+      "match": {
+        "type": "text",
+        "forms": [
+          "self-improvement"
+        ]
+      },
+      "papers": 60,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "method/systems",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "code generation",
+      "kind": "emergent",
+      "seed": false,
+      "df": 60,
+      "match": {
+        "type": "text",
+        "forms": [
+          "code generation"
+        ]
+      },
+      "papers": 60,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/method",
+        "method/systems",
+        "method/method"
+      ]
+    },
+    {
+      "term": "task execution",
+      "kind": "emergent",
+      "seed": false,
+      "df": 59,
+      "match": {
+        "type": "text",
+        "forms": [
+          "task execution"
+        ]
+      },
+      "papers": 59,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "harness engineering",
+      "kind": "emergent",
+      "seed": false,
+      "df": 58,
+      "match": {
+        "type": "text",
+        "forms": [
+          "harness engineering"
+        ]
+      },
+      "papers": 58,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "autonomous agents",
+      "kind": "emergent",
+      "seed": false,
+      "df": 58,
+      "match": {
+        "type": "text",
+        "forms": [
+          "autonomous agents"
+        ]
+      },
+      "papers": 58,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "interface/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "source code",
+      "kind": "emergent",
+      "seed": false,
+      "df": 57,
+      "match": {
+        "type": "text",
+        "forms": [
+          "source code"
+        ]
+      },
+      "papers": 57,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "ground truth",
+      "kind": "emergent",
+      "seed": false,
+      "df": 57,
+      "match": {
+        "type": "text",
+        "forms": [
+          "ground truth"
+        ]
+      },
+      "papers": 57,
+      "top_cells": [
+        "runtime/systems",
+        "evaluation/method",
+        "method/method",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "success rates",
+      "kind": "emergent",
+      "seed": false,
+      "df": 56,
+      "match": {
+        "type": "text",
+        "forms": [
+          "success rates"
+        ]
+      },
+      "papers": 56,
+      "top_cells": [
+        "runtime/systems",
+        "evaluation/experiment",
+        "safety/method",
+        "evaluation/method"
+      ]
+    },
+    {
+      "term": "agent performance",
+      "kind": "emergent",
+      "seed": false,
+      "df": 50,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent performance"
+        ]
+      },
+      "papers": 50,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "agent behavior",
+      "kind": "emergent",
+      "seed": false,
+      "df": 48,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent behavior"
+        ]
+      },
+      "papers": 48,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/method",
+        "method/method",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "agent trajectories",
+      "kind": "emergent",
+      "seed": false,
+      "df": 48,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent trajectories"
+        ]
+      },
+      "papers": 48,
+      "top_cells": [
+        "runtime/systems",
+        "context/method",
+        "method/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "confirmation",
+      "kind": "curated",
+      "seed": true,
+      "df": 47,
+      "match": {
+        "type": "text",
+        "forms": [
+          "confirmation"
+        ]
+      },
+      "papers": 47,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "interface/method"
+      ]
+    },
+    {
+      "term": "during execution",
+      "kind": "emergent",
+      "seed": false,
+      "df": 46,
+      "match": {
+        "type": "text",
+        "forms": [
+          "during execution"
+        ]
+      },
+      "papers": 46,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "task performance",
+      "kind": "emergent",
+      "seed": false,
+      "df": 46,
+      "match": {
+        "type": "text",
+        "forms": [
+          "task performance"
+        ]
+      },
+      "papers": 46,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "execution traces",
+      "kind": "emergent",
+      "seed": false,
+      "df": 45,
+      "match": {
+        "type": "text",
+        "forms": [
+          "execution traces"
+        ]
+      },
+      "papers": 45,
+      "top_cells": [
+        "runtime/systems",
+        "method/systems",
+        "method/method",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "tool execution",
+      "kind": "curated",
+      "seed": true,
+      "df": 44,
+      "match": {
+        "type": "text",
+        "forms": [
+          "tool execution"
+        ]
+      },
+      "papers": 44,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "while reducing",
+      "kind": "emergent",
+      "seed": false,
+      "df": 44,
+      "match": {
+        "type": "text",
+        "forms": [
+          "while reducing"
+        ]
+      },
+      "papers": 44,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "application/method"
+      ]
+    },
+    {
+      "term": "context protocol",
+      "kind": "emergent",
+      "seed": false,
+      "df": 44,
+      "match": {
+        "type": "text",
+        "forms": [
+          "context protocol"
+        ]
+      },
+      "papers": 44,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "long-horizon tasks",
+      "kind": "emergent",
+      "seed": false,
+      "df": 43,
+      "match": {
+        "type": "text",
+        "forms": [
+          "long-horizon tasks"
+        ]
+      },
+      "papers": 43,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "claude sonnet",
+      "kind": "emergent",
+      "seed": false,
+      "df": 43,
+      "match": {
+        "type": "text",
+        "forms": [
+          "claude sonnet"
+        ]
+      },
+      "papers": 43,
+      "top_cells": [
+        "runtime/systems",
+        "evaluation/experiment",
+        "runtime/application",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "question answering",
+      "kind": "emergent",
+      "seed": false,
+      "df": 43,
+      "match": {
+        "type": "text",
+        "forms": [
+          "question answering"
+        ]
+      },
+      "papers": 43,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "application/method"
+      ]
+    },
+    {
+      "term": "permission",
+      "kind": "curated",
+      "seed": true,
+      "df": 41,
+      "match": {
+        "type": "text",
+        "forms": [
+          "permission"
+        ]
+      },
+      "papers": 41,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "interface/method"
+      ]
+    },
+    {
+      "term": "pass rate",
+      "kind": "emergent",
+      "seed": false,
+      "df": 41,
+      "match": {
+        "type": "text",
+        "forms": [
+          "pass rate"
+        ]
+      },
+      "papers": 41,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "evaluation/method"
+      ]
+    },
+    {
+      "term": "agent benchmarks",
+      "kind": "emergent",
+      "seed": false,
+      "df": 41,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent benchmarks"
+        ]
+      },
+      "papers": 41,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "evaluation/experiment",
+        "method/experiment"
+      ]
+    },
+    {
+      "term": "harness evolution",
+      "kind": "curated",
+      "seed": true,
+      "df": 40,
+      "match": {
+        "type": "text",
+        "forms": [
+          "harness evolution"
+        ]
+      },
+      "papers": 40,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "method/systems",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "self-evolution",
+      "kind": "curated",
+      "seed": true,
+      "df": 40,
+      "match": {
+        "type": "text",
+        "forms": [
+          "self-evolution"
+        ]
+      },
+      "papers": 40,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "before execution",
+      "kind": "emergent",
+      "seed": false,
+      "df": 40,
+      "match": {
+        "type": "text",
+        "forms": [
+          "before execution"
+        ]
+      },
+      "papers": 40,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "method/method"
+      ]
+    },
+    {
+      "term": "agent skills",
+      "kind": "emergent",
+      "seed": false,
+      "df": 38,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent skills"
+        ]
+      },
+      "papers": 38,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "llm-based agents",
+      "kind": "emergent",
+      "seed": false,
+      "df": 37,
+      "match": {
+        "type": "text",
+        "forms": [
+          "llm-based agents"
+        ]
+      },
+      "papers": 37,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "same harness",
+      "kind": "emergent",
+      "seed": false,
+      "df": 37,
+      "match": {
+        "type": "text",
+        "forms": [
+          "same harness"
+        ]
+      },
+      "papers": 37,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "evaluation/method",
+        "context/method"
+      ]
+    },
+    {
+      "term": "while maintaining",
+      "kind": "emergent",
+      "seed": false,
+      "df": 36,
+      "match": {
+        "type": "text",
+        "forms": [
+          "while maintaining"
+        ]
+      },
+      "papers": 36,
+      "top_cells": [
+        "runtime/systems",
+        "safety/method",
+        "evaluation/method",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "inference time",
+      "kind": "emergent",
+      "seed": false,
+      "df": 36,
+      "match": {
+        "type": "text",
+        "forms": [
+          "inference time"
+        ]
+      },
+      "papers": 36,
+      "top_cells": [
+        "runtime/systems",
+        "context/method",
+        "method/method",
+        "evaluation/method"
+      ]
+    },
+    {
+      "term": "control flow",
+      "kind": "curated",
+      "seed": true,
+      "df": 35,
+      "match": {
+        "type": "text",
+        "forms": [
+          "control flow"
+        ]
+      },
+      "papers": 35,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/method",
+        "method/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "harness optimization",
+      "kind": "emergent",
+      "seed": false,
+      "df": 35,
+      "match": {
+        "type": "text",
+        "forms": [
+          "harness optimization"
+        ]
+      },
+      "papers": 35,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "method/systems",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "prompt injection",
+      "kind": "curated",
+      "seed": true,
+      "df": 34,
+      "match": {
+        "type": "text",
+        "forms": [
+          "prompt injection"
+        ]
+      },
+      "papers": 34,
+      "top_cells": [
+        "runtime/application",
+        "runtime/systems",
+        "safety/method",
+        "safety/systems"
+      ]
+    },
+    {
+      "term": "swe-bench verified",
+      "kind": "emergent",
+      "seed": false,
+      "df": 34,
+      "match": {
+        "type": "text",
+        "forms": [
+          "swe-bench verified"
+        ]
+      },
+      "papers": 34,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "method/method"
+      ]
+    },
+    {
+      "term": "agent runtime",
+      "kind": "emergent",
+      "seed": false,
+      "df": 34,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent runtime"
+        ]
+      },
+      "papers": 34,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/systems",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "open-weight models",
+      "kind": "emergent",
+      "seed": false,
+      "df": 32,
+      "match": {
+        "type": "text",
+        "forms": [
+          "open-weight models"
+        ]
+      },
+      "papers": 32,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "Safety, Permissions & Sandboxing",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 31,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "safety"
+      },
+      "top_cells": [
+        "safety/method",
+        "safety/systems",
+        "safety/experiment"
+      ],
+      "papers": 31
+    },
+    {
+      "term": "evaluation harness",
+      "kind": "emergent",
+      "seed": false,
+      "df": 31,
+      "match": {
+        "type": "text",
+        "forms": [
+          "evaluation harness"
+        ]
+      },
+      "papers": 31,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/theory",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "observability",
+      "kind": "curated",
+      "seed": true,
+      "df": 29,
+      "match": {
+        "type": "text",
+        "forms": [
+          "observability"
+        ]
+      },
+      "papers": 29,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "evaluation/experiment",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "agents increasingly",
+      "kind": "emergent",
+      "seed": false,
+      "df": 29,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agents increasingly"
+        ]
+      },
+      "papers": 29,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/experiment",
+        "method/method"
+      ]
+    },
+    {
+      "term": "existing benchmarks",
+      "kind": "emergent",
+      "seed": false,
+      "df": 29,
+      "match": {
+        "type": "text",
+        "forms": [
+          "existing benchmarks"
+        ]
+      },
+      "papers": 29,
+      "top_cells": [
+        "runtime/systems",
+        "safety/experiment",
+        "evaluation/experiment",
+        "method/experiment"
+      ]
+    },
+    {
+      "term": "execution evidence",
+      "kind": "emergent",
+      "seed": false,
+      "df": 29,
+      "match": {
+        "type": "text",
+        "forms": [
+          "execution evidence"
+        ]
+      },
+      "papers": 29,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "hook",
+      "kind": "curated",
+      "seed": true,
+      "df": 28,
+      "match": {
+        "type": "text",
+        "forms": [
+          "hook"
+        ]
+      },
+      "papers": 28,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/method",
+        "safety/systems"
+      ]
+    },
+    {
+      "term": "agentic harnesses",
+      "kind": "emergent",
+      "seed": false,
+      "df": 28,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agentic harnesses"
+        ]
+      },
+      "papers": 28,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "interface/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "without modifying",
+      "kind": "emergent",
+      "seed": false,
+      "df": 28,
+      "match": {
+        "type": "text",
+        "forms": [
+          "without modifying"
+        ]
+      },
+      "papers": 28,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/method",
+        "application/method"
+      ]
+    },
+    {
+      "term": "existing approaches",
+      "kind": "emergent",
+      "seed": false,
+      "df": 28,
+      "match": {
+        "type": "text",
+        "forms": [
+          "existing approaches"
+        ]
+      },
+      "papers": 28,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/method",
+        "runtime/application",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "persistent memory",
+      "kind": "emergent",
+      "seed": false,
+      "df": 27,
+      "match": {
+        "type": "text",
+        "forms": [
+          "persistent memory"
+        ]
+      },
+      "papers": 27,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/experiment",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "telemetry",
+      "kind": "curated",
+      "seed": true,
+      "df": 26,
+      "match": {
+        "type": "text",
+        "forms": [
+          "telemetry"
+        ]
+      },
+      "papers": 26,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "recursive self-improvement",
+      "kind": "emergent",
+      "seed": false,
+      "df": 26,
+      "match": {
+        "type": "text",
+        "forms": [
+          "recursive self-improvement"
+        ]
+      },
+      "papers": 26,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "scientific discovery",
+      "kind": "emergent",
+      "seed": false,
+      "df": 25,
+      "match": {
+        "type": "text",
+        "forms": [
+          "scientific discovery"
+        ]
+      },
+      "papers": 25,
+      "top_cells": [
+        "runtime/systems",
+        "safety/method",
+        "application/method",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "long-horizon agents",
+      "kind": "emergent",
+      "seed": false,
+      "df": 24,
+      "match": {
+        "type": "text",
+        "forms": [
+          "long-horizon agents"
+        ]
+      },
+      "papers": 24,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "context/method"
+      ]
+    },
+    {
+      "term": "execution environments",
+      "kind": "emergent",
+      "seed": false,
+      "df": 24,
+      "match": {
+        "type": "text",
+        "forms": [
+          "execution environments"
+        ]
+      },
+      "papers": 24,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "evaluation/experiment",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "context compaction",
+      "kind": "curated",
+      "seed": true,
+      "df": 23,
+      "match": {
+        "type": "text",
+        "forms": [
+          "context compaction"
+        ]
+      },
+      "papers": 23,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/method",
+        "context/method"
+      ]
+    },
+    {
+      "term": "project page",
+      "kind": "emergent",
+      "seed": false,
+      "df": 23,
+      "match": {
+        "type": "text",
+        "forms": [
+          "project page"
+        ]
+      },
+      "papers": 23,
+      "top_cells": [
+        "runtime/systems",
+        "safety/experiment",
+        "evaluation/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "four benchmarks",
+      "kind": "emergent",
+      "seed": false,
+      "df": 23,
+      "match": {
+        "type": "text",
+        "forms": [
+          "four benchmarks"
+        ]
+      },
+      "papers": 23,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "application/method",
+        "evaluation/method"
+      ]
+    },
+    {
+      "term": "ladder",
+      "kind": "curated",
+      "seed": true,
+      "df": 22,
+      "match": {
+        "type": "text",
+        "forms": [
+          "ladder"
+        ]
+      },
+      "papers": 22,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "interface/method",
+        "survey/survey"
+      ]
+    },
+    {
+      "term": "Methods & Architectures",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 21,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "method"
+      },
+      "top_cells": [
+        "method/method",
+        "method/systems",
+        "method/experiment",
+        "method/theory"
+      ],
+      "papers": 21
+    },
+    {
+      "term": "guardrail",
+      "kind": "curated",
+      "seed": true,
+      "df": 20,
+      "match": {
+        "type": "text",
+        "forms": [
+          "guardrail"
+        ]
+      },
+      "papers": 20,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "safety/systems",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "autonomous agent",
+      "kind": "emergent",
+      "seed": false,
+      "df": 20,
+      "match": {
+        "type": "text",
+        "forms": [
+          "autonomous agent"
+        ]
+      },
+      "papers": 20,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "evaluation/method",
+        "safety/systems"
+      ]
+    },
+    {
+      "term": "without human",
+      "kind": "emergent",
+      "seed": false,
+      "df": 20,
+      "match": {
+        "type": "text",
+        "forms": [
+          "without human"
+        ]
+      },
+      "papers": 20,
+      "top_cells": [
+        "runtime/systems",
+        "method/systems",
+        "runtime/application",
+        "evaluation/method"
+      ]
+    },
+    {
+      "term": "language agent",
+      "kind": "emergent",
+      "seed": false,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "language agent"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/method",
+        "application/method"
+      ]
+    },
+    {
+      "term": "agent context",
+      "kind": "emergent",
+      "seed": false,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agent context"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "runtime/systems",
+        "evaluation/experiment",
+        "method/experiment",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "unseen tasks",
+      "kind": "emergent",
+      "seed": false,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "unseen tasks"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/systems",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "lower cost",
+      "kind": "emergent",
+      "seed": false,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "lower cost"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "runtime/systems",
+        "interface/method",
+        "evaluation/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "citation",
+      "kind": "curated",
+      "seed": true,
+      "df": 18,
+      "match": {
+        "type": "text",
+        "forms": [
+          "citation"
+        ]
+      },
+      "papers": 18,
+      "top_cells": [
+        "runtime/application",
+        "runtime/systems",
+        "interface/method",
+        "runtime/theory"
+      ]
+    },
+    {
+      "term": "runtime state",
+      "kind": "emergent",
+      "seed": false,
+      "df": 18,
+      "match": {
+        "type": "text",
+        "forms": [
+          "runtime state"
+        ]
+      },
+      "papers": 18,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "runtime/method",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "agents often",
+      "kind": "emergent",
+      "seed": false,
+      "df": 18,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agents often"
+        ]
+      },
+      "papers": 18,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "runtime/application",
+        "interface/method"
+      ]
+    },
+    {
+      "term": "long context",
+      "kind": "curated",
+      "seed": true,
+      "df": 17,
+      "match": {
+        "type": "text",
+        "forms": [
+          "long context"
+        ]
+      },
+      "papers": 17,
+      "top_cells": [
+        "runtime/systems",
+        "context/method",
+        "interface/method",
+        "runtime/theory"
+      ]
+    },
+    {
+      "term": "failure attribution",
+      "kind": "curated",
+      "seed": true,
+      "df": 16,
+      "match": {
+        "type": "text",
+        "forms": [
+          "failure attribution"
+        ]
+      },
+      "papers": 16,
+      "top_cells": [
+        "runtime/systems",
+        "evaluation/experiment",
+        "context/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "attack success",
+      "kind": "emergent",
+      "seed": false,
+      "df": 16,
+      "match": {
+        "type": "text",
+        "forms": [
+          "attack success"
+        ]
+      },
+      "papers": 16,
+      "top_cells": [
+        "runtime/application",
+        "safety/method",
+        "safety/experiment",
+        "safety/systems"
+      ]
+    },
+    {
+      "term": "runtime harness",
+      "kind": "emergent",
+      "seed": false,
+      "df": 16,
+      "match": {
+        "type": "text",
+        "forms": [
+          "runtime harness"
+        ]
+      },
+      "papers": 16,
+      "top_cells": [
+        "runtime/application",
+        "runtime/systems",
+        "method/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "persona",
+      "kind": "curated",
+      "seed": true,
+      "df": 15,
+      "match": {
+        "type": "text",
+        "forms": [
+          "persona"
+        ]
+      },
+      "papers": 15,
+      "top_cells": [
+        "runtime/systems",
+        "interface/method",
+        "evaluation/experiment",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "multi-agent harness",
+      "kind": "emergent",
+      "seed": false,
+      "df": 15,
+      "match": {
+        "type": "text",
+        "forms": [
+          "multi-agent harness"
+        ]
+      },
+      "papers": 15,
+      "top_cells": [
+        "runtime/systems",
+        "method/method",
+        "orchestration/method",
+        "application/method"
+      ]
+    },
+    {
+      "term": "yet existing",
+      "kind": "emergent",
+      "seed": false,
+      "df": 14,
+      "match": {
+        "type": "text",
+        "forms": [
+          "yet existing"
+        ]
+      },
+      "papers": 14,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "context/systems"
+      ]
+    },
+    {
+      "term": "benchmark harness",
+      "kind": "emergent",
+      "seed": false,
+      "df": 14,
+      "match": {
+        "type": "text",
+        "forms": [
+          "benchmark harness"
+        ]
+      },
+      "papers": 14,
+      "top_cells": [
+        "runtime/application",
+        "runtime/systems",
+        "runtime/theory",
+        "safety/method"
+      ]
+    },
+    {
+      "term": "Interfaces & Meta-Access",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 13,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "interface"
+      },
+      "top_cells": [
+        "interface/application",
+        "interface/method"
+      ],
+      "papers": 13
+    },
+    {
+      "term": "Evaluation & Benchmarks",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 13,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "evaluation"
+      },
+      "top_cells": [
+        "evaluation/experiment",
+        "evaluation/method"
+      ],
+      "papers": 13
+    },
+    {
+      "term": "accessibility",
+      "kind": "curated",
+      "seed": true,
+      "df": 13,
+      "match": {
+        "type": "text",
+        "forms": [
+          "accessibility"
+        ]
+      },
+      "papers": 13,
+      "top_cells": [
+        "runtime/systems",
+        "interface/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "control plane",
+      "kind": "curated",
+      "seed": true,
+      "df": 13,
+      "match": {
+        "type": "text",
+        "forms": [
+          "control plane"
+        ]
+      },
+      "papers": 13,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application",
+        "method/method",
+        "interface/method"
+      ]
+    },
+    {
+      "term": "tool-using agents",
+      "kind": "emergent",
+      "seed": false,
+      "df": 13,
+      "match": {
+        "type": "text",
+        "forms": [
+          "tool-using agents"
+        ]
+      },
+      "papers": 13,
+      "top_cells": [
+        "runtime/systems",
+        "interface/method",
+        "runtime/method",
+        "method/experiment"
+      ]
+    },
+    {
+      "term": "runtime control",
+      "kind": "emergent",
+      "seed": false,
+      "df": 13,
+      "match": {
+        "type": "text",
+        "forms": [
+          "runtime control"
+        ]
+      },
+      "papers": 13,
+      "top_cells": [
+        "runtime/application",
+        "runtime/systems",
+        "application/method",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "through agent",
+      "kind": "emergent",
+      "seed": false,
+      "df": 12,
+      "match": {
+        "type": "text",
+        "forms": [
+          "through agent"
+        ]
+      },
+      "papers": 12,
+      "top_cells": [
+        "runtime/systems",
+        "evaluation/experiment",
+        "runtime/method",
+        "safety/experiment"
+      ]
+    },
+    {
+      "term": "increasingly deployed",
+      "kind": "emergent",
+      "seed": false,
+      "df": 12,
+      "match": {
+        "type": "text",
+        "forms": [
+          "increasingly deployed"
+        ]
+      },
+      "papers": 12,
+      "top_cells": [
+        "runtime/systems",
+        "safety/experiment",
+        "safety/method",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "models often",
+      "kind": "emergent",
+      "seed": false,
+      "df": 12,
+      "match": {
+        "type": "text",
+        "forms": [
+          "models often"
+        ]
+      },
+      "papers": 12,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/method",
+        "context/method",
+        "method/experiment"
+      ]
+    },
+    {
+      "term": "data flow",
+      "kind": "curated",
+      "seed": true,
+      "df": 11,
+      "match": {
+        "type": "text",
+        "forms": [
+          "data flow"
+        ]
+      },
+      "papers": 11,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/method",
+        "runtime/application",
+        "interface/method"
+      ]
+    },
+    {
+      "term": "agents large",
+      "kind": "emergent",
+      "seed": false,
+      "df": 11,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agents large"
+        ]
+      },
+      "papers": 11,
+      "top_cells": [
+        "runtime/application",
+        "safety/method",
+        "runtime/systems"
+      ]
+    },
+    {
+      "term": "Context & State Management",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 8,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "context"
+      },
+      "top_cells": [
+        "context/method",
+        "context/systems"
+      ],
+      "papers": 8
+    },
+    {
+      "term": "supply chain",
+      "kind": "curated",
+      "seed": true,
+      "df": 8,
+      "match": {
+        "type": "text",
+        "forms": [
+          "supply chain"
+        ]
+      },
+      "papers": 8,
+      "top_cells": [
+        "runtime/systems",
+        "safety/method",
+        "safety/systems"
+      ]
+    },
+    {
+      "term": "onboarding",
+      "kind": "curated",
+      "seed": true,
+      "df": 7,
+      "match": {
+        "type": "text",
+        "forms": [
+          "onboarding"
+        ]
+      },
+      "papers": 7,
+      "top_cells": [
+        "safety/systems",
+        "runtime/systems",
+        "interface/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "tutorial",
+      "kind": "curated",
+      "seed": true,
+      "df": 7,
+      "match": {
+        "type": "text",
+        "forms": [
+          "tutorial"
+        ]
+      },
+      "papers": 7,
+      "top_cells": [
+        "runtime/systems",
+        "interface/method"
+      ]
+    },
+    {
+      "term": "harness runtime",
+      "kind": "emergent",
+      "seed": false,
+      "df": 6,
+      "match": {
+        "type": "text",
+        "forms": [
+          "harness runtime"
+        ]
+      },
+      "papers": 6,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/method",
+        "method/method",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "debugger",
+      "kind": "curated",
+      "seed": true,
+      "df": 5,
+      "match": {
+        "type": "text",
+        "forms": [
+          "debugger"
+        ]
+      },
+      "papers": 5,
+      "top_cells": [
+        "runtime/systems",
+        "interface/method",
+        "runtime/method"
+      ]
+    },
+    {
+      "term": "reversibility",
+      "kind": "curated",
+      "seed": true,
+      "df": 4,
+      "match": {
+        "type": "text",
+        "forms": [
+          "reversibility"
+        ]
+      },
+      "papers": 4,
+      "top_cells": [
+        "interface/method",
+        "method/experiment",
+        "runtime/development",
+        "runtime/systems"
+      ]
+    },
+    {
+      "term": "code codex",
+      "kind": "emergent",
+      "seed": false,
+      "df": 4,
+      "match": {
+        "type": "text",
+        "forms": [
+          "code codex"
+        ]
+      },
+      "papers": 4,
+      "top_cells": [
+        "safety/method",
+        "safety/systems",
+        "context/systems",
+        "runtime/systems"
+      ]
+    },
+    {
+      "term": "harnesses agent",
+      "kind": "emergent",
+      "seed": false,
+      "df": 4,
+      "match": {
+        "type": "text",
+        "forms": [
+          "harnesses agent"
+        ]
+      },
+      "papers": 4,
+      "top_cells": [
+        "runtime/systems",
+        "evaluation/method",
+        "method/method"
+      ]
+    },
+    {
+      "term": "harnesses while",
+      "kind": "emergent",
+      "seed": false,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "harnesses while"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "runtime/systems",
+        "method/systems"
+      ]
+    },
+    {
+      "term": "Orchestration & Workflows",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "orchestration"
+      },
+      "top_cells": [
+        "orchestration/method"
+      ],
+      "papers": 2
+    },
+    {
+      "term": "Applications",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "application"
+      },
+      "top_cells": [
+        "application/method"
+      ],
+      "papers": 2
+    },
+    {
+      "term": "Surveys & Taxonomies",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "survey"
+      },
+      "top_cells": [
+        "survey/survey"
+      ],
+      "papers": 2
+    },
+    {
+      "term": "tool contract",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "tool contract"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "method/experiment",
+        "evaluation/experiment"
+      ]
+    },
+    {
+      "term": "metamodel",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "metamodel"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "interface/method",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "code available",
+      "kind": "emergent",
+      "seed": false,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "code available"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "method/method",
+        "runtime/systems"
+      ]
+    },
+    {
+      "term": "models agent",
+      "kind": "emergent",
+      "seed": false,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "models agent"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "runtime/systems"
+      ]
+    },
+    {
+      "term": "code https",
+      "kind": "emergent",
+      "seed": false,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "code https"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "runtime/systems"
+      ]
+    },
+    {
+      "term": "models increasingly",
+      "kind": "emergent",
+      "seed": false,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "models increasingly"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "runtime/systems",
+        "runtime/application"
+      ]
+    },
+    {
+      "term": "meta access",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "meta access"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "interface/method"
+      ]
+    },
+    {
+      "term": "permission scoping",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "permission scoping"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "runtime/systems"
+      ]
+    },
+    {
+      "term": "mixed initiative",
+      "kind": "curated",
+      "seed": true,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "mixed initiative"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "interface/method"
+      ]
+    },
+    {
+      "term": "agents agents",
+      "kind": "emergent",
+      "seed": false,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "agents agents"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "runtime/systems"
+      ]
+    },
+    {
+      "term": "protocol mcp",
+      "kind": "emergent",
+      "seed": false,
+      "df": 1,
+      "match": {
+        "type": "text",
+        "forms": [
+          "protocol mcp"
+        ]
+      },
+      "papers": 1,
+      "top_cells": [
+        "runtime/systems"
+      ]
+    },
+    {
+      "term": "Tool Use & Execution",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "tooling"
+      },
+      "top_cells": [],
+      "papers": 0
+    },
+    {
+      "term": "reflexivity",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "reflexivity"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    }
+  ]
+}
