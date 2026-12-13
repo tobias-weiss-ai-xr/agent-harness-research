@@ -57,7 +57,7 @@ jobs:
           python3 -m pip install --user --break-system-packages pyyaml requests >/dev/null 2>&1 \
             || python3 -m pip install --user pyyaml requests >/dev/null 2>&1 \
             || echo "pyyaml/requests already provided by the system"
-          python3 -c "import yaml, requests" || { echo "missing deps"; exit 1; } --quiet
+          python3 -c "import yaml, requests" || { echo "missing deps"; exit 1; }
 
       - name: Validate config + papers.yaml
         continue-on-error: false
@@ -97,7 +97,7 @@ jobs:
 
 
       - name: Install dependencies (cached)
-        run: pip install -r requirements.txt pytest --quiet
+        run: python3 -m pip install --user --break-system-packages -r requirements.txt pytest --quiet
 
       - name: Run unit tests
         run: python3 -m pytest
@@ -113,7 +113,7 @@ jobs:
 
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: python3 -m pip install --user --break-system-packages -r requirements.txt
 
       # arXiv discovery is the only fetcher that currently supports a self-
       # contained --create-pr flow, so it drives the weekly PR. The other
@@ -141,7 +141,7 @@ jobs:
 
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: python3 -m pip install --user --break-system-packages -r requirements.txt
 
       - name: Generate papers.json + stats + reports
         run: |
