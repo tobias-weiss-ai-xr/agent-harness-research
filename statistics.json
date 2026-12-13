@@ -1,0 +1,552 @@
+{
+  "metadata": {
+    "total_papers": 552,
+    "generated_date": "2026-12",
+    "taxonomy": {
+      "categories": 9,
+      "subcategories": 7,
+      "total_cells": 63,
+      "filled_cells": 21,
+      "saturation": 33.3,
+      "empty_cells": 42
+    },
+    "analysis_window": {
+      "last_12m_start": "2025-12"
+    }
+  },
+  "by_category": {
+    "application": 2,
+    "context": 8,
+    "evaluation": 13,
+    "interface": 13,
+    "method": 21,
+    "orchestration": 2,
+    "runtime": 460,
+    "safety": 31,
+    "survey": 2
+  },
+  "by_subcategory": {
+    "application": 212,
+    "development": 1,
+    "experiment": 12,
+    "method": 53,
+    "survey": 2,
+    "systems": 270,
+    "theory": 2
+  },
+  "by_year": {
+    "2013": 1,
+    "2015": 1,
+    "2024": 2,
+    "2025": 11,
+    "2026": 537
+  },
+  "by_cell": {
+    "runtime/systems": 250,
+    "runtime/application": 202,
+    "safety/method": 14,
+    "safety/systems": 14,
+    "method/method": 14,
+    "interface/application": 10,
+    "evaluation/experiment": 7,
+    "runtime/method": 6,
+    "evaluation/method": 6,
+    "context/method": 6,
+    "method/systems": 4,
+    "interface/method": 3,
+    "safety/experiment": 3,
+    "application/method": 2,
+    "method/experiment": 2,
+    "survey/survey": 2,
+    "orchestration/method": 2,
+    "context/systems": 2,
+    "runtime/theory": 1,
+    "runtime/development": 1,
+    "method/theory": 1
+  },
+  "emerging_themes_12m": [
+    {
+      "keyword": "orchestration",
+      "papers": 37
+    },
+    {
+      "keyword": "control plane",
+      "papers": 3
+    },
+    {
+      "keyword": "meta access",
+      "papers": 1
+    },
+    {
+      "keyword": "tool",
+      "papers": 255
+    },
+    {
+      "keyword": "context",
+      "papers": 164
+    },
+    {
+      "keyword": "harness",
+      "papers": 505
+    },
+    {
+      "keyword": "runtime",
+      "papers": 252
+    },
+    {
+      "keyword": "agent",
+      "papers": 536
+    },
+    {
+      "keyword": "sandbox",
+      "papers": 42
+    },
+    {
+      "keyword": "permission",
+      "papers": 22
+    }
+  ],
+  "momentum": [
+    {
+      "id": "runtime",
+      "name": "Runtime",
+      "total": 460,
+      "recent": 452,
+      "prior": 8,
+      "growth_pct": 5550.0,
+      "recent_share": 0.983,
+      "papers_per_month": 37.7,
+      "score": 5648.3
+    },
+    {
+      "id": "safety",
+      "name": "Safety",
+      "total": 31,
+      "recent": 28,
+      "prior": 1,
+      "growth_pct": 2700.0,
+      "recent_share": 0.903,
+      "papers_per_month": 2.3,
+      "score": 2790.3
+    },
+    {
+      "id": "interface",
+      "name": "Interface",
+      "total": 13,
+      "recent": 10,
+      "prior": 1,
+      "growth_pct": 900.0,
+      "recent_share": 0.769,
+      "papers_per_month": 0.8,
+      "score": 976.9
+    },
+    {
+      "id": "application",
+      "name": "Application",
+      "total": 2,
+      "recent": 2,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 1.0,
+      "papers_per_month": 0.2,
+      "score": 100.0
+    },
+    {
+      "id": "context",
+      "name": "Context",
+      "total": 8,
+      "recent": 8,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 1.0,
+      "papers_per_month": 0.7,
+      "score": 100.0
+    },
+    {
+      "id": "evaluation",
+      "name": "Evaluation",
+      "total": 13,
+      "recent": 13,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 1.0,
+      "papers_per_month": 1.1,
+      "score": 100.0
+    },
+    {
+      "id": "method",
+      "name": "Method",
+      "total": 21,
+      "recent": 21,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 1.0,
+      "papers_per_month": 1.8,
+      "score": 100.0
+    },
+    {
+      "id": "orchestration",
+      "name": "Orchestration",
+      "total": 2,
+      "recent": 2,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 1.0,
+      "papers_per_month": 0.2,
+      "score": 100.0
+    },
+    {
+      "id": "survey",
+      "name": "Survey",
+      "total": 2,
+      "recent": 2,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 1.0,
+      "papers_per_month": 0.2,
+      "score": 100.0
+    }
+  ],
+  "category_trajectory": {
+    "application": {
+      "2026": 2
+    },
+    "context": {
+      "2026": 8
+    },
+    "evaluation": {
+      "2026": 13
+    },
+    "interface": {
+      "2024": 2,
+      "2025": 1,
+      "2026": 10
+    },
+    "method": {
+      "2026": 21
+    },
+    "orchestration": {
+      "2026": 2
+    },
+    "runtime": {
+      "2025": 9,
+      "2026": 451
+    },
+    "safety": {
+      "2013": 1,
+      "2015": 1,
+      "2025": 1,
+      "2026": 28
+    },
+    "survey": {
+      "2026": 2
+    }
+  },
+  "keyword_bursts": [
+    {
+      "keyword": "orchestration",
+      "recent": 37,
+      "total": 37,
+      "burst_score": 1.03,
+      "recent_share": 0.0688
+    },
+    {
+      "keyword": "control plane",
+      "recent": 3,
+      "total": 3,
+      "burst_score": 1.03,
+      "recent_share": 0.0056
+    },
+    {
+      "keyword": "meta access",
+      "recent": 1,
+      "total": 1,
+      "burst_score": 1.03,
+      "recent_share": 0.0019
+    },
+    {
+      "keyword": "tool",
+      "recent": 255,
+      "total": 256,
+      "burst_score": 1.02,
+      "recent_share": 0.474
+    },
+    {
+      "keyword": "context",
+      "recent": 164,
+      "total": 165,
+      "burst_score": 1.02,
+      "recent_share": 0.3048
+    },
+    {
+      "keyword": "harness",
+      "recent": 505,
+      "total": 511,
+      "burst_score": 1.01,
+      "recent_share": 0.9387
+    },
+    {
+      "keyword": "runtime",
+      "recent": 252,
+      "total": 256,
+      "burst_score": 1.01,
+      "recent_share": 0.4684
+    },
+    {
+      "keyword": "agent",
+      "recent": 536,
+      "total": 548,
+      "burst_score": 1.0,
+      "recent_share": 0.9963
+    },
+    {
+      "keyword": "sandbox",
+      "recent": 42,
+      "total": 43,
+      "burst_score": 1.0,
+      "recent_share": 0.0781
+    },
+    {
+      "keyword": "permission",
+      "recent": 22,
+      "total": 23,
+      "burst_score": 0.98,
+      "recent_share": 0.0409
+    }
+  ],
+  "source_breakdown": {
+    "arxiv": 415,
+    "doi": 130,
+    "other": 7
+  },
+  "venues": [
+    {
+      "name": "arXiv (Cornell University)",
+      "papers": 93
+    },
+    {
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 67
+    },
+    {
+      "name": "SSRN Electronic Journal",
+      "papers": 9
+    },
+    {
+      "name": "Preprints.org",
+      "papers": 7
+    },
+    {
+      "name": "arXiv",
+      "papers": 7
+    },
+    {
+      "name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "papers": 2
+    },
+    {
+      "name": "Research Square",
+      "papers": 2
+    },
+    {
+      "name": "Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP)",
+      "papers": 2
+    },
+    {
+      "name": "CIKM 2026",
+      "papers": 1
+    },
+    {
+      "name": "SIGIR 2026",
+      "papers": 1
+    },
+    {
+      "name": "NeurIPS 2026. Code",
+      "papers": 1
+    },
+    {
+      "name": "CRAN: Contributed Packages",
+      "papers": 1
+    },
+    {
+      "name": "Advances in Computational Intelligence and Robotics",
+      "papers": 1
+    },
+    {
+      "name": "2026 IEEE International Conference on Software Services Engineering (SSE)",
+      "papers": 1
+    },
+    {
+      "name": "2025 IEEE 19th International Conference on Application of Information and Communication Technologies (AICT)",
+      "papers": 1
+    }
+  ],
+  "gaps": {
+    "thinnest_cells": [
+      {
+        "cell": "runtime/theory",
+        "papers": 1
+      },
+      {
+        "cell": "runtime/development",
+        "papers": 1
+      },
+      {
+        "cell": "method/theory",
+        "papers": 1
+      },
+      {
+        "cell": "application/method",
+        "papers": 2
+      },
+      {
+        "cell": "method/experiment",
+        "papers": 2
+      },
+      {
+        "cell": "survey/survey",
+        "papers": 2
+      },
+      {
+        "cell": "orchestration/method",
+        "papers": 2
+      },
+      {
+        "cell": "context/systems",
+        "papers": 2
+      },
+      {
+        "cell": "interface/method",
+        "papers": 3
+      },
+      {
+        "cell": "safety/experiment",
+        "papers": 3
+      }
+    ],
+    "white_space": [
+      {
+        "cell": "safety/method",
+        "total": 14,
+        "recent": 14,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "method/method",
+        "total": 14,
+        "recent": 14,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "evaluation/experiment",
+        "total": 7,
+        "recent": 7,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "runtime/method",
+        "total": 6,
+        "recent": 6,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "evaluation/method",
+        "total": 6,
+        "recent": 6,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "context/method",
+        "total": 6,
+        "recent": 6,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "method/systems",
+        "total": 4,
+        "recent": 4,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "interface/method",
+        "total": 3,
+        "recent": 3,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "safety/experiment",
+        "total": 3,
+        "recent": 3,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "safety/systems",
+        "total": 14,
+        "recent": 11,
+        "recent_share": 0.79
+      }
+    ]
+  },
+  "top_authors": [
+    {
+      "name": "Xiao Zhang",
+      "papers": 4
+    },
+    {
+      "name": "Saluca Agentic AI Research Team",
+      "papers": 4
+    },
+    {
+      "name": "Hao Li",
+      "papers": 3
+    },
+    {
+      "name": "Hao Wang",
+      "papers": 3
+    },
+    {
+      "name": "Daniel Rosehill",
+      "papers": 3
+    },
+    {
+      "name": "Gemini 3.1 (Flash)",
+      "papers": 3
+    },
+    {
+      "name": "Chatterbox TTS",
+      "papers": 3
+    },
+    {
+      "name": "Sangam Das",
+      "papers": 3
+    },
+    {
+      "name": "Shujiang Wu",
+      "papers": 2
+    },
+    {
+      "name": "Xuying Ning",
+      "papers": 2
+    },
+    {
+      "name": "Dongqi Fu",
+      "papers": 2
+    },
+    {
+      "name": "Tianxin Wei",
+      "papers": 2
+    },
+    {
+      "name": "Jinghan Xu",
+      "papers": 2
+    },
+    {
+      "name": "Aili Chen",
+      "papers": 2
+    },
+    {
+      "name": "Weiyuan Li",
+      "papers": 2
+    }
+  ]
+}
