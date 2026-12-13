@@ -180,14 +180,9 @@
  ],
  "subcategories": [
   {
-   "id": "",
-   "name": "",
-   "count": 2
-  },
-  {
    "id": "application",
    "name": "Application",
-   "count": 210
+   "count": 212
   },
   {
    "id": "development",
@@ -299,7 +294,7 @@
   [
    "2026-01",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-01",
@@ -2944,7 +2939,7 @@
   [
    "2026-12",
    "runtime",
-   ""
+   "application"
   ],
   [
    "2026-12",

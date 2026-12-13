@@ -1,6 +1,6 @@
 # Literature Review
 
-**Generated:** 2026-12-08  
+**Generated:** 2026-12-13  
 **Corpus:** 552 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
@@ -21,7 +21,7 @@
 | 8 | Surveys & Taxonomies | 2 |
 
 **Time span:** 2013–2026 (median year 2024)
-**Dominant aspects:** Systems (270), Applications (210), Methods & Architectures (53)
+**Dominant aspects:** Systems (270), Applications (212), Methods & Architectures (53)
 
 ---
 

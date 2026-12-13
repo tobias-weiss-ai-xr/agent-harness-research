@@ -62,6 +62,7 @@
 - [2026] **Web3D-Benchmark: Replication Package and Evaluation Harness for Autonomous LLM Agents in Interactive Web-3D Software Evolution and Procedural 3D Asset Generation** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24705661)]
 - [2026] **AIM–TRACE–CAP: a taxonomy and systematic review of the harness improvement process for large language model agents** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-11900955/v1)]
 - [2026] **AI Harness Engineering for Cybersecurity: A Reference Architecture and Development Methodology** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202612.0388.v1)]
+- [2026] **Same model, different stack: does quantization format or inference runtime change the behaviour of a local LLM sales agent? A preregistered equivalence study** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/e7kbd)]
 - [2026] **AgentOS: A Fault-Tolerant Runtime for Preventing Duplicate LLM Calls in Agentic Systems (code, harness, and data)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23926251)]
 - [2026] **Self-Driving ERP: An Autonomous Enterprise System Integrating Sixty AI Capabilities, from LLMs and RAG to AI Agents** *OSF Preprints (OSF Preprints)* [[paper](https://osf.io/vg8x9)]
 - [2026] **pycognition: A Dual-Process Cognitive Architecture Integrating Deterministic Procedural Execution and Deliberative LLM Synthesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23979551)]
@@ -255,6 +256,7 @@
 - [2026] **Securing and Auditing Long-Horizon LLM Agents: State-transfer Auditing and Controls in the Agent Harness** *SSRN Electronic Journal* [[paper](https://arxiv.org/abs/2611.23346)]
 - [2026] **Environment Steering: Using Data Flow Control to Improve Agent Utility and Safety** *Workshop for Research on Agent Language Models (REALM)* [[paper](https://arxiv.org/abs/2609.35807)]
 - [2026] **Living-off-the-Agent, Enforcing MCP-to-Kernel Capability Boundaries: Cross-Layer Runtime Detection and Boundary Delimitation on Autonomous Coding Agents** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7777181)]
+- [2026] **A Survey of Security Threats and Defense Mechanisms for Local-first Agent Harnesses** *DOAJ (DOAJ: Directory of Open Access Journals)* [[paper](https://doaj.org/article/eac6bed57b88455e90eb25d4cd509565)]
 
 ##### 2025
 
