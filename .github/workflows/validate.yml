@@ -40,7 +40,7 @@ concurrency:
 
 jobs:
   validate:
-    runs-on: [self-hosted, ci-host]
+    runs-on: fleet-runner
     steps:
       - uses: actions/checkout@v4
 
@@ -84,7 +84,7 @@ jobs:
             || { echo 'Concept graph failed to build — check tools/extract_concepts.py + tools/relate_concepts.py + tools/analyze_concept_graph.py'; exit 1; }
 
   test:
-    runs-on: [self-hosted, ci-host]
+    runs-on: fleet-runner
     steps:
       - uses: actions/checkout@v4
 
@@ -105,7 +105,7 @@ jobs:
 
   discover:
     if: github.event_name == 'schedule'
-    runs-on: [self-hosted, ci-host]
+    runs-on: fleet-runner
     permissions:
       contents: write
       pull-requests: write
@@ -128,7 +128,7 @@ jobs:
         run: python3 scripts/fetch/fetch_new_papers.py --months 1 --create-pr
 
   pages:
-    runs-on: [self-hosted, ci-host]
+    runs-on: fleet-runner
     needs: validate
     if: github.ref == 'refs/heads/main'
     permissions:
