@@ -153,18 +153,18 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**552 papers** across **9 categories**.  
-Sources: **arXiv** 415 (75%).  
+**569 papers** across **9 categories**.  
+Sources: **arXiv** 419 (74%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| runtime | **460** | 452 | ████████████ |
+| runtime | **476** | 468 | ████████████ |
 | safety | **31** | 28 | █░░░░░░░░░░░ |
 | method | **21** | 21 | █░░░░░░░░░░░ |
+| interface | **14** | 11 | █░░░░░░░░░░░ |
 | evaluation | **13** | 13 | █░░░░░░░░░░░ |
-| interface | **13** | 10 | █░░░░░░░░░░░ |
 | context | **8** | 8 | █░░░░░░░░░░░ |
 | application | **2** | 2 | █░░░░░░░░░░░ |
 | orchestration | **2** | 2 | █░░░░░░░░░░░ |
@@ -178,15 +178,15 @@ Sources: **arXiv** 415 (75%).
 | 2015 | 1 | █░░░░░░░░░░░ |
 | 2024 | 2 | █░░░░░░░░░░░ |
 | 2025 | 11 | █░░░░░░░░░░░ |
-| 2026 | 537 | ████████████ |
+| 2026 | 554 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Runtime | 460 | 37.7/mo | 98% | 5648 |
+| Runtime | 476 | 39.0/mo | 98% | 5848 |
 | Safety | 31 | 2.3/mo | 90% | 2790 |
-| Interface | 13 | 0.8/mo | 77% | 977 |
+| Interface | 14 | 0.9/mo | 79% | 1079 |
 | Application | 2 | 0.2/mo | 100% | 100 |
 | Context | 8 | 0.7/mo | 100% | 100 |
 | Evaluation | 13 | 1.1/mo | 100% | 100 |
@@ -198,24 +198,24 @@ Sources: **arXiv** 415 (75%).
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| orchestration | 37 | 1.03 |
+| orchestration | 38 | 1.03 |
 | control plane | 3 | 1.03 |
 | meta access | 1 | 1.03 |
-| tool | 255 | 1.02 |
-| context | 164 | 1.02 |
-| harness | 505 | 1.01 |
-| runtime | 252 | 1.01 |
-| agent | 536 | 1.0 |
+| tool | 266 | 1.02 |
+| context | 169 | 1.02 |
+| harness | 521 | 1.01 |
+| runtime | 267 | 1.01 |
+| agent | 553 | 1.0 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
 | arXiv (Cornell University) | 93 |
-| Zenodo (CERN European Organization for Nuclear Research) | 67 |
-| SSRN Electronic Journal | 9 |
+| Zenodo (CERN European Organization for Nuclear Research) | 74 |
+| arXiv | 11 |
+| SSRN Electronic Journal | 10 |
 | Preprints.org | 7 |
-| arXiv | 7 |
 | Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP) | 2 |
 | Research Square | 2 |
 | Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP) | 2 |
@@ -229,8 +229,8 @@ Sources: **arXiv** 415 (75%).
 | `runtime/theory` | 1 |
 | `runtime/development` | 1 |
 | `method/theory` | 1 |
+| `interface/` | 1 |
 | `application/method` | 2 |
-| `method/experiment` | 2 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 

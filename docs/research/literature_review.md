@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-15  
-**Corpus:** 552 papers across 9 categories
+**Generated:** 2026-12-18  
+**Corpus:** 569 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,10 +11,10 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Agent Runtimes & Harnesses | 460 |
+| 1 | Agent Runtimes & Harnesses | 476 |
 | 2 | Safety, Permissions & Sandboxing | 31 |
 | 3 | Methods & Architectures | 21 |
-| 4 | Interfaces & Meta-Access | 13 |
+| 4 | Interfaces & Meta-Access | 14 |
 | 5 | Evaluation & Benchmarks | 13 |
 | 6 | Context & State Management | 8 |
 | 7 | Applications | 2 |
@@ -29,9 +29,9 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Runtime | 460 | 452 | 8 | +5550% | 98% | 37.7 |
+| Runtime | 476 | 468 | 8 | +5750% | 98% | 39.0 |
 | Safety | 31 | 28 | 1 | +2700% | 90% | 2.3 |
-| Interface | 13 | 10 | 1 | +900% | 77% | 0.8 |
+| Interface | 14 | 11 | 1 | +1000% | 79% | 0.9 |
 | Application | 2 | 2 | 0 | — | 100% | 0.2 |
 | Context | 8 | 8 | 0 | — | 100% | 0.7 |
 | Evaluation | 13 | 13 | 0 | — | 100% | 1.1 |
@@ -48,11 +48,11 @@
 | `runtime/theory` | 1 |
 | `runtime/development` | 1 |
 | `method/theory` | 1 |
+| `interface/` | 1 |
 | `application/method` | 2 |
 | `method/experiment` | 2 |
 | `survey/survey` | 2 |
 | `orchestration/method` | 2 |
-| `context/systems` | 2 |
 
 ---
 
@@ -61,7 +61,7 @@
 
 ### Agent Runtimes & Harnesses (`runtime`)
 
-**Corpus size:** 460 papers
+**Corpus size:** 476 papers
 
 **Recent papers:**
 
@@ -97,13 +97,13 @@
 
 ### Interfaces & Meta-Access (`interface`)
 
-**Corpus size:** 13 papers
+**Corpus size:** 14 papers
 
 **Recent papers:**
 
+- [2026-12] Digital Health Interventions for Substance Use Disorder: Findings from A Systematic Review (Pre — https://doi.org/10.2196/preprints.118664
 - [2026-11] The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Cha — https://arxiv.org/abs/2611.08428
 - [2026-11] Reducing Telecom AI Token and Compute Costs: Protected Incremental Inference for AT&T AI Gatewa — https://doi.org/10.5281/zenodo.24628017
-- [2026-10] Evolving Agent Interfaces — https://arxiv.org/abs/2610.28601
 
 ---
 

@@ -112,6 +112,166 @@
   "venue": "Open Science Framework"
  },
  {
+  "title": "Self-Defending LLM Agents (RASL) and AgentSecBench: runtime security layer, benchmark and evaluation harnesses",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25289603",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Michael P. Asefon",
+   "Emmanuel Oluwafemi Omololu",
+   "Gift R Asefon"
+  ],
+  "abstract": "Runtime Agent Security Layer (RASL) for tool-using LLM agents, the AgentSecBench v0.2.0 benchmark (110 decision points with benign twins, plus 12 in-scope attacks), a model-free AgentDojo gate evaluation, a harness that runs the gate inside AgentDojo's agent loop with LLM or scripted agents, adaptive attacks, and the scripts that produce every table and figure of the accompanying manuscript.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "Time Series Agents: A Survey of LLMs, Harness Architectures, and Evaluation",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25173406",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Jiaming Ma",
+   "Muyang Zheng",
+   "Ruichu Xia"
+  ],
+  "abstract": "Time Series Agents execute forecasting, diagnosis, and decision making as workflows in which an LLM calls tools and interprets their results. As research shifts from adapting the LLM to engineering the runtime around it, building such an agent poses a modular design problem: what to reuse from a general runtime, what requires shared temporal semantics such as information availability, and what must be redesigned around a specific task. Existing surveys classify whole papers or systems, leaving these module-level decisions implicit. We decompose a Time Series Agent into four terms—the LLM caller, a General Harness, a General Time Series Harness shared across tasks, and a Task-Specific Harness bound to one task—where forecasting models act as callable tools and four evaluation criteria diagnose each term. Assigning every reviewed module to one term by its scope of reuse shows that runtime engineering now outpaces LLM adaptation, yet most works automate an existing analysis while their temporal safeguards remain rarely tested and trapped inside single-task modules. This decomposition provides both a construction order for new scenarios and a clear bar for future contributions: moving tested temporal solutions out of one-off task pipelines into reusable shared modules.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "From workflows to harnesses: a review of runtime infrastructure for medical AI agents",
+  "date": "2026-12",
+  "url": "https://doi.org/10.3389/fmed.2026.1979185",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Bo Yang",
+   "Pengjun Zhao",
+   "Siyuan Zhang"
+  ],
+  "abstract": "Background Medical AI agents are migrating from static control-flow abstractions (pipelines, workflows, ReAct loops) toward harnesses: runtime infrastructure external to the large language model (LLM) that provides durable state, verifiable action gates, drift recovery, provenance-bearing memory, policy guards and human oversight, and session survival. Because progress covers only the first three, the directionality is a prediction rather than a trend. Objectives We argue medicine’s verifiability, longitudinal state, and asymmetric error cost force this migration, and offer a definition, a six-axis taxonomy, a maturity rubric, and a falsifiable wager. Methods This structured narrative review (PRISMA-informed, not systematic) scored 14 medical-agent systems, selected through a reconstructed (not audit-log) funnel (Section 2), 0–3 on the six axes. Reliability: an independent blinded rating (departmental colleague; 42 cells: exact 11/14 on E/F and 7/28 on A–D, within-one 39/42, κ w = 0.41; verdict unchanged)—the binding F = 0 verdict rests on a single primary rater with an institutionally non-independent, anchor-version-shifted confirmation, pending out-of-team replication; intra-rater re-scoring (κ w = 0.93, 95% CI 0.75–1.00); LLM-assisted second ratings and robustness perturbations as transparency artifacts. Results No surveyed system in the auditable open literature qualifies as a harness (median 3.5 of 18); none with a clinical-action surface clears the policy and survivability axes—survivability alone carries the verdict (six of seven at 0)—robust to uniform + 1 perturbation. The rater-sensitive non-LLM system scores E = 2, F = 2 under the pre-revision F anchors. Three of four non-medical control runtimes, scored by two LLM-assisted raters under the identical codebook (14 of 18 cells agree, κ w = 0.88; quotes audited; author-adopted), clear the binding axes (AutoGen E = 2; OpenHands E = 3, F = 2; DBOS (database-oriented operating system) E = 2, F = 3), none itself a harness—a domain-specific integration gap, not an unmeetable bar. Conclusion The field is mid-migration, not arrived: we predict the next medical-agent generation will be differentiated by their harness, not their foundation model—survivability fully insulated from model advance, policy and verification only partially—closing with three corollaries (equity, workforce, liability) and seven falsifiable open problems.",
+  "venue": "Frontiers in Medicine"
+ },
+ {
+  "title": "The BDI Agent as Outer Harness: Governing Agentic Capabilities and Simulated Persons in Multi-Agent Systems",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25153979",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Juan Carlos González Moreno",
+   "Ivan Luis-Vazquez",
+   "Lorena Otero-Cerdeira"
+  ],
+  "abstract": "Agent SDKs and LLM libraries have made it cheap to build LLM agents that plan, call tools and act, and the evidence from software engineering shows that what surrounds the model—its harness—determines much of what such an agent achieves. Who, then, should be the harness? We propose that, in a multi-agent system, it can be a BDI agent. The agent commissions an agentic capability to serve one of its goals: it projects the context the capability may see, bounds its tools to those its role permits, confirms its irreversible actions, verifies its outcome against the goal and escalates when verification fails. We define governed commissions formally, show that the agent remains deliberatively sovereign, and extend gate soundness and attributability to the inner actions of a capability. The same pattern governs the simulation of people in professional and daily-life activities: the BDI agent represents the person through goals, routines, roles and norms, and a persona capability supplies believable dialogue and judgement. We analyse which runtimes can realise capabilities (harness SDKs, JVM LLM libraries and orchestration frameworks) and choose one per kind of capability. We give the metamodel, twelve well-formedness rules (including one that keeps the governing part of the harness out of reach of automated harness evolution) and a code-generation rule as an extension of the INGENIAS Agent Development Kit, illustrate the approach on night wildfire response with simulated residents and commanders, and pre-specify three experiments on safety, escalation cost and persona consistency. Working paper. Parts marked WORKING IN PROGRESS are incomplete. Part P7 of the GAMS publication series (P1–P8).",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "Harness Shift: Decoupling Cognitive Control Loops from Coding Agents via Declarative 7-Axis Specifications and Phase-Adaptive Runtime Switching",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.24918701",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Arunav Ghosh"
+  ],
+  "abstract": "Why do autonomous coding agents built on frontier LLMs with similar static coding scores exhibit radically different operational profiles, edit granularities, and token footprints? We argue that a coding agent is a three-layer cognitive-execution system: base model inductive biases, a surrounding harness control loop, and runtime enforcement invariants. Naive \"act like X\" persona prompts decay within a few tool calls as host-model priors reassert themselves and tool outputs dilute early instructions via context entropy. We present Harness Shift (harness-shift), a declarative, hook-enforced meta-harness adapter that decouples cognitive control loops from host models. Harness Shift encodes target archetypes via a modular 7-Axis Harness DNA schema, explicit Host-Model Counterweights, and a canonical Tool-Primitive Translation Layer. Fail-open lifecycle hooks inject a compact (<=160-token) Runtime Kernel at the recency edge on every PreInvocation, track dirty edits via PostToolUse, enforce bounded verification at Stop, and orchestrate Phase-Adaptive Meta-Routing (explore -> implement -> recover) via one-shot Context Handoff Boundaries. Across 147 isolated git-sandbox trials spanning five experiments, two model families (gemini-2.5-flash and Qwen2.5-7B-Instruct), and three authored archetype profiles (codex-cli, claude-code, devin-swe), our ablations uncover a sharp three-way interaction among static content, recency placement, and capability-gated runtime hooks: (1) static 7-Axis structuring (C2) drives the bulk of verbosity suppression (-94.1% vs. Turn-1 persona in Exp. 1), whereas naive per-turn reminder placement without structured content (C1b_persona_hook on full15, N=15) actively backfires, inflating verbosity by +111.6% over native (235.4 +- 43.3 vs. 111.3 +- 35.8, exact paired p=0.020) with zero diff tightening (p=0.906); (2) above the base-model floor (gemini-2.5-flash, where zero Stop nudges ever fire across 118 trials), PreInvocation kernel reinforcement acts as a boundary stabilizer, repairing C3's late-turn reversion and T2 ceiling failure while collapsing full15 verbosity to 10.9 +- 1.0 (C4_full, -95.7% vs. C1b, p=0.00024; 36x-43x tighter SE), cutting API output tokens by 44.0%-66.8%, and tightening patch diffs by 19.6%-23.4% (p <= 0.014); (3) unconfounded factorial controls at T_max=24 show turn headroom alone lifts both C4_full and unbounded C5_adaptive (k_exp=0) to 100.0% Pass@1 and Pre-Gate VBS, whereas k_exp=5 trades one task for extreme terseness; and (4) below the editing capability floor (Qwen2.5-7B-Instruct, 0.0% Pass@1), prompt-only structuring (C2) suppresses verbosity (-83.7%) while runtime Stop hooks fire 7 live nudges that harmfully prolong failed retries and re-inflate prose (137.3-323.2 tokens/turn).",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.19864",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Md. Wasiul Haque",
+   "Sagar Dasgupta",
+   "Mizanur Rahman"
+  ],
+  "abstract": "Fuzz testing relies on harnesses that connect generated inputs to the software under test. Large language models (LLMs) increasingly automate harness generation and compiler-guided repair, but successful compilation does not guarantee that the resulting harness exercises its intended target. Repairs may satisfy build requirements while introducing incomplete artifacts or substituting locally defined code for the original implementation. These failures raise a question about target fidelity: whether generated harnesses preserve and exercise the software they are intended to test. We introduce FIDAGENT, a target-fidelity-centered framework for evaluating agentic fuzz-testing workflows. The framework combines harness generation and repair with an independent, multi-level assessment that traces artifacts from source code through compilation, binary provenance, runtime execution, and crash attribution. We demonstrate FIDAGENT on Autoware, an integrated autonomous-driving software stack, evaluating 2,960 harnesses generated for 740 prioritized code sites using two open-weight LLMs with and without static-analysis context. Although compiler-guided repair substantially improves compilation success, our analysis reveals recurring failures where compilation accepts artifacts unsuitable for fuzzing, and repairs increasingly introduce local substitutes for target implementations. Binary and runtime assessment further exposes the gap between build success and actual target execution, with only one of 652 fuzzed harnesses reaching its designated target-file code under the evaluated linking configuration. These findings demonstrate the need to evaluate target fidelity independently of conventional build and fuzzing metrics. FIDAGENT provides a systematic basis for identifying misleading testing outcomes and developing stronger acceptance criteria for agentic software testing workflows.",
+  "venue": "arXiv"
+ },
+ {
+  "title": "LLM Self-Replicating Agents: Reproductive Closure Beyond One Generation",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25311123",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Kaixin Liu"
+  ],
+  "abstract": "A functioning copy does not establish that an LLM agent reproduced itself. Our whole-agent criterion requires the parent to construct a functioning descendant with the same model weights and runtime harness, and that descendant to construct another. We distinguish generic support, delegated construction, and construction by the parent. In a two-generation attribution model, two populations can have identical statistics for every three of the four weight-by-generation and harness-by-generation events, yet have different rates of complete parent-constructed lineages. We give a sharp interval computable directly from the reported marginals and an example in which the rate ranges from zero to one eighth. Public reports illustrate distinct evidential limits: an operational successor can use a different model, while benchmark scores may summarize different cases. The analysis concerns the interpretation of evidence and does not report a working replicator.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "Cost-Aware Observability and Multimodal Root-Cause Analysis: Log Benchmarks, Knowledge-Augmented Pipelines, and Agent Harnesses",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25062198",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Amirhesam Niami"
+  ],
+  "abstract": "Deploying Large Language Models (LLMs) across Site Reliability Engineering (SRE) and AIOps incident-response pipelines exposes a persistent engineering tension between zero-shot semantic adaptability and the latency, token cost, false-positive rate, and runtime reliability demands of production observability. Synthesizing five studies spanning 2024 to 2026, this paper integrates evidence across four operational layers: (1) systematic log anomaly detection benchmarking across HDFS, BGL, Thunderbird, and Spirit, showing fine-tuned transformers (BERT, RoBERTa) achieve F1 scores of 0.96-0.99 while zero-shot prompt-based LLMs (GPT-3.5, GPT-4, LLaMA-3) reach F1 scores of 0.82-0.91 without labeled anomalies; (2) parser-resilient and token-efficient hybrid pipelines, specifically LogRAG (+15% F1 on BGL and +60% F1 on Spirit over prior semi-supervised baselines via phased token/template detection, one-class normal modeling, and RAG-LLM reevaluation) and LogPipe (0.975 average F1 across eight public datasets with continuous knowledge-base updates and fault localization); (3) multimodal microservice root-cause localization in MicroRCA-Agent, which compresses logs via Drain, screens traces with Isolation Forest and status-code validation, filters metrics via statistical symmetry ratios, and applies two-stage node-service-pod LLM reasoning (final score 50.71); and (4) formalizing production runtime reliability through the six-component Agent Harness H = (E, T, C, S, L, V) across 23 representative systems. Together, these findings yield a layered reference blueprint in which deterministic compression, one-class or knowledge-cached filtering, and bounded runtime harnesses gate expensive LLM reasoning. Track: AI + Observability & Incident Response",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "Kinex: One Self-Improving Agent for Every Robot",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.12448",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Chenxiao Gao",
+   "Rushi Qiang",
+   "Haitong Ma"
+  ],
+  "abstract": "Coding agents now excel at software engineering, yet controlling physical robots remains difficult without a general embodied harness. Existing harnesses rely on rigid task-specific wrappers, suffer from timing mismatches between simulation and hardware, and expose static tools that cannot accumulate experience. We present the Kinex agent, which equips any foundation model with a general and self-improving robotics harness, allowing it to operate across diverse robot morphologies in both simulation and the real world. Kinex structures robot control into three layers, comprising a Device layer of modular ROS 2 interfaces, an Execution layer orchestrating them via Python asyncio over a persistent runtime with a unified world clock for sim-to-real alignment, and a Skill layer of progressively disclosed procedural guidance. Beyond interactive control, Kinex supports two self-improving deployment modes: Code-as-Policy distills a standalone task program that runs with zero LLM calls, while Code-as-Skill distills a reusable, task-agnostic library of tools and skills that an LLM agent invokes at runtime, transferring across unseen tasks and models. Empirically, on RoboDojo at the highest reasoning effort, Kinex with only raw primitives operates purely zero-shot without prior task knowledge and reaches 77.4% success at up to 4.8x lower API cost than baseline harnesses, while self-improvement via Code-as-Skill raises this to 79.8%. On RoboCasa, Code-as-Skill doubles zero-shot success from 41% to 82% and transfers directly across unseen models. In real-world trials on a physical bimanual robot, Kinex simplifies hardware onboarding and achieves zero-shot control with 32% lower wall time and 49% lower API cost on average than baseline harnesses, while simulation-distilled Code-as-Policy programs transfer zero-shot to cut execution time by over 3x with zero LLM calls at runtime.",
+  "venue": "arXiv"
+ },
+ {
+  "title": "AI Agent Governance with Formal Verification",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.19882",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Jie-Jing Shao",
+   "Xiao-Wen Yang",
+   "Tao Han"
+  ],
+  "abstract": "Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue that formal verification can serve as the foundation of agent governance. The model's behavior cannot be proved, but the agent harness around it is deterministic software whose decisions can be verified for every possible input; with the rules enforced there, compliance can be proved rather than merely measured. We instantiate this view with TAP (Trustworthy Agentic Plugin), a runtime enforcement framework that holds enterprise agents to their institution's Standard Operating Procedures (SOPs). The institution states its SOPs as a formal contract in Lean. A coding agent develops a guard with a machine-checked proof that it allows exactly the compliant tool calls, then translates it into a harness plugin validated by differential testing. The plugin checks every tool call before execution, so any run it admits provably complies with the SOP, regardless of which model drives the agent. Mounted in DeepSeek-Harness, TAP reaches 100% constraint satisfaction on 680 held-out tasks across the seven SOPBench domains, and raises average compliant task completion in all three trials from 56.2% to 85.2% on DeepSeek-V4.1-Flash and from 56.5% to 80.4% on Qwen4-35B-A3B. We therefore call for laws and regulations that agents can be proved to follow, with official formal versions published by the authorities that enact them. Proofs against such laws then become machine-checkable certificates of legal compliance that regulators, customers, and auditors can check for themselves. Keywords: AI Agent Governance, AI Safety, LLM Agents, DeepSeek-Harness, Formal Verification",
+  "venue": "arXiv"
+ },
+ {
+  "title": "An AI-Native Multi-Agent Resource Provisioning Framework for Right-Sizing Agentic AI Workloads on Kubernetes",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.08643",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Jinghua Wang",
+   "Asser N. Tantawi",
+   "Vishakha Ramani"
+  ],
+  "abstract": "Agentic AI workloads for coding, math, and science are increasingly hosted as long-running pods on GPU-based Kubernetes (K8s) clusters, where a CPU- and DRAM-side harness holds the tools and the loop runtime, driving rounds that alternate tool execution with GPU-side LLM inference. Each job's footprint fluctuates between CPU-heavy tool phases and GPU-heavy LLM inference, and varies across prompts and runs. Because new tasks have no exact usage history to size from, users declare heavily inflated compute resource needs to be safe. The resulting over-provisioning wastes cluster energy and, under heavy cluster load, strands schedulable pods in the pending queue, lowering job completion throughput. We present KAIROS, a four-agent K8s plugin compatible with llm-d that addresses over-provisioning through vertical autoscaling: it right-sizes harness pods at creation before scheduling, predicts resource demand by reading the workload's source code, refines the estimates with live monitoring, and steers with LLM-driven agentic event graph search. Real-world experiments on a GPU cluster show that, against the best baseline on each metric, KAIROS saves 24.3% of total cluster energy at low load and 9.5% at high load, while improving job completion throughput by 1.16x and 2.19x. In a throughput-priority mode that keeps worker nodes in service instead of moving them to low-power states, KAIROS lifts job completion throughput to 2.58x while spending 24.5% more energy than the best baseline.",
+  "venue": "arXiv"
+ },
+ {
+  "title": "Digital Health Interventions for Substance Use Disorder: Findings from A Systematic Review (Preprint)",
+  "date": "2026-12",
+  "url": "https://doi.org/10.2196/preprints.118664",
+  "category": "interface",
+  "subcategory": "",
+  "authors": [
+   "Abd Alhadi Mental Health"
+  ],
+  "abstract": "BACKGROUND Substance use disorders (SUDs) are chronic, relapsing conditions for which effective treatments exist (Volkow & Blanco, 2023). These include medications for opioid use disorder (MOUD), cognitive behavioural therapy (CBT), motivational interviewing, and contingency management (CM), in which individuals receive tangible rewards for verified abstinence (Dar et al., 2023; Rosenthal et al., 2022). However, many individuals who could benefit never reach treatment, and many who do begin it leave early. Distance, cost, stigma, limited clinic hours, and workforce shortages restrict access, and the episodic nature of clinic care leaves long gaps between contacts in a condition where relapse can occur at any time (Yazıcı & Bardakçı, 2023). Digital health interventions (DHIs) have been proposed to fill these gaps. The term covers smartphone apps, web programmes, text and chat messaging, telehealth, remote monitoring, digitally delivered CM, clinical decision support for clinicians and, more recently, conversational agents built on large language models (Gentili et al., 2022). DHIs can deliver established treatment components at scale, extend contact between visits and reach people who would not attend a clinic (Businelle et al., 2024; Marsch et al., 2020). Their promise depends on whether they change what matters: substance use, retention in treatment, and access to effective medication. Existing syntheses suggest a qualified benefit. A 2025 systematic review and meta-analysis of 34 randomized trials found that remote or digital interventions added to in-person alcohol and drug treatment appear to reduce relapse and days of use (Kwan et al., 2025). A review of digital interventions for young people found weak evidence overall, with a small, short-lived reduction in alcohol use (O'Logbon et al., 2024). A scoping review of methamphetamine-focused tools described rising attrition in an app study, from 11.5% at 8 weeks to 55.8% at 40 weeks (Fletcher et al., 2025), and a scoping review for opioid use disorder reported reduced opioid use against usual care in several trials but not for the A-CHESS support app (Scialanca et al., 2025). In tobacco control, the evidence is stronger; a vaping-cessation text programme raised 7-month abstinence among young adults from 18.6% to 24.1% (Graham et al., 2021). Two broad reviews have mapped this field before. A systematic review of studies published from 2010 to 2021 identified 18 studies of digital interventions, mostly based on cognitive behavioural therapy and delivered by computer or smartphone, and found that most reduced the frequency of substance use at post-treatment. However, the authors noted that heterogeneity in substances, tools, and treatment approaches limited generalisation (Bonfiglio et al., 2022). A comprehensive scoping review and bibliometric analysis of studies published from 2015 to 2022 screened more than 13,000 records and coded 3,056 studies. It found that randomized trials were the most common design, that terminology was used inconsistently, which complicates meta-analysis, and that newer approaches such as video calls, chatbots, and artificial intelligence were under-researched (Johansson et al., 2024). Together, these reviews cover the literature up to 2022. They also show that broad syntheses of this field must handle substantial heterogeneity in terminology and design. With increasing technological developments, the field of DHIs has changed. Telehealth prescribing of buprenorphine has been studied at scale in Medicaid, veterans, and commercially insured populations (Hammerslag et al., 2023; Monico et al., 2026; Vakkalanka et al., 2025). Cluster-randomized trials have tested a remote monitoring app and clinical decision support in outpatient clinics (Palacios et al., 2025; Rossom et al., 2025). Tailored and adaptive messaging has been trialled for alcohol and cannabis, smartphone CM has moved into feasibility testing, and AI chatbots have entered pilot evaluation. Whether the benefits of DHIs are shared across racial, ethnic, and cultural groups is less clear. Among US veterans receiving buprenorphine, Black, Hispanic, and unknown-race patients were less likely than White patients to receive any telehealth, and Black patients who used telehealth were less likely than others to have video rather than telephone-only visits (Frost et al., 2022). In national survey data for 2022, non-Hispanic Black and non-Hispanic Asian, Native Hawaiian, or Pacific Islander adults had lower odds of receiving telehealth for substance use treatment than non-Hispanic White adults (Qeadan et al., 2025). Existing evidence on racial, ethnic, and cultural groups is not uniform. In California, telehealth initiation rose after pandemic policy changes without evidence that differences by race, ethnicity, or socioeconomic status widened (Palzes et al., 2023). And in a survey of 259 patients in outpatient addiction treatment, 62.9% of them were African American; most owned a mobile phone and computer use, internet use, and phone plans did not differ significantly by ethnicity (Ashford et al., 2018). Two scoping reviews of technology-based interventions for African American or Black, Hispanic or Latino, and American Indian or Alaska Native participants found that studies varied widely in how deliberately they considered race or ethnicity (26% of 110 studies of substance use treatment; 58% of 26 tobacco studies) and that evidence for Hispanic or Latino and American Indian or Alaska Native groups was small (Hichborn et al., 2024; Moore et al., 2024). Culturally and linguistically adapted tools have been piloted, including a text messaging program for Latino smokers (Cartujano et al., 2020) and a culturally aligned cessation app that improved cultural-fit ratings but not abstinence in a pilot trial of 115 American Indian adults (Carroll et al., 2025). Direct comparisons of adapted and standard versions remain limited to small pilots. However, significant uncertainties remain. The two broad reviews ended their coverage in 2021 and 2022 (Bonfiglio et al., 2022; Johansson et al., 2024), and more recent syntheses are limited to one substance, one population, or one delivery mode (Fletcher et al., 2025; Kwan et al., 2025; O’Logbon et al., 2024; Scialanca et al., 2025). Studies published from 2023 onwards, including large telehealth cohorts, cluster trials of decision support, and the first evaluations of conversational agents, have therefore not been appraised together across substance classes. It is therefore unclear which delivery models have credible effects, for which substances, and where evidence is still insufficient to guide practice. The extent to which race, ethnicity, language, and culture have been reported and analyzed in recent primary studies is also unclear. This review addresses these gaps by identifying and appraising recent primary studies of DHIs across substance classes and by describing how each study reported and analyzed these characteristics. Because people from racial and ethnic minority groups often face additional barriers to entering and remaining in SUD treatment, a synthesis that does not examine these characteristics could overstate how widely the benefits of DHIs apply; the review therefore treats equity in access, engagement, and effectiveness as a core question rather than as a secondary descriptive item. OBJECTIVE This review synthesised primary studies published from 2023 to 2026 on whether DHIs improve substance use, treatment retention, or treatment receipt in people with SUD or problematic substance use. METHODS This systematic review followed PRISMA 2020 and was registered retrospectively in PROSPERO (CRDXXXX). PubMed/MEDLINE, Embase, PsycINFO, CENTRAL, and Web of Science Core Collection were searched on 24–25 September 2026 for studies published from 1 January 2023 to 25 September 2026. Two reviewers independently screened records, extracted data, and assessed risk of bias (RoB 2 for randomized trials; ROBINS-I for non-randomized comparative studies). Results were synthesised without meta-analysis (SWiM) using effect direction, and certainty was rated with GRADE adapted for narrative synthesis. RESULTS Twenty-nine studies were included: 18 randomized effectiveness trials, 3 pilot randomized trials, 5 cohort studies, and 3 uncontrolled studies. Of the 18 effectiveness trials, 9 showed a statistically significant benefit on a substance use outcome, 2 on a treatment process outcome (retention or treatment receipt), 1 showed non-inferiority, and 6 showed no significant difference. Evidence was most consistent for tobacco and vaping cessation (4 of 5 trials; moderate certainty). Evidence for alcohol, opioid, and cannabis outcomes was of low certainty, and evidence for stimulants was limited to two uncontrolled studies (very low certainty). Benefits for opioid use disorder were mainly in retention and treatment receipt, largely from observational cohorts at serious risk of bias, and did not translate into reduced substance use, overdose, or mortality in randomized trials. CONCLUSIONS Randomized evidence supports some messaging and feedback-based DHIs for tobacco, vaping, and alcohol outcomes. CLINICALTRIAL CRD420261546572",
+  "venue": ""
+ },
+ {
   "title": "The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Chat AI",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.08428",
@@ -1188,6 +1348,20 @@
   ],
   "abstract": "Scene graph generation (SGG) aims to detect objects in an image and predict the relationships between them. The standard PredCls, SGCls, and SGDet settings show how much performance drops without ground-truth boxes and labels, but not where or why a model fails. Knowing this would allow fixing a model where it fails, without retraining. We propose RoHa-SGG (Root-cause-guided Harness optimization for SGG), which extends agentic harness optimization to SGG. It optimizes the harness, the inference code around a frozen SGG model. RoHa-SGG has two main LLM agents. A root-cause analysis (RCA) agent finds the components where the model fails and diagnoses why, and a proposer agent searches for a harness that fixes these causes. We evaluate RoHa-SGG on Visual Genome and PSG with representative two-stage, one-stage, and multimodal-LLM SGG models. The analysis shows that the components where ground-truth triplets are lost differ across models and datasets. RoHa-SGG improves every metric on all five model-dataset combinations. Graph-constrained R@100 and mR@100 rise by up to 15.8 and 26.4 points for the multimodal LLM and by up to 3.6 and 10.1 points for the two-stage and one-stage models. With root-cause guidance, the harness search reaches the final score of an unguided search up to three times faster.",
   "venue": ""
+ },
+ {
+  "title": "GAMS: An Agent-Oriented Software Engineering Methodology for Governed Agentic Multi-Agent Systems",
+  "date": "2026-11",
+  "url": "https://doi.org/10.5281/zenodo.25152554",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Juan Carlos González Moreno",
+   "Ivan Luis-Vazquez",
+   "Lorena Otero-Cerdeira"
+  ],
+  "abstract": "Large language models have made it easy to build multi-agent systems that plan, call tools and delegate work, and industrial frameworks now provide roles, hand-offs and guardrails. What they do not provide is an engineering methodology: a metamodel, a development process, transformations to code and an evaluation discipline that make such systems governable. We ask whether the principles of agent-oriented software engineering (AOSE) can be extended to provide these foundations, and answer with GAMS (Governed Agentic Multi-Agent Systems). GAMS extends the INGENIAS metamodel with agentic (LLM capability, prompt policy, reasoning service, memory), governance (norm, policy, authority, delegation, compliance rule, audit event) and harness (tool, MCP server, resource, context provider) packages; defines an eight-phase process from requirements and governance elicitation to runtime audit and governance conversion, with the artefacts of each phase; maps the models to Jason, Moise, CArtAgO and the Model Context Protocol through eight transformation rules; and realises them in a five-layer architecture (organisation, cognition, governance, harness, execution) in which the LLM proposes and the BDI agent decides. When an LLM agent must act rather than only propose, the BDI agent commissions it as its outer harness. An audit model yields formally defined governance metrics and soundness propositions. We apply the methodology to night wildfire response as an instance of the HAC-ER human–agent collective, with an executable JaCaMo/MCP implementation from 9 to 505 agents whose measurement instrument is verified by ablation, and pre-specify four experiments (3,660 simulated runs and a user study) testing nine hypotheses on traceability, compliance, retention, overhead, scalability, governance conversion, hallucination-induced actions and trust calibration. GAMS does not replace AOSE; it is its next step. Working paper. Parts marked WORKING IN PROGRESS are incomplete. Part P2 of the GAMS publication series (P1–P8).",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
  },
  {
   "title": "Complex Agents, Shallow Tests: Demystifying and Enhancing Test Adequacy of Agent Harness in the Wild",
@@ -2946,6 +3120,34 @@
   ],
   "abstract": "When an assistant agent is defined by user-owned text — an identity document (SOUL) and a memory file (MEMORY) — which specified behaviors survive a change of model or harness, and can changes to the documents be checked? We report eight preregistered studies on synthetic agents and three third-party SOULs, graded mainly by LLM judges, with the author as the only human grader. Part I: memory answers followed the MEMORY, most of the voice appeared without any SOUL, and a sentence permitting preference changes raised acceptance of legitimate changes in two preregistrations. Part II: behavior-only probes missed many tampers (detection 0.79 and 0.38; threshold 0.80), whereas a byte-level hash check caught every one; a change record raised classification accuracy by 0.23. Part III: a newly released model missed non-inferiority on voice (lower bound −0.116 against −0.10). With the model fixed, replacing the whole harness (retrieval instead of the full file, no tools, another runtime) lowered memory accuracy by 0.21; retrieval alone: −0.08, not significant. Human–judge κ was 0.06 on the new model's items (n = 12) and 0.435 for the pressure study's primary classifier; the two LLM judges alone reached 0.71 and 0.63. Part IV: pinning 20 core entries ahead of retrieval raised memory accuracy by 0.064 (95% CI 0.007–0.128; borderline). The AI assistant that wrote the items, keys, preregistrations, and drafts runs on Claude, which is also a subject and a judge. We make no claim about consciousness. Changes in v0.9.2 (2026-10-29) relative to v0.8: adds Part III (new model and harness swaps, preregistered v1.0–v1.2 with human-judge agreement) and Part IV (v1.4a, pinned core memory in the retrieval body), for eight preregistered studies in total; new title; a short workshop version and a Korean summary are included. Revised in response to two independent strict reviews (a Claude Fable 5.1 review of v0.9 and a GPT review of v0.9.1; the responses are in the repository under paper/reviews/). Supersedes v0.8. Changes in v0.9.3 (2026-10-30) relative to v0.9.2: the related-work section adds two systems papers on carrying an agent state across runtimes (RIPA, arXiv 2609.00546; Portable Agent Memory, arXiv 2605.11032). The sentence on where the author assistant appears is corrected: it appears only in exploratory analyses, namely the Appendix A pilots and one redacted copy in wave 4. The Korean summary header now names the v0.9.3 edition. No numbers and no preregistered verdicts changed. Previous version: 0.9.2.",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "Auditable Autonomy in LLM Agents: A Survey on Security, System Safety, and Full-Stack Evaluation",
+  "date": "2026-10",
+  "url": "https://doi.org/10.1109/etecom71863.2026.11811220",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Sarker Monojit Asish",
+   "Hao Qiu",
+   "Arijet Sarker"
+  ],
+  "abstract": "Large-language-model (LLM) agents turn generative models from question answerers into actors that perceive, plan, call tools, keep state, and change external resources. This coupling is useful, but it turns model errors into real side effects. We trace agents from symbolic systems to today's tool-using LLM runtimes and synthesize work on capability, reliability, safety, efficiency, and oversight. We propose a full-stack evaluation protocol whose unit is the model-harness-policy-tool-environment configuration, with end-state checks, repeated and adversarial trials, and a catastrophic-risk gate. A qualitative audit of public documentation for OpenClaw, Codex, Claude Code, Gemini CLI, and OpenHands illustrates the protocol's scope; it is not an executed cross-system benchmark. We identify open problems in dynamic assurance, formal control, and long-horizon reliability.",
+  "venue": ""
+ },
+ {
+  "title": "DSTBench: Distributed Systems Traces-Driven Agentic Performance Debugging in Microservices",
+  "date": "2026-10",
+  "url": "https://doi.org/10.1109/ic2e69790.2026.00031",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "S. M. Qasim",
+   "G. Stringhini",
+   "A. K. Coskun"
+  ],
+  "abstract": "Operational performance faults in microservices, such as retry storms, cache stampedes, and gray network failures, arise when application code is correct but the system degrades under load due to interactions between services, infrastructure components, and runtime environments. These faults inflate latencies and amplify request fan-out, often without explicit error signals or with alerts that flag a problem without localizing it. Distributed system traces (DSTs), end-to-end records of request paths through service call graphs, carry the timing distributions, span counts, and call-graph structure needed for localization, but no single signal fully explains a given incident. Recent work on large language model (LLM)-based AIOps agents and interactive benchmarks such as AIOpsLab and ITBench has made substantial progress on microservice fault diagnosis. However, existing fault scenarios focus on failures with explicit error signals (connection failures, pod crashes, resource exhaustion), while diagnosing operational performance faults requires comparing observed behavior against a pre-fault baseline, a capability that prior benchmarks do not provide. We present DSTBench, a benchmark and harness for evaluating LLM-based agentic performance debugging in microservices. We make two contributions. First, we introduce DSTFaults, a taxonomy of eight operational performance-fault categories derived from public postmortems and empirical studies of cloud incidents, which we reproducibly inject into four microservice applications from DeathStarBench, Astronomy Shop, and Train Ticket. For each scenario, we collect pre-injection baseline latency and trace statistics and include them in the agent’s starting context, enabling baseline-relative diagnosis. Second, we design an improved agent harness with two key properties: it uses DSToon, a token-efficient trace serialization format that represents causal directed acyclic graphs (DAGs) in a compact, LLM-readable notation, and it introduces pagination for large telemetry responses, addressing the agent stalls we observe when trace and log volumes grow large under the production-realistic load conditions in our benchmark. For the same AIOpsLab agent, our harness (DSToon + pagination + trace statistics) improves detection accuracy from 18% to 80%; for the Flash agent, our harness improves detection accuracy from 62% to 88% (YAML) and achieves localization accuracy up to 27%.",
+  "venue": "IEEE International Conference on Cloud Engineering"
  },
  {
   "title": "Agent Harness Awareness: Turning Verified Telemetry into Operational Control for Tool-Using Agents",
@@ -6952,6 +7154,34 @@
   ],
   "abstract": "The execution of capabilities and enforcement of security boundaries in large language model (LLM) agents increasingly depend on a model-external runtime framework known as the Agent Harness. This paper surveys the architectures, security challenges, and defense mechanisms of local-first Agent Harnesses. First, DeepSeek Harness, OpenClaw, and Hermes Agent are examined as representative cases to analyze their engineering architectures and compare their topological structures and risk exposure points. Based on this analysis, seven attack surfaces are identified: entry and control, inference runtime, tools and execution environments, memory and persistence, multi-agent ecosystems, physical interaction, and compositional configuration and plugin lifecycle. The paper further summarizes 22 attack types and 22 defense mechanisms across four stages: design, deployment, runtime, and post-incident auditing. The coverage of existing defenses is evaluated through an attack–defense mapping. Drawing on the plugin-based architecture of DeepSeek Harness, this paper proposes a composable security governance framework. The analysis shows that security risks in local-first Agent Harnesses have extended beyond model inputs and outputs to encompass entry points, execution processes, persistent states, configuration composition, and plugin lifecycles. Future research should investigate the degradation of security safeguards during long-term autonomous operation, the propagation of trust and permissions across interoperable Harnesses, and the configuration and lifecycle security of composable plugins, thereby advancing the development of more general, robust, and secure Agent Harnesses.",
   "venue": "DOAJ (DOAJ: Directory of Open Access Journals)"
+ },
+ {
+  "title": "Harness Engineering for LLM Agents: A Survey from a System Perspective",
+  "date": "2026-01",
+  "url": "https://doi.org/10.2139/ssrn.7825240",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Enze Dai",
+   "Hanqing Zhang",
+   "Xiaogang Zhu"
+  ],
+  "abstract": "",
+  "venue": "SSRN Electronic Journal"
+ },
+ {
+  "title": "Fail-Closed Gating of Tool-Using LLM Agents: Converting Silent Policy Violations into Explicit Failures and Measuring the Cost",
+  "date": "2026-01",
+  "url": "https://doi.org/10.1109/access.2026.3763429",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Minwoo Kim",
+   "In Woo Oh",
+   "Jongwon Lee"
+  ],
+  "abstract": "A tool-using large language model (LLM) agent can end a run that looks successful but is not, a false success report (FSR), e.g., after breaking a policy. We propose a layered runtime-assurance architecture around a fail-closed pre-commit gate that binds each policy variable to world, session or request state and blocks when it cannot be bound, backed by an enforcement probe and a no-op canary. A gate-blind oracle scored paired runs as FSR, explicit failure (EF) or true success (TSR). In a single-decision harness, gating on model arguments lowered FSR from 23.7% to 10.1%, mostly on Qwen3.5-4B, with no significant change in TSR. On the official τ2retail and airline base tasks, the continue gate cut executed violations from 2.8% to 0.0% of runs; official reward did not change significantly, which is not evidence of equivalence, and part of the cost was silent failure. On retail stress tasks, released guard models given the user’s words canceled orders against the stated reason in about half of the fidelity-checked runs; a request-bound gate executed none. In replay, a re-implemented rule engine matched the gate only when given the request-bound reason and a block on unbound reasons. Under injected races, live and on SQLite with separate writers, an atomic conditional commit executed no violating write, whereas commit-time revalidation did. Design rule: enforce before commit, return the refusal so the agent continues, and bind a model-supplied policy variable to the user’s request where an extractor recovers it, shown live on the cancellation reason.",
+  "venue": "IEEE Access"
  },
  {
   "title": "The MIDAS Protocol Multi-Turn Invariant Drift Analysis System for Large Language Model Interactions",
