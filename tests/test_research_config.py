@@ -134,3 +134,25 @@ def test_validate_config_ghost_subcategory_keyword():
 def test_validate_config_non_mapping():
     assert rc.validate_config("hello") != []
     assert rc.validate_config(None) != []
+
+
+def test_query_categories_are_valid():
+    """Every query's `category` hint must be a declared taxonomy category.
+
+    Regression: arxiv/openalex queries carried subcategory ids (e.g.
+    'fdm-process') in their `category` field; fetch_new_papers.py writes that
+    value straight into papers.yaml, which made validate_papers fail on the
+    next fetch wave (2026-12-18 incident).
+    """
+    from research_config import load_config, get_categories
+
+    cfg = load_config()
+    valid = {c["id"] if isinstance(c, dict) else c for c in get_categories(cfg)}
+    for section in ("arxiv_queries", "other_sources_queries", "openalex_queries",
+                    "github_queries", "gitlab_queries", "codeberg_queries"):
+        for q in cfg.get(section) or []:
+            if isinstance(q, dict) and q.get("category"):
+                assert q["category"] in valid, (
+                    f"{section}: query category '{q['category']}' is not a "
+                    f"declared taxonomy category {sorted(valid)}"
+                )
