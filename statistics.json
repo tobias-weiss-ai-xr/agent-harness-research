@@ -4,11 +4,11 @@
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
-      "subcategories": 8,
-      "total_cells": 72,
-      "filled_cells": 23,
-      "saturation": 31.9,
-      "empty_cells": 49
+      "subcategories": 7,
+      "total_cells": 63,
+      "filled_cells": 21,
+      "saturation": 33.3,
+      "empty_cells": 42
     },
     "analysis_window": {
       "last_12m_start": "2025-12"
@@ -26,14 +26,13 @@
     "survey": 2
   },
   "by_subcategory": {
-    "": 17,
-    "application": 212,
-    "development": 1,
+    "application": 214,
+    "development": 2,
     "experiment": 12,
-    "method": 53,
+    "method": 57,
     "survey": 2,
-    "systems": 270,
-    "theory": 2
+    "systems": 272,
+    "theory": 10
   },
   "by_year": {
     "2013": 1,
@@ -43,29 +42,27 @@
     "2026": 554
   },
   "by_cell": {
-    "runtime/systems": 250,
-    "runtime/application": 202,
-    "runtime/": 16,
+    "runtime/systems": 252,
+    "runtime/application": 204,
     "safety/method": 14,
     "safety/systems": 14,
     "method/method": 14,
     "interface/application": 10,
+    "runtime/method": 9,
+    "runtime/theory": 9,
     "evaluation/experiment": 7,
-    "runtime/method": 6,
     "evaluation/method": 6,
     "context/method": 6,
+    "interface/method": 4,
     "method/systems": 4,
-    "interface/method": 3,
     "safety/experiment": 3,
     "application/method": 2,
     "method/experiment": 2,
     "survey/survey": 2,
+    "runtime/development": 2,
     "orchestration/method": 2,
     "context/systems": 2,
-    "runtime/theory": 1,
-    "runtime/development": 1,
-    "method/theory": 1,
-    "interface/": 1
+    "method/theory": 1
   },
   "emerging_themes_12m": [
     {
@@ -387,19 +384,7 @@
   "gaps": {
     "thinnest_cells": [
       {
-        "cell": "runtime/theory",
-        "papers": 1
-      },
-      {
-        "cell": "runtime/development",
-        "papers": 1
-      },
-      {
         "cell": "method/theory",
-        "papers": 1
-      },
-      {
-        "cell": "interface/",
         "papers": 1
       },
       {
@@ -415,6 +400,10 @@
         "papers": 2
       },
       {
+        "cell": "runtime/development",
+        "papers": 2
+      },
+      {
         "cell": "orchestration/method",
         "papers": 2
       },
@@ -423,17 +412,19 @@
         "papers": 2
       },
       {
-        "cell": "interface/method",
+        "cell": "safety/experiment",
         "papers": 3
+      },
+      {
+        "cell": "interface/method",
+        "papers": 4
+      },
+      {
+        "cell": "method/systems",
+        "papers": 4
       }
     ],
     "white_space": [
-      {
-        "cell": "runtime/",
-        "total": 16,
-        "recent": 16,
-        "recent_share": 1.0
-      },
       {
         "cell": "safety/method",
         "total": 14,
@@ -447,15 +438,21 @@
         "recent_share": 1.0
       },
       {
-        "cell": "evaluation/experiment",
-        "total": 7,
-        "recent": 7,
+        "cell": "runtime/method",
+        "total": 9,
+        "recent": 9,
         "recent_share": 1.0
       },
       {
-        "cell": "runtime/method",
-        "total": 6,
-        "recent": 6,
+        "cell": "runtime/theory",
+        "total": 9,
+        "recent": 9,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "evaluation/experiment",
+        "total": 7,
+        "recent": 7,
         "recent_share": 1.0
       },
       {
@@ -471,15 +468,15 @@
         "recent_share": 1.0
       },
       {
-        "cell": "method/systems",
+        "cell": "interface/method",
         "total": 4,
         "recent": 4,
         "recent_share": 1.0
       },
       {
-        "cell": "interface/method",
-        "total": 3,
-        "recent": 3,
+        "cell": "method/systems",
+        "total": 4,
+        "recent": 4,
         "recent_share": 1.0
       },
       {

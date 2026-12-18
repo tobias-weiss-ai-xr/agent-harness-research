@@ -116,7 +116,7 @@
   "date": "2026-12",
   "url": "https://doi.org/10.5281/zenodo.25289603",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "systems",
   "authors": [
    "Michael P. Asefon",
    "Emmanuel Oluwafemi Omololu",
@@ -130,7 +130,7 @@
   "date": "2026-12",
   "url": "https://doi.org/10.5281/zenodo.25173406",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "theory",
   "authors": [
    "Jiaming Ma",
    "Muyang Zheng",
@@ -144,7 +144,7 @@
   "date": "2026-12",
   "url": "https://doi.org/10.3389/fmed.2026.1979185",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "method",
   "authors": [
    "Bo Yang",
    "Pengjun Zhao",
@@ -158,7 +158,7 @@
   "date": "2026-12",
   "url": "https://doi.org/10.5281/zenodo.25153979",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "theory",
   "authors": [
    "Juan Carlos González Moreno",
    "Ivan Luis-Vazquez",
@@ -172,7 +172,7 @@
   "date": "2026-12",
   "url": "https://doi.org/10.5281/zenodo.24918701",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "theory",
   "authors": [
    "Arunav Ghosh"
   ],
@@ -184,7 +184,7 @@
   "date": "2026-12",
   "url": "https://arxiv.org/abs/2612.19864",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "method",
   "authors": [
    "Md. Wasiul Haque",
    "Sagar Dasgupta",
@@ -198,7 +198,7 @@
   "date": "2026-12",
   "url": "https://doi.org/10.5281/zenodo.25311123",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "systems",
   "authors": [
    "Kaixin Liu"
   ],
@@ -210,7 +210,7 @@
   "date": "2026-12",
   "url": "https://doi.org/10.5281/zenodo.25062198",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "theory",
   "authors": [
    "Amirhesam Niami"
   ],
@@ -222,7 +222,7 @@
   "date": "2026-12",
   "url": "https://arxiv.org/abs/2612.12448",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "application",
   "authors": [
    "Chenxiao Gao",
    "Rushi Qiang",
@@ -236,7 +236,7 @@
   "date": "2026-12",
   "url": "https://arxiv.org/abs/2612.19882",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "theory",
   "authors": [
    "Jie-Jing Shao",
    "Xiao-Wen Yang",
@@ -250,7 +250,7 @@
   "date": "2026-12",
   "url": "https://arxiv.org/abs/2612.08643",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "method",
   "authors": [
    "Jinghua Wang",
    "Asser N. Tantawi",
@@ -264,7 +264,7 @@
   "date": "2026-12",
   "url": "https://doi.org/10.2196/preprints.118664",
   "category": "interface",
-  "subcategory": "",
+  "subcategory": "method",
   "authors": [
    "Abd Alhadi Mental Health"
   ],
@@ -1354,7 +1354,7 @@
   "date": "2026-11",
   "url": "https://doi.org/10.5281/zenodo.25152554",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "theory",
   "authors": [
    "Juan Carlos González Moreno",
    "Ivan Luis-Vazquez",
@@ -3126,7 +3126,7 @@
   "date": "2026-10",
   "url": "https://doi.org/10.1109/etecom71863.2026.11811220",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "theory",
   "authors": [
    "Sarker Monojit Asish",
    "Hao Qiu",
@@ -3140,7 +3140,7 @@
   "date": "2026-10",
   "url": "https://doi.org/10.1109/ic2e69790.2026.00031",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "application",
   "authors": [
    "S. M. Qasim",
    "G. Stringhini",
@@ -7160,7 +7160,7 @@
   "date": "2026-01",
   "url": "https://doi.org/10.2139/ssrn.7825240",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "development",
   "authors": [
    "Enze Dai",
    "Hanqing Zhang",
@@ -7174,7 +7174,7 @@
   "date": "2026-01",
   "url": "https://doi.org/10.1109/access.2026.3763429",
   "category": "runtime",
-  "subcategory": "",
+  "subcategory": "theory",
   "authors": [
    "Minwoo Kim",
    "In Woo Oh",

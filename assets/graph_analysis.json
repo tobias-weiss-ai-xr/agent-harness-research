@@ -180,19 +180,14 @@
  ],
  "subcategories": [
   {
-   "id": "",
-   "name": "",
-   "count": 17
-  },
-  {
    "id": "application",
    "name": "Application",
-   "count": 212
+   "count": 214
   },
   {
    "id": "development",
    "name": "Development",
-   "count": 1
+   "count": 2
   },
   {
    "id": "experiment",
@@ -202,7 +197,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 53
+   "count": 57
   },
   {
    "id": "survey",
@@ -212,12 +207,12 @@
   {
    "id": "systems",
    "name": "Systems",
-   "count": 270
+   "count": 272
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 2
+   "count": 10
   }
  ],
  "timeline": [
@@ -299,16 +294,6 @@
   [
    "2026-01",
    "runtime",
-   ""
-  ],
-  [
-   "2026-01",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-01",
-   "runtime",
    "application"
   ],
   [
@@ -400,6 +385,11 @@
    "2026-01",
    "runtime",
    "application"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "development"
   ],
   [
    "2026-01",
@@ -435,6 +425,11 @@
    "2026-01",
    "runtime",
    "systems"
+  ],
+  [
+   "2026-01",
+   "runtime",
+   "theory"
   ],
   [
    "2026-01",
@@ -2009,12 +2004,7 @@
   [
    "2026-10",
    "runtime",
-   ""
-  ],
-  [
-   "2026-10",
-   "runtime",
-   ""
+   "application"
   ],
   [
    "2026-10",
@@ -2543,6 +2533,11 @@
   ],
   [
    "2026-10",
+   "runtime",
+   "theory"
+  ],
+  [
+   "2026-10",
    "safety",
    "method"
   ],
@@ -2609,11 +2604,6 @@
   [
    "2026-11",
    "runtime",
-   ""
-  ],
-  [
-   "2026-11",
-   "runtime",
    "application"
   ],
   [
@@ -2955,6 +2945,11 @@
    "2026-11",
    "runtime",
    "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "theory"
   ],
   [
    "2026-11",
@@ -2969,62 +2964,7 @@
   [
    "2026-12",
    "interface",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
-  ],
-  [
-   "2026-12",
-   "runtime",
-   ""
+   "method"
   ],
   [
    "2026-12",
@@ -3049,6 +2989,36 @@
   [
    "2026-12",
    "runtime",
+   "application"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
    "systems"
   ],
   [
@@ -3065,6 +3035,31 @@
    "2026-12",
    "runtime",
    "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "theory"
   ]
  ],
  "venues": [

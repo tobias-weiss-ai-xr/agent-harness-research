@@ -22,9 +22,9 @@
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
-| `interface/method` | 3 | 3 | 100% |
-| `runtime/method` | 6 | 6 | 100% |
-| `runtime/theory` | 1 | 1 | 100% |
+| `interface/method` | 4 | 4 | 100% |
+| `runtime/method` | 9 | 9 | 100% |
+| `runtime/theory` | 9 | 9 | 100% |
 | `application/method` | 2 | 2 | 100% |
 | `evaluation/experiment` | 7 | 7 | 100% |
 | `safety/method` | 14 | 14 | 100% |
@@ -33,7 +33,7 @@
 | `method/experiment` | 2 | 2 | 100% |
 | `survey/survey` | 2 | 2 | 100% |
 | `method/systems` | 4 | 4 | 100% |
-| `runtime/development` | 1 | 1 | 100% |
+| `runtime/development` | 2 | 2 | 100% |
 | `method/method` | 14 | 14 | 100% |
 | `orchestration/method` | 2 | 2 | 100% |
 | `context/method` | 6 | 6 | 100% |

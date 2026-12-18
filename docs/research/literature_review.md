@@ -21,7 +21,7 @@
 | 8 | Surveys & Taxonomies | 2 |
 
 **Time span:** 2013–2026 (median year 2024)
-**Dominant aspects:** Systems (270), Applications (212), Methods & Architectures (53)
+**Dominant aspects:** Systems (272), Applications (214), Methods & Architectures (57)
 
 ---
 
@@ -45,14 +45,14 @@
 
 | Cell | Papers |
 |------|--------:|
-| `runtime/theory` | 1 |
-| `runtime/development` | 1 |
 | `method/theory` | 1 |
-| `interface/` | 1 |
 | `application/method` | 2 |
 | `method/experiment` | 2 |
 | `survey/survey` | 2 |
+| `runtime/development` | 2 |
 | `orchestration/method` | 2 |
+| `context/systems` | 2 |
+| `safety/experiment` | 3 |
 
 ---
 
