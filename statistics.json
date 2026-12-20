@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "total_papers": 569,
+    "total_papers": 570,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
-      "subcategories": 7,
-      "total_cells": 63,
-      "filled_cells": 21,
-      "saturation": 33.3,
-      "empty_cells": 42
+      "subcategories": 8,
+      "total_cells": 72,
+      "filled_cells": 22,
+      "saturation": 30.6,
+      "empty_cells": 50
     },
     "analysis_window": {
       "last_12m_start": "2025-12"
@@ -21,11 +21,12 @@
     "interface": 14,
     "method": 21,
     "orchestration": 2,
-    "runtime": 476,
+    "runtime": 477,
     "safety": 31,
     "survey": 2
   },
   "by_subcategory": {
+    "": 1,
     "application": 214,
     "development": 2,
     "experiment": 12,
@@ -39,7 +40,7 @@
     "2015": 1,
     "2024": 2,
     "2025": 11,
-    "2026": 554
+    "2026": 555
   },
   "by_cell": {
     "runtime/systems": 252,
@@ -62,7 +63,8 @@
     "runtime/development": 2,
     "orchestration/method": 2,
     "context/systems": 2,
-    "method/theory": 1
+    "method/theory": 1,
+    "runtime/": 1
   },
   "emerging_themes_12m": [
     {
@@ -79,7 +81,7 @@
     },
     {
       "keyword": "tool",
-      "papers": 266
+      "papers": 267
     },
     {
       "keyword": "context",
@@ -87,15 +89,15 @@
     },
     {
       "keyword": "harness",
-      "papers": 521
+      "papers": 522
     },
     {
       "keyword": "runtime",
-      "papers": 267
+      "papers": 268
     },
     {
       "keyword": "agent",
-      "papers": 553
+      "papers": 554
     },
     {
       "keyword": "sandbox",
@@ -110,13 +112,13 @@
     {
       "id": "runtime",
       "name": "Runtime",
-      "total": 476,
-      "recent": 468,
+      "total": 477,
+      "recent": 469,
       "prior": 8,
-      "growth_pct": 5750.0,
+      "growth_pct": 5762.5,
       "recent_share": 0.983,
-      "papers_per_month": 39.0,
-      "score": 5848.3
+      "papers_per_month": 39.1,
+      "score": 5860.8
     },
     {
       "id": "safety",
@@ -230,7 +232,7 @@
     },
     "runtime": {
       "2025": 9,
-      "2026": 467
+      "2026": 468
     },
     "safety": {
       "2013": 1,
@@ -248,7 +250,7 @@
       "recent": 38,
       "total": 38,
       "burst_score": 1.03,
-      "recent_share": 0.0685
+      "recent_share": 0.0683
     },
     {
       "keyword": "control plane",
@@ -266,36 +268,36 @@
     },
     {
       "keyword": "tool",
-      "recent": 266,
-      "total": 267,
+      "recent": 267,
+      "total": 268,
       "burst_score": 1.02,
-      "recent_share": 0.4793
+      "recent_share": 0.4802
     },
     {
       "keyword": "context",
       "recent": 169,
       "total": 170,
       "burst_score": 1.02,
-      "recent_share": 0.3045
+      "recent_share": 0.304
     },
     {
       "keyword": "harness",
-      "recent": 521,
-      "total": 527,
+      "recent": 522,
+      "total": 528,
       "burst_score": 1.01,
-      "recent_share": 0.9387
+      "recent_share": 0.9388
     },
     {
       "keyword": "runtime",
-      "recent": 267,
-      "total": 271,
+      "recent": 268,
+      "total": 272,
       "burst_score": 1.01,
-      "recent_share": 0.4811
+      "recent_share": 0.482
     },
     {
       "keyword": "agent",
-      "recent": 553,
-      "total": 565,
+      "recent": 554,
+      "total": 566,
       "burst_score": 1.0,
       "recent_share": 0.9964
     },
@@ -304,7 +306,7 @@
       "recent": 43,
       "total": 44,
       "burst_score": 1.0,
-      "recent_share": 0.0775
+      "recent_share": 0.0773
     },
     {
       "keyword": "permission",
@@ -316,7 +318,7 @@
   ],
   "source_breakdown": {
     "arxiv": 419,
-    "doi": 143,
+    "doi": 144,
     "other": 7
   },
   "venues": [
@@ -353,6 +355,10 @@
       "papers": 2
     },
     {
+      "name": "Figshare",
+      "papers": 2
+    },
+    {
       "name": "CIKM 2026",
       "papers": 1
     },
@@ -375,16 +381,16 @@
     {
       "name": "2026 IEEE International Conference on Software Services Engineering (SSE)",
       "papers": 1
-    },
-    {
-      "name": "2025 IEEE 19th International Conference on Application of Information and Communication Technologies (AICT)",
-      "papers": 1
     }
   ],
   "gaps": {
     "thinnest_cells": [
       {
         "cell": "method/theory",
+        "papers": 1
+      },
+      {
+        "cell": "runtime/",
         "papers": 1
       },
       {
@@ -417,10 +423,6 @@
       },
       {
         "cell": "interface/method",
-        "papers": 4
-      },
-      {
-        "cell": "method/systems",
         "papers": 4
       }
     ],

@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-18  
-**Corpus:** 569 papers across 9 categories
+**Generated:** 2026-12-20  
+**Corpus:** 570 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Agent Runtimes & Harnesses | 476 |
+| 1 | Agent Runtimes & Harnesses | 477 |
 | 2 | Safety, Permissions & Sandboxing | 31 |
 | 3 | Methods & Architectures | 21 |
 | 4 | Interfaces & Meta-Access | 14 |
@@ -29,7 +29,7 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Runtime | 476 | 468 | 8 | +5750% | 98% | 39.0 |
+| Runtime | 477 | 469 | 8 | +5762% | 98% | 39.1 |
 | Safety | 31 | 28 | 1 | +2700% | 90% | 2.3 |
 | Interface | 14 | 11 | 1 | +1000% | 79% | 0.9 |
 | Application | 2 | 2 | 0 | — | 100% | 0.2 |
@@ -46,13 +46,13 @@
 | Cell | Papers |
 |------|--------:|
 | `method/theory` | 1 |
+| `runtime/` | 1 |
 | `application/method` | 2 |
 | `method/experiment` | 2 |
 | `survey/survey` | 2 |
 | `runtime/development` | 2 |
 | `orchestration/method` | 2 |
 | `context/systems` | 2 |
-| `safety/experiment` | 3 |
 
 ---
 
@@ -61,7 +61,7 @@
 
 ### Agent Runtimes & Harnesses (`runtime`)
 
-**Corpus size:** 476 papers
+**Corpus size:** 477 papers
 
 **Recent papers:**
 

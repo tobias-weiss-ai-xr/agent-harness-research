@@ -272,6 +272,20 @@
   "venue": ""
  },
  {
+  "title": "Replication artifact for \"Runtime access control for LLM agent tool calls: a semantic contract over object binding, credential lifecycle, and purpose\"",
+  "date": "2026-12",
+  "url": "https://doi.org/10.6084/m9.figshare.35385073",
+  "category": "runtime",
+  "subcategory": "",
+  "authors": [
+   "Youping Liu",
+   "Shuangmei Liu",
+   "Ying He"
+  ],
+  "abstract": "This archive contains the public evaluation artifacts behind the paper \"Runtime access control for LLM agent tool calls: a semantic contract over object binding, credential lifecycle, and purpose\" (submitted to Journal of Information Security and Applications). It includes: (1) the synthetic-world generator and calibrated population used across evaluations; (2) the independent differential oracle that derives ground-truth verdicts without importing the implementation; (3) the TLA+specification and TLC configuration for the 288-input model check; (4) the harnessinputs (scenarios, fixtures, preregistrations) for the rule-generated (E5), LLM-generated (E5b), third-party (E5c, two rounds) and in-the-loop LLM (E9) evaluations; and (5) the per-run logs backing every reported number (0% harm, 0% false rejection, 100% oracle agreement, per-layer attribution). The enforcement point's own decision kernel is not included under the operator's IP boundary; the semantic contract is independently encoded in the oracle, the TLA+ model, and the harness briefs, making the reported results externally checkable. All subjects and identifiers are synthetic; only the ODS schema and aggregate counts are real.",
+  "venue": "Figshare"
+ },
+ {
   "title": "The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Chat AI",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.08428",

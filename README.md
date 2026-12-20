@@ -153,14 +153,14 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**569 papers** across **9 categories**.  
+**570 papers** across **9 categories**.  
 Sources: **arXiv** 419 (74%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| runtime | **476** | 468 | ████████████ |
+| runtime | **477** | 469 | ████████████ |
 | safety | **31** | 28 | █░░░░░░░░░░░ |
 | method | **21** | 21 | █░░░░░░░░░░░ |
 | interface | **14** | 11 | █░░░░░░░░░░░ |
@@ -178,13 +178,13 @@ Sources: **arXiv** 419 (74%).
 | 2015 | 1 | █░░░░░░░░░░░ |
 | 2024 | 2 | █░░░░░░░░░░░ |
 | 2025 | 11 | █░░░░░░░░░░░ |
-| 2026 | 554 | ████████████ |
+| 2026 | 555 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Runtime | 476 | 39.0/mo | 98% | 5848 |
+| Runtime | 477 | 39.1/mo | 98% | 5861 |
 | Safety | 31 | 2.3/mo | 90% | 2790 |
 | Interface | 14 | 0.9/mo | 79% | 1079 |
 | Application | 2 | 0.2/mo | 100% | 100 |
@@ -201,11 +201,11 @@ Sources: **arXiv** 419 (74%).
 | orchestration | 38 | 1.03 |
 | control plane | 3 | 1.03 |
 | meta access | 1 | 1.03 |
-| tool | 266 | 1.02 |
+| tool | 267 | 1.02 |
 | context | 169 | 1.02 |
-| harness | 521 | 1.01 |
-| runtime | 267 | 1.01 |
-| agent | 553 | 1.0 |
+| harness | 522 | 1.01 |
+| runtime | 268 | 1.01 |
+| agent | 554 | 1.0 |
 
 ### Top venues
 
@@ -219,18 +219,18 @@ Sources: **arXiv** 419 (74%).
 | Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP) | 2 |
 | Research Square | 2 |
 | Conference on Empirical Methods in Natural Language Processing: System Demonstrations (EMNLP) | 2 |
+| Figshare | 2 |
 | CIKM 2026 | 1 |
-| SIGIR 2026 | 1 |
 
 ### Research gaps (thinnest cells)
 
 | Cell | Papers |
 |------|--------|
 | `method/theory` | 1 |
+| `runtime/` | 1 |
 | `application/method` | 2 |
 | `method/experiment` | 2 |
 | `survey/survey` | 2 |
-| `runtime/development` | 2 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 
