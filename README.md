@@ -227,10 +227,10 @@ Sources: **arXiv** 419 (74%).
 | Cell | Papers |
 |------|--------|
 | `method/theory` | 1 |
-| `runtime/` | 1 |
 | `application/method` | 2 |
 | `method/experiment` | 2 |
 | `survey/survey` | 2 |
+| `runtime/development` | 2 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 

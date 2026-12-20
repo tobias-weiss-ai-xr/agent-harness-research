@@ -75,6 +75,7 @@
 - [2026] **AI Harness Engineering for Cybersecurity: A Reference Architecture and Development Methodology** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202612.0388.v1)]
 - [2026] **Same model, different stack: does quantization format or inference runtime change the behaviour of a local LLM sales agent? A preregistered equivalence study** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/e7kbd)]
 - [2026] **Kinex: One Self-Improving Agent for Every Robot** *arXiv* [[paper](https://arxiv.org/abs/2612.12448)]
+- [2026] **Replication artifact for "Runtime access control for LLM agent tool calls: a semantic contract over object binding, credential lifecycle, and purpose"** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.35385073)]
 - [2026] **AgentOS: A Fault-Tolerant Runtime for Preventing Duplicate LLM Calls in Agentic Systems (code, harness, and data)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23926251)]
 - [2026] **Self-Driving ERP: An Autonomous Enterprise System Integrating Sixty AI Capabilities, from LLMs and RAG to AI Agents** *OSF Preprints (OSF Preprints)* [[paper](https://osf.io/vg8x9)]
 - [2026] **pycognition: A Dual-Process Cognitive Architecture Integrating Deterministic Procedural Execution and Deliberative LLM Synthesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23979551)]

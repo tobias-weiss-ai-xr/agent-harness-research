@@ -4,11 +4,11 @@
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
-      "subcategories": 8,
-      "total_cells": 72,
-      "filled_cells": 22,
-      "saturation": 30.6,
-      "empty_cells": 50
+      "subcategories": 7,
+      "total_cells": 63,
+      "filled_cells": 21,
+      "saturation": 33.3,
+      "empty_cells": 42
     },
     "analysis_window": {
       "last_12m_start": "2025-12"
@@ -26,8 +26,7 @@
     "survey": 2
   },
   "by_subcategory": {
-    "": 1,
-    "application": 214,
+    "application": 215,
     "development": 2,
     "experiment": 12,
     "method": 57,
@@ -44,7 +43,7 @@
   },
   "by_cell": {
     "runtime/systems": 252,
-    "runtime/application": 204,
+    "runtime/application": 205,
     "safety/method": 14,
     "safety/systems": 14,
     "method/method": 14,
@@ -63,8 +62,7 @@
     "runtime/development": 2,
     "orchestration/method": 2,
     "context/systems": 2,
-    "method/theory": 1,
-    "runtime/": 1
+    "method/theory": 1
   },
   "emerging_themes_12m": [
     {
@@ -390,10 +388,6 @@
         "papers": 1
       },
       {
-        "cell": "runtime/",
-        "papers": 1
-      },
-      {
         "cell": "application/method",
         "papers": 2
       },
@@ -423,6 +417,10 @@
       },
       {
         "cell": "interface/method",
+        "papers": 4
+      },
+      {
+        "cell": "method/systems",
         "papers": 4
       }
     ],
