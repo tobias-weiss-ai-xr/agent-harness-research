@@ -11,6 +11,8 @@ import datetime
 from pathlib import Path
 
 import pytest
+
+import research_config
 import yaml
 
 from hypothesis import given, strategies as st
@@ -189,7 +191,10 @@ def test_norm_arxiv_url_old_format():
 
 
 def test_classify_subcategory_no_rules():
-    assert ob.classify_subcategory("Title", "Abstract") == ""
+    cfg = research_config.load_config()
+    subs = research_config.get_subcategories(cfg)
+    expected_default = (subs[0]["id"] if isinstance(subs[0], dict) else subs[0]) if subs else ""
+    assert ob.classify_subcategory("Title", "Abstract") == expected_default
 
 
 def test_classify_subcategory_with_rules():
