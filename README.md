@@ -153,14 +153,14 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**570 papers** across **9 categories**.  
-Sources: **arXiv** 419 (74%).  
+**574 papers** across **9 categories**.  
+Sources: **arXiv** 421 (73%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| runtime | **477** | 469 | ████████████ |
+| runtime | **481** | 473 | ████████████ |
 | safety | **31** | 28 | █░░░░░░░░░░░ |
 | method | **21** | 21 | █░░░░░░░░░░░ |
 | interface | **14** | 11 | █░░░░░░░░░░░ |
@@ -178,13 +178,13 @@ Sources: **arXiv** 419 (74%).
 | 2015 | 1 | █░░░░░░░░░░░ |
 | 2024 | 2 | █░░░░░░░░░░░ |
 | 2025 | 11 | █░░░░░░░░░░░ |
-| 2026 | 555 | ████████████ |
+| 2026 | 559 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Runtime | 477 | 39.1/mo | 98% | 5861 |
+| Runtime | 481 | 39.4/mo | 98% | 5911 |
 | Safety | 31 | 2.3/mo | 90% | 2790 |
 | Interface | 14 | 0.9/mo | 79% | 1079 |
 | Application | 2 | 0.2/mo | 100% | 100 |
@@ -198,22 +198,22 @@ Sources: **arXiv** 419 (74%).
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| orchestration | 38 | 1.03 |
-| control plane | 3 | 1.03 |
-| meta access | 1 | 1.03 |
 | tool | 267 | 1.02 |
 | context | 169 | 1.02 |
-| harness | 522 | 1.01 |
-| runtime | 268 | 1.01 |
-| agent | 554 | 1.0 |
+| orchestration | 38 | 1.02 |
+| control plane | 3 | 1.02 |
+| meta access | 1 | 1.02 |
+| harness | 526 | 1.01 |
+| runtime | 272 | 1.01 |
+| agent | 558 | 1.0 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
 | arXiv (Cornell University) | 93 |
-| Zenodo (CERN European Organization for Nuclear Research) | 74 |
-| arXiv | 11 |
+| Zenodo (CERN European Organization for Nuclear Research) | 76 |
+| arXiv | 13 |
 | SSRN Electronic Journal | 10 |
 | Preprints.org | 7 |
 | Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP) | 2 |

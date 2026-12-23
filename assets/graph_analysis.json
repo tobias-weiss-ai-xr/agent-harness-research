@@ -119,21 +119,21 @@
   {
    "id": "runtime",
    "name": "Agent Runtimes & Harnesses",
-   "count": 477,
+   "count": 481,
    "trajectory": {
     "2025": 9,
-    "2026": 468
+    "2026": 472
    },
    "momentum": {
     "id": "runtime",
     "name": "Runtime",
-    "total": 477,
-    "recent": 469,
+    "total": 481,
+    "recent": 473,
     "prior": 8,
-    "growth_pct": 5762.5,
+    "growth_pct": 5812.5,
     "recent_share": 0.983,
-    "papers_per_month": 39.1,
-    "score": 5860.8
+    "papers_per_month": 39.4,
+    "score": 5910.8
    }
   },
   {
@@ -197,7 +197,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 57
+   "count": 61
   },
   {
    "id": "survey",
@@ -3014,6 +3014,26 @@
   [
    "2026-12",
    "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
    "systems"
   ],
   [
@@ -3074,11 +3094,11 @@
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 74
+   "papers": 76
   },
   {
    "name": "arXiv",
-   "papers": 11
+   "papers": 13
   },
   {
    "name": "SSRN Electronic Journal",
@@ -3131,58 +3151,58 @@
  ],
  "keyword_bursts": [
   {
-   "keyword": "orchestration",
-   "recent": 38,
-   "total": 38,
-   "burst_score": 1.03,
-   "recent_share": 0.0683
-  },
-  {
-   "keyword": "control plane",
-   "recent": 3,
-   "total": 3,
-   "burst_score": 1.03,
-   "recent_share": 0.0054
-  },
-  {
-   "keyword": "meta access",
-   "recent": 1,
-   "total": 1,
-   "burst_score": 1.03,
-   "recent_share": 0.0018
-  },
-  {
    "keyword": "tool",
    "recent": 267,
    "total": 268,
    "burst_score": 1.02,
-   "recent_share": 0.4802
+   "recent_share": 0.4768
   },
   {
    "keyword": "context",
    "recent": 169,
    "total": 170,
    "burst_score": 1.02,
-   "recent_share": 0.304
+   "recent_share": 0.3018
+  },
+  {
+   "keyword": "orchestration",
+   "recent": 38,
+   "total": 38,
+   "burst_score": 1.02,
+   "recent_share": 0.0679
+  },
+  {
+   "keyword": "control plane",
+   "recent": 3,
+   "total": 3,
+   "burst_score": 1.02,
+   "recent_share": 0.0054
+  },
+  {
+   "keyword": "meta access",
+   "recent": 1,
+   "total": 1,
+   "burst_score": 1.02,
+   "recent_share": 0.0018
   },
   {
    "keyword": "harness",
-   "recent": 522,
-   "total": 528,
+   "recent": 526,
+   "total": 532,
    "burst_score": 1.01,
-   "recent_share": 0.9388
+   "recent_share": 0.9393
   },
   {
    "keyword": "runtime",
-   "recent": 268,
-   "total": 272,
+   "recent": 272,
+   "total": 276,
    "burst_score": 1.01,
-   "recent_share": 0.482
+   "recent_share": 0.4857
   },
   {
    "keyword": "agent",
-   "recent": 554,
-   "total": 566,
+   "recent": 558,
+   "total": 570,
    "burst_score": 1.0,
    "recent_share": 0.9964
   },
@@ -3191,14 +3211,14 @@
    "recent": 43,
    "total": 44,
    "burst_score": 1.0,
-   "recent_share": 0.0773
+   "recent_share": 0.0768
   },
   {
    "keyword": "permission",
    "recent": 22,
    "total": 23,
    "burst_score": 0.98,
-   "recent_share": 0.0396
+   "recent_share": 0.0393
   }
  ]
 }

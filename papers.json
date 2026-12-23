@@ -286,6 +286,58 @@
   "venue": "Figshare"
  },
  {
+  "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.30014",
+  "category": "runtime",
+  "subcategory": "method",
+  "authors": [
+   "Xu Wenxin",
+   "Chen Jason Zhang",
+   "Xiao-Yong Wei"
+  ],
+  "abstract": "The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-sided. Co-optimization is difficult because the policy and harness control separate strategies, yet each update changes the problem faced by the other. In this paper, we cast their interaction as a common-payoff game in which each side is improved against the other's current configuration. The idealized fixed point of this coupling is a mutual best response, a Nash equilibrium of this game. We therefore introduce DuetHarness, which implements this coupling by alternating learned updates analogous to approximate best-response steps. With the policy frozen, the editor learns to revise the harness from rollout feedback; with the harness fixed, the policy adapts to it by training against both the current and historical harnesses. Across three agent benchmarks with Qwen3.5-9B, DuetHarness consistently outperforms the corresponding vanilla agent and strong baselines. Ablations show that these gains rely on the alternating co-optimization rather than simply optimizing both sides. Our code is available at https://github.com/wxxv/DuetHarness.",
+  "venue": "arXiv"
+ },
+ {
+  "title": "What Deterministic Runtime Verification Buys in an LLM Agent Pipeline: A Pre-registered Fault-Injection Study (replication package)",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25411480",
+  "category": "runtime",
+  "subcategory": "method",
+  "authors": [
+   "Hoan Huu Hoang",
+   "Manh Toan Nguyen"
+  ],
+  "abstract": "Replication package for the article What Deterministic Runtime Verification Buys in an LLM Agent Pipeline: A Pre-registered Fault-Injection Study (Hoang and Nguyen). It contains the four-stage LLM review-analysis pipeline, the deterministic runtime supervisor, the fault-injection and replay harness, the pre-registrations (frozen at the Git tags prereg-freeze and prereg-fl-freeze) with amendments A1–A15, every trial record, and the offline analysis scripts that regenerate every number in the article without model calls. Trial records hold the pipeline's outputs with Yelp business names and business/review identifiers, but no review text. The Yelp Open Dataset is not redistributed and remains under Yelp's own terms. Licenses: data and documentation CC BY 4.0 (LICENSE-DATA); source code MIT (LICENSE).",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "AI Governance Guardrails: a prototype for translating governance obligations into runtime guardrails for AI systems",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25417886",
+  "category": "runtime",
+  "subcategory": "method",
+  "authors": [
+   "Inderpreet Kaur"
+  ],
+  "abstract": "Research prototype that compiles AI governance obligations written in plain English (NIST AI RMF, OWASP Top 10 for LLM and Agentic Applications, NIST SSDF) into enforceable runtime guardrails for AI and agentic systems. Includes a Claude-based obligation compiler with deterministic validation, human review and drift detection; a Claude risk scorer with a transparent safety floor; approval tiers, a circuit breaker and an audit log; and an evaluation harness with 71 labelled agent actions.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.31933",
+  "category": "runtime",
+  "subcategory": "method",
+  "authors": [
+   "Wenhui Jin",
+   "孙吴同"
+  ],
+  "abstract": "Why do coding agents that saturate single-issue benchmarks drift over months of maintenance? We pair a single-practitioner study over 15 active months (18.44 GiB of Cursor, Claude Code, Codex, and Antigravity traces, N = 28 projects) with 210 controlled multi-repository runs and examine this gap through the verification-stopping asymmetry: harnesses return local execution errors automatically, yet stop once a model claims open-world completeness. In the field, 79.63% of surviving code files remain uncommitted (92.96% of LOC in two workspaces), and 3/16 tested projects contain 222 read_text()/markup pseudo-assertions (98.20% in two), co-edited in 54.05% of fix commits across both Git repos. Oversight splits between marathon continuation/approval prompts (+16.94 pp, q_BH = 0.0122) and 658 mostly clue-free challenges after completion claims, 39.21% preceding file edits (65.83% broken invariants in 120 LLM-coded rounds). Known-rule escape stays at 84%-86% under zero-hook prose rules, whereas an unsound hard gate led agents to rewrite 4/4 signature-migration tests into indirect calls that caught runtime mutations while evading AST checks. Seven stdlib skills and an outer-loop Merkle-bound gate (SK-02, 04, 07) reach 79.22% sampled blocking precision (30/30 gated hard alerts verified: 24 sampled, 6 exact-threshold; 65.21% volume-weighted across four skills) and 85.34% non-overlapping TPs unmatched by Ruff (LLM-drafted labels, ~10-30/699 two-author spot-checks). In 150 five-arm and 60 pre-specified 2 x 2 compaction-crossed runs (gemini-4-hydrogen-tiered-high), models pass 93.3%-100% of hidden tests whenever constraints remain derivable from disk or summaries (p_Holm = 1.0; +16%-17% net uncached, -8.6% to -15.1% gross KV-inclusive median tokens vs. 3-turn self-review); multi-cycle loss of chat-only constraints remains the untested frontier.",
+  "venue": "arXiv"
+ },
+ {
   "title": "The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Chat AI",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.08428",
