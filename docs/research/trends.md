@@ -1,15 +1,15 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-21  
-**Window:** since 2025-12 — 556 of 570 papers
+**Generated:** 2026-12-23  
+**Window:** since 2025-12 — 560 of 574 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| agent | 554 | 566 | 1.0× |
-| harness | 522 | 528 | 1.0× |
-| runtime | 268 | 272 | 1.0× |
+| agent | 558 | 570 | 1.0× |
+| harness | 526 | 532 | 1.0× |
+| runtime | 272 | 276 | 1.0× |
 | tool | 267 | 268 | 1.0× |
 | context | 169 | 170 | 1.0× |
 | sandbox | 43 | 44 | 1.0× |
@@ -23,7 +23,7 @@
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
 | `interface/method` | 4 | 4 | 100% |
-| `runtime/method` | 9 | 9 | 100% |
+| `runtime/method` | 13 | 13 | 100% |
 | `runtime/theory` | 9 | 9 | 100% |
 | `application/method` | 2 | 2 | 100% |
 | `evaluation/experiment` | 7 | 7 | 100% |
