@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-28  
-**Corpus:** 574 papers across 9 categories
+**Generated:** 2026-12-29  
+**Corpus:** 616 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Agent Runtimes & Harnesses | 481 |
+| 1 | Agent Runtimes & Harnesses | 522 |
 | 2 | Safety, Permissions & Sandboxing | 31 |
 | 3 | Methods & Architectures | 21 |
-| 4 | Interfaces & Meta-Access | 14 |
+| 4 | Interfaces & Meta-Access | 15 |
 | 5 | Evaluation & Benchmarks | 13 |
 | 6 | Context & State Management | 8 |
 | 7 | Applications | 2 |
 | 8 | Surveys & Taxonomies | 2 |
 
 **Time span:** 2013–2026 (median year 2024)
-**Dominant aspects:** Systems (272), Applications (215), Methods & Architectures (61)
+**Dominant aspects:** Systems (302), Applications (227), Methods & Architectures (61)
 
 ---
 
@@ -29,9 +29,9 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Runtime | 481 | 473 | 8 | +5812% | 98% | 39.4 |
+| Runtime | 522 | 514 | 8 | +6325% | 98% | 42.8 |
 | Safety | 31 | 28 | 1 | +2700% | 90% | 2.3 |
-| Interface | 14 | 11 | 1 | +1000% | 79% | 0.9 |
+| Interface | 15 | 12 | 1 | +1100% | 80% | 1.0 |
 | Application | 2 | 2 | 0 | — | 100% | 0.2 |
 | Context | 8 | 8 | 0 | — | 100% | 0.7 |
 | Evaluation | 13 | 13 | 0 | — | 100% | 1.1 |
@@ -61,7 +61,7 @@
 
 ### Agent Runtimes & Harnesses (`runtime`)
 
-**Corpus size:** 481 papers
+**Corpus size:** 522 papers
 
 **Recent papers:**
 
@@ -97,13 +97,13 @@
 
 ### Interfaces & Meta-Access (`interface`)
 
-**Corpus size:** 14 papers
+**Corpus size:** 15 papers
 
 **Recent papers:**
 
 - [2026-12] Digital Health Interventions for Substance Use Disorder: Findings from A Systematic Review (Pre — https://doi.org/10.2196/preprints.118664
+- [2026-12] Seq 727_ Primary Archival Provenance of the Late-March 2025 Fifteen-Sheet Analytical Survey on  — https://doi.org/10.5281/zenodo.25700334
 - [2026-11] The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Cha — https://arxiv.org/abs/2611.08428
-- [2026-11] Reducing Telecom AI Token and Compute Costs: Protected Incremental Inference for AT&T AI Gatewa — https://doi.org/10.5281/zenodo.24628017
 
 ---
 

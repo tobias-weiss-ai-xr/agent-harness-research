@@ -8887,7 +8887,7 @@
       "venue": "",
       "code_url": "",
       "project_url": "",
-      "abstract": "Domain specialization of LLM agents is usually framed as a weight-update problem: collect trajectories, run reinforcement learning (RL) or supervised fine-tuning (SFT), and deploy a new checkpoint. We study a complementary axis: evolving the \\textbf{agent harness}---the system prompt, tool schemas, skill library, and planning scaffolding---while keeping the policy frozen. We cast harness evolution as an RL-style outer loop and instantiate it with GEPA, a reflective evolutionary optimizer. The resulting harness adapters require no GPU training, are loadable per vertical domain, and compose with weight-based RL. Experiments with Codev, a Claude Code-style coding agent, on SWE-bench Verified, OfficeBench, and Terminal-Bench show a consistent pattern: weight updates give the strongest single-path gains, harness evolution recovers most of those gains at a small fraction of the compute, and combining both paths is best overall. We also analyze a failure mode of SFT-based specialization---shortened reasoning chains and increased truncation---and argue that harness adapters avoid it by construction. Our results position harness evolution as a practical, non-destructive complement to weight updates for vertical agents."
+      "abstract": "Domain specialization of LLM agents is usually framed as a weight-update problem: collect trajectories, run reinforcement learning (RL) or supervised fine-tuning (SFT), and deploy a new checkpoint. We study a complementary axis: evolving the agent harness---the system prompt, tool schemas, skill library, and planning scaffolding---while keeping the policy frozen. We cast harness evolution as an RL-style outer loop and instantiate it with GEPA, a reflective evolutionary optimizer. The resulting harness adapters require no GPU training, are loadable per vertical domain, and compose with weight-based RL. Experiments with Codev, a Claude Code-style coding agent, on SWE-bench Verified, OfficeBench, and Terminal-Bench show a consistent pattern: weight updates give the strongest single-path gains, harness evolution recovers most of those gains at a small fraction of the compute, and combining both paths is best overall. We also analyze a failure mode of SFT-based specialization---shortened reasoning chains and increased truncation---and argue that harness adapters avoid it by construction. Our results position harness evolution as a practical, non-destructive complement to weight updates for vertical agents."
     },
     {
       "title": "Timeline-Bench: Evaluating Agents on Realistic Video-Editing Tasks, from Raw Footage to Final Cut",
@@ -8910,7 +8910,7 @@
       "date": "2026-11",
       "url": "https://doi.org/10.5281/zenodo.24301372",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Gabriella Baris"
       ],
@@ -8922,7 +8922,7 @@
       "date": "2026-11",
       "url": "https://doi.org/10.5281/zenodo.24407235",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "LiquidAI"
       ],
@@ -8997,7 +8997,7 @@
       "date": "2026-11",
       "url": "https://doi.org/10.26434/chemrxiv.15012884/v1",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Jian Yang",
         "Bin Zheng",
@@ -9058,7 +9058,7 @@
       "venue": "",
       "code_url": "",
       "project_url": "",
-      "abstract": "Recent advances in Large Language Models (LLMs) have enabled AI systems to evolve beyond conventional question answering toward agents capable of performing complex, long-horizon tasks. Along with this development, agent improvement has expanded from temporal output refinement to persistent updates of models, harnesses, and further to the continuous adaptation of environments and learning conditions. Meanwhile, feedback acquisition, utilization, and evolution have become increasingly automated, enabling agents to guide subsequent improvements. However, sustained improvements in agent capabilities do not necessarily translate into enhanced abilities to generate further improvements. Recursive Self-Improvement extends the improvement to the mechanism responsible for producing subsequent improvements. Nevertheless, achieving reliable RSI remains challenging, particularly in identifying appropriate components for evolution and obtaining valid feedback signals to guide evolutionary updates. Inappropriate evolution targets and feedback sources may lead to ineffective modifications, capability degradation, and error accumulation. To systematically analyze these two challenges for reliable RSI, this survey introduces a two-axis taxonomy comprising \\textbf{What Improves} and \\textbf{Who Drives Improve}, characterizing agent evolution from the complementary perspectives of evolution targets and driving mechanisms. Building on this taxonomy, we organize existing studies into seven interrelated milestones, covering output refinement, foundation model training, agent harness evolution, environment synthesis, feedback automation, agent-environment co-evolution, and recursive self-improvement. Furthermore, we systematically review representative benchmarks, practical applications, and promising research opportunities toward reliable RSI."
+      "abstract": "Recent advances in Large Language Models (LLMs) have enabled AI systems to evolve beyond conventional question answering toward agents capable of performing complex, long-horizon tasks. Along with this development, agent improvement has expanded from temporal output refinement to persistent updates of models, harnesses, and further to the continuous adaptation of environments and learning conditions. Meanwhile, feedback acquisition, utilization, and evolution have become increasingly automated, enabling agents to guide subsequent improvements. However, sustained improvements in agent capabilities do not necessarily translate into enhanced abilities to generate further improvements. Recursive Self-Improvement extends the improvement to the mechanism responsible for producing subsequent improvements. Nevertheless, achieving reliable RSI remains challenging, particularly in identifying appropriate components for evolution and obtaining valid feedback signals to guide evolutionary updates. Inappropriate evolution targets and feedback sources may lead to ineffective modifications, capability degradation, and error accumulation. To systematically analyze these two challenges for reliable RSI, this survey introduces a two-axis taxonomy comprising What Improves and Who Drives Improve, characterizing agent evolution from the complementary perspectives of evolution targets and driving mechanisms. Building on this taxonomy, we organize existing studies into seven interrelated milestones, covering output refinement, foundation model training, agent harness evolution, environment synthesis, feedback automation, agent-environment co-evolution, and recursive self-improvement. Furthermore, we systematically review representative benchmarks, practical applications, and promising research opportunities toward reliable RSI."
     },
     {
       "title": "Agent Learning from Single-Feedback Deployment Experience",
@@ -9216,7 +9216,7 @@
       "date": "2026-12",
       "url": "https://doi.org/10.1016/j.jmsy.2026.12.011",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "JiaJun Tian",
         "Shaohua Huang",
@@ -9230,7 +9230,7 @@
       "date": "2026-10",
       "url": "https://doi.org/10.1109/iucc73305.2026.11842708",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Yue Tan",
         "Liwen Wang",
@@ -9244,7 +9244,7 @@
       "date": "2026-12",
       "url": "https://doi.org/10.6084/m9.figshare.35469625",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Kushal Subedi"
       ],
@@ -9256,7 +9256,7 @@
       "date": "2026-01",
       "url": "https://doi.org/10.2139/ssrn.7814139",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Saad Khalid"
       ],
@@ -9268,7 +9268,7 @@
       "date": "2026-12",
       "url": "https://arxiv.org/abs/2612.34437",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Fabio Aliberti",
         "Utkarsh Gupta",
@@ -9282,7 +9282,7 @@
       "date": "2026-11",
       "url": "https://doi.org/10.1109/icpads70961.2026.00030",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Junyu Ren",
         "Wensheng Gan",
@@ -9296,7 +9296,7 @@
       "date": "2026-12",
       "url": "https://doi.org/10.17605/osf.io/6x73j",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Diego Vinicius Araujo Rios"
       ],
@@ -9308,7 +9308,7 @@
       "date": "2026-12",
       "url": "https://doi.org/10.5281/zenodo.25690383",
       "category": "runtime",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Aleksandar Perisic"
       ],
@@ -9320,7 +9320,7 @@
       "date": "2026-12",
       "url": "https://doi.org/10.5281/zenodo.25700334",
       "category": "interface",
-      "subcategory": "",
+      "subcategory": "application",
       "authors": [
         "Yoko(洋子) Hasebe (長谷部)"
       ],

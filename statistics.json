@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 574,
+    "total_papers": 616,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -18,20 +18,20 @@
     "application": 2,
     "context": 8,
     "evaluation": 13,
-    "interface": 14,
+    "interface": 15,
     "method": 21,
     "orchestration": 2,
-    "runtime": 481,
+    "runtime": 522,
     "safety": 31,
     "survey": 2
   },
   "by_subcategory": {
-    "application": 215,
+    "application": 227,
     "development": 2,
     "experiment": 12,
     "method": 61,
     "survey": 2,
-    "systems": 272,
+    "systems": 302,
     "theory": 10
   },
   "by_year": {
@@ -39,16 +39,16 @@
     "2015": 1,
     "2024": 2,
     "2025": 11,
-    "2026": 559
+    "2026": 601
   },
   "by_cell": {
-    "runtime/systems": 252,
-    "runtime/application": 205,
+    "runtime/systems": 282,
+    "runtime/application": 216,
     "safety/method": 14,
     "safety/systems": 14,
     "method/method": 14,
     "runtime/method": 13,
-    "interface/application": 10,
+    "interface/application": 11,
     "runtime/theory": 9,
     "evaluation/experiment": 7,
     "evaluation/method": 6,
@@ -67,15 +67,15 @@
   "emerging_themes_12m": [
     {
       "keyword": "tool",
-      "papers": 267
+      "papers": 280
     },
     {
       "keyword": "context",
-      "papers": 169
+      "papers": 176
     },
     {
       "keyword": "orchestration",
-      "papers": 38
+      "papers": 43
     },
     {
       "keyword": "control plane",
@@ -87,19 +87,19 @@
     },
     {
       "keyword": "harness",
-      "papers": 526
+      "papers": 567
     },
     {
       "keyword": "runtime",
-      "papers": 272
+      "papers": 285
     },
     {
       "keyword": "agent",
-      "papers": 558
+      "papers": 600
     },
     {
       "keyword": "sandbox",
-      "papers": 43
+      "papers": 45
     },
     {
       "keyword": "permission",
@@ -110,13 +110,13 @@
     {
       "id": "runtime",
       "name": "Runtime",
-      "total": 481,
-      "recent": 473,
+      "total": 522,
+      "recent": 514,
       "prior": 8,
-      "growth_pct": 5812.5,
-      "recent_share": 0.983,
-      "papers_per_month": 39.4,
-      "score": 5910.8
+      "growth_pct": 6325.0,
+      "recent_share": 0.985,
+      "papers_per_month": 42.8,
+      "score": 6423.5
     },
     {
       "id": "safety",
@@ -132,13 +132,13 @@
     {
       "id": "interface",
       "name": "Interface",
-      "total": 14,
-      "recent": 11,
+      "total": 15,
+      "recent": 12,
       "prior": 1,
-      "growth_pct": 1000.0,
-      "recent_share": 0.786,
-      "papers_per_month": 0.9,
-      "score": 1078.6
+      "growth_pct": 1100.0,
+      "recent_share": 0.8,
+      "papers_per_month": 1.0,
+      "score": 1180.0
     },
     {
       "id": "application",
@@ -220,7 +220,7 @@
     "interface": {
       "2024": 2,
       "2025": 1,
-      "2026": 11
+      "2026": 12
     },
     "method": {
       "2026": 21
@@ -230,7 +230,7 @@
     },
     "runtime": {
       "2025": 9,
-      "2026": 472
+      "2026": 513
     },
     "safety": {
       "2013": 1,
@@ -245,78 +245,78 @@
   "keyword_bursts": [
     {
       "keyword": "tool",
-      "recent": 267,
-      "total": 268,
+      "recent": 280,
+      "total": 281,
       "burst_score": 1.02,
-      "recent_share": 0.4768
+      "recent_share": 0.4651
     },
     {
       "keyword": "context",
-      "recent": 169,
-      "total": 170,
+      "recent": 176,
+      "total": 177,
       "burst_score": 1.02,
-      "recent_share": 0.3018
+      "recent_share": 0.2924
     },
     {
       "keyword": "orchestration",
-      "recent": 38,
-      "total": 38,
+      "recent": 43,
+      "total": 43,
       "burst_score": 1.02,
-      "recent_share": 0.0679
+      "recent_share": 0.0714
     },
     {
       "keyword": "control plane",
       "recent": 3,
       "total": 3,
       "burst_score": 1.02,
-      "recent_share": 0.0054
+      "recent_share": 0.005
     },
     {
       "keyword": "meta access",
       "recent": 1,
       "total": 1,
       "burst_score": 1.02,
-      "recent_share": 0.0018
+      "recent_share": 0.0017
     },
     {
       "keyword": "harness",
-      "recent": 526,
-      "total": 532,
+      "recent": 567,
+      "total": 573,
       "burst_score": 1.01,
-      "recent_share": 0.9393
+      "recent_share": 0.9419
     },
     {
       "keyword": "runtime",
-      "recent": 272,
-      "total": 276,
+      "recent": 285,
+      "total": 289,
       "burst_score": 1.01,
-      "recent_share": 0.4857
+      "recent_share": 0.4734
     },
     {
       "keyword": "agent",
-      "recent": 558,
-      "total": 570,
+      "recent": 600,
+      "total": 612,
       "burst_score": 1.0,
-      "recent_share": 0.9964
+      "recent_share": 0.9967
     },
     {
       "keyword": "sandbox",
-      "recent": 43,
-      "total": 44,
+      "recent": 45,
+      "total": 46,
       "burst_score": 1.0,
-      "recent_share": 0.0768
+      "recent_share": 0.0748
     },
     {
       "keyword": "permission",
       "recent": 22,
       "total": 23,
       "burst_score": 0.98,
-      "recent_share": 0.0393
+      "recent_share": 0.0365
     }
   ],
   "source_breakdown": {
-    "arxiv": 421,
-    "doi": 146,
+    "arxiv": 452,
+    "doi": 157,
     "other": 7
   },
   "venues": [
@@ -326,19 +326,23 @@
     },
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 76
+      "papers": 80
     },
     {
       "name": "arXiv",
-      "papers": 13
+      "papers": 14
     },
     {
       "name": "SSRN Electronic Journal",
-      "papers": 10
+      "papers": 11
     },
     {
       "name": "Preprints.org",
       "papers": 7
+    },
+    {
+      "name": "Figshare",
+      "papers": 3
     },
     {
       "name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
@@ -353,7 +357,7 @@
       "papers": 2
     },
     {
-      "name": "Figshare",
+      "name": "Open Science Framework",
       "papers": 2
     },
     {
@@ -374,10 +378,6 @@
     },
     {
       "name": "Advances in Computational Intelligence and Robotics",
-      "papers": 1
-    },
-    {
-      "name": "2026 IEEE International Conference on Software Services Engineering (SSE)",
       "papers": 1
     }
   ],
@@ -505,6 +505,10 @@
       "papers": 3
     },
     {
+      "name": "Wenjie Wang",
+      "papers": 3
+    },
+    {
       "name": "Daniel Rosehill",
       "papers": 3
     },
@@ -542,10 +546,6 @@
     },
     {
       "name": "Aili Chen",
-      "papers": 2
-    },
-    {
-      "name": "Weiyuan Li",
       "papers": 2
     }
   ]

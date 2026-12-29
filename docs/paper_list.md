@@ -80,6 +80,11 @@
 - [2026] **Same model, different stack: does quantization format or inference runtime change the behaviour of a local LLM sales agent? A preregistered equivalence study** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/e7kbd)]
 - [2026] **Kinex: One Self-Improving Agent for Every Robot** *arXiv* [[paper](https://arxiv.org/abs/2612.12448)]
 - [2026] **Replication artifact for "Runtime access control for LLM agent tool calls: a semantic contract over object binding, credential lifecycle, and purpose"** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.35385073)]
+- [2026] **HARMAS: A harness-runtime-constrained LLM-enabled multi-agent framework for autonomous robotic assembly** *Journal of Manufacturing Systems* [[paper](https://doi.org/10.1016/j.jmsy.2026.12.011)]
+- [2026] **Replication Package: Precise but Incomplete — How Open-Weight LLM Agents Detect Java Code and Test Smells** *Figshare* [[paper](https://doi.org/10.6084/m9.figshare.35469625)]
+- [2026] **REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents** *arXiv* [[paper](https://arxiv.org/abs/2612.34437)]
+- [2026] **Which open-weights model should run a medical sales agent on a single 16 GB consumer GPU? A preregistered comparison of closing rate, compliance, humanization, latency and energy cost** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/6x73j)]
+- [2026] **Markdown Contracts and Mechanical Gates: Daemonless Multi-Vendor Coding Agents with Git Worktrees and Cross-Family Verification** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25690383)]
 - [2026] **AgentOS: A Fault-Tolerant Runtime for Preventing Duplicate LLM Calls in Agentic Systems (code, harness, and data)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23926251)]
 - [2026] **Self-Driving ERP: An Autonomous Enterprise System Integrating Sixty AI Capabilities, from LLMs and RAG to AI Agents** *OSF Preprints (OSF Preprints)* [[paper](https://osf.io/vg8x9)]
 - [2026] **pycognition: A Dual-Process Cognitive Architecture Integrating Deterministic Procedural Execution and Deliberative LLM Synthesis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23979551)]
@@ -105,6 +110,10 @@
 - [2026] **Deterministic Sub-Millisecond Policy Enforcement for Agentic Git Workflows** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24636053)]
 - [2026] **SudoBench: A Contextual Authorization Benchmark for LLM Agents** *arXiv* [[paper](https://arxiv.org/abs/2611.35886)]
 - [2026] **WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation** *arXiv* [[paper](https://arxiv.org/abs/2611.35783)]
+- [2026] **Human Before the Loop** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24301372)]
+- [2026] **LFM2.5-24B-A2B** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24407235)]
+- [2026] **ChemomHarness: An Extensible Research Infrastructure for Human-in-the-Loop Spectroscopic Modeling** *ChemRxiv* [[paper](https://doi.org/10.26434/chemrxiv.15012884/v1)]
+- [2026] **Harness Engineering for LLM Agents: A Survey** *IEEE International Conference on Parallel and Distributed Systems (ICPADS)* [[paper](https://doi.org/10.1109/icpads70961.2026.00030)]
 - [2026] **Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2610.06597)]
 - [2026] **Causal Improvement Graph for Agentic Harness Optimization** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2610.05039)]
 - [2026] **flink-agentic-tuner: an LLM agent that tunes and heals a Flink Kafka-to-Parquet pipeline** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23644211)]
@@ -126,6 +135,7 @@
 - [2026] **The ACS Project: Reasoning Substrate of Thinking Sands** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23681820)]
 - [2026] **Does an Agent's Identity Document Survive a New Model or Harness? Eight Preregistered Studies** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23653775)]
 - [2026] **DSTBench: Distributed Systems Traces-Driven Agentic Performance Debugging in Microservices** *IEEE International Conference on Cloud Engineering* [[paper](https://doi.org/10.1109/ic2e69790.2026.00031)]
+- [2026] **Self-Evolving Architecture Based on LLM Agents for Computing-Network Cloud Pool Operations and Maintenance** *International Conference on Ubiquitous Computing and Communications (IUCC)* [[paper](https://doi.org/10.1109/iucc73305.2026.11842708)]
 - [2026] **Ecdysis: Efficient and Effective Training of Runtime Harnesses for LLM Agents** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2609.11677)]
 - [2026] **HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2609.01437)]
 - [2026] **HARDE: Optimizing Agent Harnesses for Runtime Risk Detection and Execution Control** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2609.38291)]
@@ -275,6 +285,7 @@
 - [2026] **Environment Steering: Using Data Flow Control to Improve Agent Utility and Safety** *Workshop for Research on Agent Language Models (REALM)* [[paper](https://arxiv.org/abs/2609.35807)]
 - [2026] **Living-off-the-Agent, Enforcing MCP-to-Kernel Capability Boundaries: Cross-Layer Runtime Detection and Boundary Delimitation on Autonomous Coding Agents** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7777181)]
 - [2026] **A Survey of Security Threats and Defense Mechanisms for Local-first Agent Harnesses** *DOAJ (DOAJ: Directory of Open Access Journals)* [[paper](https://doaj.org/article/eac6bed57b88455e90eb25d4cd509565)]
+- [2026] **Semantic Write-XOR-Execute: Privilege-Ring Isolation and Verified State Promotion for Self-Configuring AI Agent Harnesses** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7814139)]
 
 ##### 2025
 
@@ -640,6 +651,7 @@
 
 ##### 2026
 
+- [2026] **Seq 727_ Primary Archival Provenance of the Late-March 2025 Fifteen-Sheet Analytical Survey on "Deep Research" Architectures: Prior-Art Benchmarking (2011–2025), Defensive Red-Teaming Quarantine, Multi-Jurisdictional IP Strategy (PCT, Copyright, Trade Secrets, and Defensive Publication), and Zero-Plate Human-in-Command Audit** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25700334)]
 - [2026] **Reducing Telecom AI Token and Compute Costs: Protected Incremental Inference for AT&T AI Gateway, Network Agents and Customer Care** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24628017)]
 - [2026] **No Data Centre Required: Adapting Open Models to Chitonga with Paid Bilingual Speakers, Printed Books and a Verifying Harness** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://huggingface.co/zamai-zambia/chitonga-chat-run3)]
 - [2026] **Technical Challenge to GitHub Users: Independently Test, Compare, and Try to Break the DAS Execution-Finality Architecture** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23201403)]

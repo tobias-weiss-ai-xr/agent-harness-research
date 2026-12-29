@@ -19636,12 +19636,12 @@ papers:
   abstract: 'Domain specialization of LLM agents is usually framed as a weight-update
     problem: collect trajectories, run reinforcement learning (RL) or supervised fine-tuning
     (SFT), and deploy a new checkpoint. We study a complementary axis: evolving the
-    \textbf{agent harness}---the system prompt, tool schemas, skill library, and planning
-    scaffolding---while keeping the policy frozen. We cast harness evolution as an
-    RL-style outer loop and instantiate it with GEPA, a reflective evolutionary optimizer.
-    The resulting harness adapters require no GPU training, are loadable per vertical
-    domain, and compose with weight-based RL. Experiments with Codev, a Claude Code-style
-    coding agent, on SWE-bench Verified, OfficeBench, and Terminal-Bench show a consistent
+    agent harness---the system prompt, tool schemas, skill library, and planning scaffolding---while
+    keeping the policy frozen. We cast harness evolution as an RL-style outer loop
+    and instantiate it with GEPA, a reflective evolutionary optimizer. The resulting
+    harness adapters require no GPU training, are loadable per vertical domain, and
+    compose with weight-based RL. Experiments with Codev, a Claude Code-style coding
+    agent, on SWE-bench Verified, OfficeBench, and Terminal-Bench show a consistent
     pattern: weight updates give the strongest single-path gains, harness evolution
     recovers most of those gains at a small fraction of the compute, and combining
     both paths is best overall. We also analyze a failure mode of SFT-based specialization---shortened
@@ -19682,7 +19682,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24301372
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Gabriella Baris
   abstract: 'Multipurpose AI agents come with many security risks, including prompt
@@ -19713,7 +19713,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.24407235
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - LiquidAI
   abstract: 'Preservation mirror. This Zenodo record is a long-term preservation mirror
@@ -19951,7 +19951,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.26434/chemrxiv.15012884/v1
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Jian Yang
   - Bin Zheng
@@ -20075,14 +20075,14 @@ papers:
     evolutionary updates. Inappropriate evolution targets and feedback sources may
     lead to ineffective modifications, capability degradation, and error accumulation.
     To systematically analyze these two challenges for reliable RSI, this survey introduces
-    a two-axis taxonomy comprising \textbf{What Improves} and \textbf{Who Drives Improve},
-    characterizing agent evolution from the complementary perspectives of evolution
-    targets and driving mechanisms. Building on this taxonomy, we organize existing
-    studies into seven interrelated milestones, covering output refinement, foundation
-    model training, agent harness evolution, environment synthesis, feedback automation,
-    agent-environment co-evolution, and recursive self-improvement. Furthermore, we
-    systematically review representative benchmarks, practical applications, and promising
-    research opportunities toward reliable RSI.
+    a two-axis taxonomy comprising What Improves and Who Drives Improve, characterizing
+    agent evolution from the complementary perspectives of evolution targets and driving
+    mechanisms. Building on this taxonomy, we organize existing studies into seven
+    interrelated milestones, covering output refinement, foundation model training,
+    agent harness evolution, environment synthesis, feedback automation, agent-environment
+    co-evolution, and recursive self-improvement. Furthermore, we systematically review
+    representative benchmarks, practical applications, and promising research opportunities
+    toward reliable RSI.
 - title: Agent Learning from Single-Feedback Deployment Experience
   date: 2026-11
   url: https://arxiv.org/abs/2611.35765
@@ -20361,7 +20361,7 @@ papers:
   date: 2026-12
   url: https://doi.org/10.1016/j.jmsy.2026.12.011
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - JiaJun Tian
   - Shaohua Huang
@@ -20373,7 +20373,7 @@ papers:
   date: 2026-10
   url: https://doi.org/10.1109/iucc73305.2026.11842708
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Yue Tan
   - Liwen Wang
@@ -20401,7 +20401,7 @@ papers:
   date: 2026-12
   url: https://doi.org/10.6084/m9.figshare.35469625
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Kushal Subedi
   abstract: 'This anonymized replication package accompanies the paper "Precise but
@@ -20424,7 +20424,7 @@ papers:
   date: 2026-01
   url: https://doi.org/10.2139/ssrn.7814139
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Saad Khalid
   abstract: ''
@@ -20434,7 +20434,7 @@ papers:
   date: 2026-12
   url: https://arxiv.org/abs/2612.34437
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Fabio Aliberti
   - Utkarsh Gupta
@@ -20461,7 +20461,7 @@ papers:
   date: 2026-11
   url: https://doi.org/10.1109/icpads70961.2026.00030
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Junyu Ren
   - Wensheng Gan
@@ -20488,7 +20488,7 @@ papers:
   date: 2026-12
   url: https://doi.org/10.17605/osf.io/6x73j
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Diego Vinicius Araujo Rios
   abstract: 'Small clinics that want to keep patient conversations on their own hardware
@@ -20512,7 +20512,7 @@ papers:
   date: 2026-12
   url: https://doi.org/10.5281/zenodo.25690383
   category: runtime
-  subcategory: ''
+  subcategory: application
   authors:
   - Aleksandar Perisic
   abstract: 'Repository-level Markdown instruction files (AGENTS.md, CLAUDE.md) have
@@ -20546,7 +20546,7 @@ papers:
   date: 2026-12
   url: https://doi.org/10.5281/zenodo.25700334
   category: interface
-  subcategory: ''
+  subcategory: application
   authors:
   - Yoko(洋子) Hasebe (長谷部)
   abstract: 'This working monograph archives via Zero-Plate text transcription and

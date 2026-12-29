@@ -60,22 +60,22 @@
   {
    "id": "interface",
    "name": "Interfaces & Meta-Access",
-   "count": 14,
+   "count": 15,
    "trajectory": {
     "2024": 2,
     "2025": 1,
-    "2026": 11
+    "2026": 12
    },
    "momentum": {
     "id": "interface",
     "name": "Interface",
-    "total": 14,
-    "recent": 11,
+    "total": 15,
+    "recent": 12,
     "prior": 1,
-    "growth_pct": 1000.0,
-    "recent_share": 0.786,
-    "papers_per_month": 0.9,
-    "score": 1078.6
+    "growth_pct": 1100.0,
+    "recent_share": 0.8,
+    "papers_per_month": 1.0,
+    "score": 1180.0
    }
   },
   {
@@ -119,21 +119,21 @@
   {
    "id": "runtime",
    "name": "Agent Runtimes & Harnesses",
-   "count": 481,
+   "count": 522,
    "trajectory": {
     "2025": 9,
-    "2026": 472
+    "2026": 513
    },
    "momentum": {
     "id": "runtime",
     "name": "Runtime",
-    "total": 481,
-    "recent": 473,
+    "total": 522,
+    "recent": 514,
     "prior": 8,
-    "growth_pct": 5812.5,
-    "recent_share": 0.983,
-    "papers_per_month": 39.4,
-    "score": 5910.8
+    "growth_pct": 6325.0,
+    "recent_share": 0.985,
+    "papers_per_month": 42.8,
+    "score": 6423.5
    }
   },
   {
@@ -182,7 +182,7 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 215
+   "count": 227
   },
   {
    "id": "development",
@@ -207,7 +207,7 @@
   {
    "id": "systems",
    "name": "Systems",
-   "count": 272
+   "count": 302
   },
   {
    "id": "theory",
@@ -389,6 +389,11 @@
   [
    "2026-01",
    "runtime",
+   "application"
+  ],
+  [
+   "2026-01",
+   "runtime",
    "development"
   ],
   [
@@ -1878,6 +1883,31 @@
   ],
   [
    "2026-09",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-09",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-09",
    "safety",
    "method"
   ],
@@ -2000,6 +2030,11 @@
    "2026-10",
    "method",
    "theory"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "application"
   ],
   [
    "2026-10",
@@ -2534,6 +2569,46 @@
   [
    "2026-10",
    "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-10",
+   "runtime",
    "theory"
   ],
   [
@@ -2729,7 +2804,87 @@
   [
    "2026-11",
    "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-11",
+   "runtime",
    "method"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-11",
+   "runtime",
+   "systems"
   ],
   [
    "2026-11",
@@ -2964,6 +3119,11 @@
   [
    "2026-12",
    "interface",
+   "application"
+  ],
+  [
+   "2026-12",
+   "interface",
    "method"
   ],
   [
@@ -2999,7 +3159,27 @@
   [
    "2026-12",
    "runtime",
-   "method"
+   "application"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "application"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "application"
   ],
   [
    "2026-12",
@@ -3030,6 +3210,36 @@
    "2026-12",
    "runtime",
    "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "systems"
   ],
   [
    "2026-12",
@@ -3094,19 +3304,23 @@
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 76
+   "papers": 80
   },
   {
    "name": "arXiv",
-   "papers": 13
+   "papers": 14
   },
   {
    "name": "SSRN Electronic Journal",
-   "papers": 10
+   "papers": 11
   },
   {
    "name": "Preprints.org",
    "papers": 7
+  },
+  {
+   "name": "Figshare",
+   "papers": 3
   },
   {
    "name": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
@@ -3121,7 +3335,7 @@
    "papers": 2
   },
   {
-   "name": "Figshare",
+   "name": "Open Science Framework",
    "papers": 2
   },
   {
@@ -3143,82 +3357,78 @@
   {
    "name": "Advances in Computational Intelligence and Robotics",
    "papers": 1
-  },
-  {
-   "name": "2026 IEEE International Conference on Software Services Engineering (SSE)",
-   "papers": 1
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "tool",
-   "recent": 267,
-   "total": 268,
+   "recent": 280,
+   "total": 281,
    "burst_score": 1.02,
-   "recent_share": 0.4768
+   "recent_share": 0.4651
   },
   {
    "keyword": "context",
-   "recent": 169,
-   "total": 170,
+   "recent": 176,
+   "total": 177,
    "burst_score": 1.02,
-   "recent_share": 0.3018
+   "recent_share": 0.2924
   },
   {
    "keyword": "orchestration",
-   "recent": 38,
-   "total": 38,
+   "recent": 43,
+   "total": 43,
    "burst_score": 1.02,
-   "recent_share": 0.0679
+   "recent_share": 0.0714
   },
   {
    "keyword": "control plane",
    "recent": 3,
    "total": 3,
    "burst_score": 1.02,
-   "recent_share": 0.0054
+   "recent_share": 0.005
   },
   {
    "keyword": "meta access",
    "recent": 1,
    "total": 1,
    "burst_score": 1.02,
-   "recent_share": 0.0018
+   "recent_share": 0.0017
   },
   {
    "keyword": "harness",
-   "recent": 526,
-   "total": 532,
+   "recent": 567,
+   "total": 573,
    "burst_score": 1.01,
-   "recent_share": 0.9393
+   "recent_share": 0.9419
   },
   {
    "keyword": "runtime",
-   "recent": 272,
-   "total": 276,
+   "recent": 285,
+   "total": 289,
    "burst_score": 1.01,
-   "recent_share": 0.4857
+   "recent_share": 0.4734
   },
   {
    "keyword": "agent",
-   "recent": 558,
-   "total": 570,
+   "recent": 600,
+   "total": 612,
    "burst_score": 1.0,
-   "recent_share": 0.9964
+   "recent_share": 0.9967
   },
   {
    "keyword": "sandbox",
-   "recent": 43,
-   "total": 44,
+   "recent": 45,
+   "total": 46,
    "burst_score": 1.0,
-   "recent_share": 0.0768
+   "recent_share": 0.0748
   },
   {
    "keyword": "permission",
    "recent": 22,
    "total": 23,
    "burst_score": 0.98,
-   "recent_share": 0.0393
+   "recent_share": 0.0365
   }
  ]
 }

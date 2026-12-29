@@ -1,19 +1,19 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-28  
-**Window:** since 2025-12 — 560 of 574 papers
+**Generated:** 2026-12-29  
+**Window:** since 2025-12 — 602 of 616 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| agent | 558 | 570 | 1.0× |
-| harness | 526 | 532 | 1.0× |
-| runtime | 272 | 276 | 1.0× |
-| tool | 267 | 268 | 1.0× |
-| context | 169 | 170 | 1.0× |
-| sandbox | 43 | 44 | 1.0× |
-| orchestration | 38 | 38 | 1.0× |
+| agent | 600 | 612 | 1.0× |
+| harness | 567 | 573 | 1.0× |
+| runtime | 285 | 289 | 1.0× |
+| tool | 280 | 281 | 1.0× |
+| context | 176 | 177 | 1.0× |
+| sandbox | 45 | 46 | 1.0× |
+| orchestration | 43 | 43 | 1.0× |
 | permission | 22 | 23 | 1.0× |
 | control plane | 3 | 3 | 1.0× |
 | meta access | 1 | 1 | 1.0× |
