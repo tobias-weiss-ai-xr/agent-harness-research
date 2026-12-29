@@ -119,21 +119,21 @@
   {
    "id": "runtime",
    "name": "Agent Runtimes & Harnesses",
-   "count": 522,
+   "count": 524,
    "trajectory": {
     "2025": 9,
-    "2026": 513
+    "2026": 515
    },
    "momentum": {
     "id": "runtime",
     "name": "Runtime",
-    "total": 522,
-    "recent": 514,
+    "total": 524,
+    "recent": 516,
     "prior": 8,
-    "growth_pct": 6325.0,
+    "growth_pct": 6350.0,
     "recent_share": 0.985,
-    "papers_per_month": 42.8,
-    "score": 6423.5
+    "papers_per_month": 43.0,
+    "score": 6448.5
    }
   },
   {
@@ -197,7 +197,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 61
+   "count": 63
   },
   {
    "id": "survey",
@@ -3219,6 +3219,16 @@
   [
    "2026-12",
    "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
+   "method"
+  ],
+  [
+   "2026-12",
+   "runtime",
    "systems"
   ],
   [
@@ -3304,11 +3314,11 @@
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 80
+   "papers": 81
   },
   {
    "name": "arXiv",
-   "papers": 14
+   "papers": 15
   },
   {
    "name": "SSRN Electronic Journal",
@@ -3362,24 +3372,24 @@
  "keyword_bursts": [
   {
    "keyword": "tool",
-   "recent": 280,
-   "total": 281,
+   "recent": 281,
+   "total": 282,
    "burst_score": 1.02,
-   "recent_share": 0.4651
+   "recent_share": 0.4652
   },
   {
    "keyword": "context",
-   "recent": 176,
-   "total": 177,
+   "recent": 177,
+   "total": 178,
    "burst_score": 1.02,
-   "recent_share": 0.2924
+   "recent_share": 0.293
   },
   {
    "keyword": "orchestration",
    "recent": 43,
    "total": 43,
    "burst_score": 1.02,
-   "recent_share": 0.0714
+   "recent_share": 0.0712
   },
   {
    "keyword": "control plane",
@@ -3397,22 +3407,22 @@
   },
   {
    "keyword": "harness",
-   "recent": 567,
-   "total": 573,
+   "recent": 569,
+   "total": 575,
    "burst_score": 1.01,
-   "recent_share": 0.9419
+   "recent_share": 0.9421
   },
   {
    "keyword": "runtime",
-   "recent": 285,
-   "total": 289,
+   "recent": 287,
+   "total": 291,
    "burst_score": 1.01,
-   "recent_share": 0.4734
+   "recent_share": 0.4752
   },
   {
    "keyword": "agent",
-   "recent": 600,
-   "total": 612,
+   "recent": 602,
+   "total": 614,
    "burst_score": 1.0,
    "recent_share": 0.9967
   },
@@ -3421,14 +3431,14 @@
    "recent": 45,
    "total": 46,
    "burst_score": 1.0,
-   "recent_share": 0.0748
+   "recent_share": 0.0745
   },
   {
    "keyword": "permission",
    "recent": 22,
    "total": 23,
    "burst_score": 0.98,
-   "recent_share": 0.0365
+   "recent_share": 0.0364
   }
  ]
 }

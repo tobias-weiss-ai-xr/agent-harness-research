@@ -153,14 +153,14 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**616 papers** across **9 categories**.  
-Sources: **arXiv** 452 (73%).  
+**618 papers** across **9 categories**.  
+Sources: **arXiv** 453 (73%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| runtime | **522** | 514 | ████████████ |
+| runtime | **524** | 516 | ████████████ |
 | safety | **31** | 28 | █░░░░░░░░░░░ |
 | method | **21** | 21 | █░░░░░░░░░░░ |
 | interface | **15** | 12 | █░░░░░░░░░░░ |
@@ -178,13 +178,13 @@ Sources: **arXiv** 452 (73%).
 | 2015 | 1 | █░░░░░░░░░░░ |
 | 2024 | 2 | █░░░░░░░░░░░ |
 | 2025 | 11 | █░░░░░░░░░░░ |
-| 2026 | 601 | ████████████ |
+| 2026 | 603 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Runtime | 522 | 42.8/mo | 98% | 6424 |
+| Runtime | 524 | 43.0/mo | 98% | 6448 |
 | Safety | 31 | 2.3/mo | 90% | 2790 |
 | Interface | 15 | 1.0/mo | 80% | 1180 |
 | Application | 2 | 0.2/mo | 100% | 100 |
@@ -198,22 +198,22 @@ Sources: **arXiv** 452 (73%).
 
 | Keyword | Papers | Burst |
 |---------|--------|-------|
-| tool | 280 | 1.02 |
-| context | 176 | 1.02 |
+| tool | 281 | 1.02 |
+| context | 177 | 1.02 |
 | orchestration | 43 | 1.02 |
 | control plane | 3 | 1.02 |
 | meta access | 1 | 1.02 |
-| harness | 567 | 1.01 |
-| runtime | 285 | 1.01 |
-| agent | 600 | 1.0 |
+| harness | 569 | 1.01 |
+| runtime | 287 | 1.01 |
+| agent | 602 | 1.0 |
 
 ### Top venues
 
 | Venue | Papers |
 |-------|--------|
 | arXiv (Cornell University) | 93 |
-| Zenodo (CERN European Organization for Nuclear Research) | 80 |
-| arXiv | 14 |
+| Zenodo (CERN European Organization for Nuclear Research) | 81 |
+| arXiv | 15 |
 | SSRN Electronic Journal | 11 |
 | Preprints.org | 7 |
 | Figshare | 3 |

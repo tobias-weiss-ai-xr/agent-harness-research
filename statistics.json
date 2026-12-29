@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 616,
+    "total_papers": 618,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -21,7 +21,7 @@
     "interface": 15,
     "method": 21,
     "orchestration": 2,
-    "runtime": 522,
+    "runtime": 524,
     "safety": 31,
     "survey": 2
   },
@@ -29,7 +29,7 @@
     "application": 227,
     "development": 2,
     "experiment": 12,
-    "method": 61,
+    "method": 63,
     "survey": 2,
     "systems": 302,
     "theory": 10
@@ -39,15 +39,15 @@
     "2015": 1,
     "2024": 2,
     "2025": 11,
-    "2026": 601
+    "2026": 603
   },
   "by_cell": {
     "runtime/systems": 282,
     "runtime/application": 216,
+    "runtime/method": 15,
     "safety/method": 14,
     "safety/systems": 14,
     "method/method": 14,
-    "runtime/method": 13,
     "interface/application": 11,
     "runtime/theory": 9,
     "evaluation/experiment": 7,
@@ -67,11 +67,11 @@
   "emerging_themes_12m": [
     {
       "keyword": "tool",
-      "papers": 280
+      "papers": 281
     },
     {
       "keyword": "context",
-      "papers": 176
+      "papers": 177
     },
     {
       "keyword": "orchestration",
@@ -87,15 +87,15 @@
     },
     {
       "keyword": "harness",
-      "papers": 567
+      "papers": 569
     },
     {
       "keyword": "runtime",
-      "papers": 285
+      "papers": 287
     },
     {
       "keyword": "agent",
-      "papers": 600
+      "papers": 602
     },
     {
       "keyword": "sandbox",
@@ -110,13 +110,13 @@
     {
       "id": "runtime",
       "name": "Runtime",
-      "total": 522,
-      "recent": 514,
+      "total": 524,
+      "recent": 516,
       "prior": 8,
-      "growth_pct": 6325.0,
+      "growth_pct": 6350.0,
       "recent_share": 0.985,
-      "papers_per_month": 42.8,
-      "score": 6423.5
+      "papers_per_month": 43.0,
+      "score": 6448.5
     },
     {
       "id": "safety",
@@ -230,7 +230,7 @@
     },
     "runtime": {
       "2025": 9,
-      "2026": 513
+      "2026": 515
     },
     "safety": {
       "2013": 1,
@@ -245,24 +245,24 @@
   "keyword_bursts": [
     {
       "keyword": "tool",
-      "recent": 280,
-      "total": 281,
+      "recent": 281,
+      "total": 282,
       "burst_score": 1.02,
-      "recent_share": 0.4651
+      "recent_share": 0.4652
     },
     {
       "keyword": "context",
-      "recent": 176,
-      "total": 177,
+      "recent": 177,
+      "total": 178,
       "burst_score": 1.02,
-      "recent_share": 0.2924
+      "recent_share": 0.293
     },
     {
       "keyword": "orchestration",
       "recent": 43,
       "total": 43,
       "burst_score": 1.02,
-      "recent_share": 0.0714
+      "recent_share": 0.0712
     },
     {
       "keyword": "control plane",
@@ -280,22 +280,22 @@
     },
     {
       "keyword": "harness",
-      "recent": 567,
-      "total": 573,
+      "recent": 569,
+      "total": 575,
       "burst_score": 1.01,
-      "recent_share": 0.9419
+      "recent_share": 0.9421
     },
     {
       "keyword": "runtime",
-      "recent": 285,
-      "total": 289,
+      "recent": 287,
+      "total": 291,
       "burst_score": 1.01,
-      "recent_share": 0.4734
+      "recent_share": 0.4752
     },
     {
       "keyword": "agent",
-      "recent": 600,
-      "total": 612,
+      "recent": 602,
+      "total": 614,
       "burst_score": 1.0,
       "recent_share": 0.9967
     },
@@ -304,19 +304,19 @@
       "recent": 45,
       "total": 46,
       "burst_score": 1.0,
-      "recent_share": 0.0748
+      "recent_share": 0.0745
     },
     {
       "keyword": "permission",
       "recent": 22,
       "total": 23,
       "burst_score": 0.98,
-      "recent_share": 0.0365
+      "recent_share": 0.0364
     }
   ],
   "source_breakdown": {
-    "arxiv": 452,
-    "doi": 157,
+    "arxiv": 453,
+    "doi": 158,
     "other": 7
   },
   "venues": [
@@ -326,11 +326,11 @@
     },
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 80
+      "papers": 81
     },
     {
       "name": "arXiv",
-      "papers": 14
+      "papers": 15
     },
     {
       "name": "SSRN Electronic Journal",
@@ -426,6 +426,12 @@
     ],
     "white_space": [
       {
+        "cell": "runtime/method",
+        "total": 15,
+        "recent": 15,
+        "recent_share": 1.0
+      },
+      {
         "cell": "safety/method",
         "total": 14,
         "recent": 14,
@@ -435,12 +441,6 @@
         "cell": "method/method",
         "total": 14,
         "recent": 14,
-        "recent_share": 1.0
-      },
-      {
-        "cell": "runtime/method",
-        "total": 13,
-        "recent": 13,
         "recent_share": 1.0
       },
       {

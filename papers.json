@@ -489,6 +489,32 @@
   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
  },
  {
+  "title": "Supplementary material for \"Reconstructing a Legacy Binary as Maintainable C with an LLM Agent: What Verification Must Catch\"",
+  "date": "2026-12",
+  "url": "https://doi.org/10.5281/zenodo.25477254",
+  "category": "runtime",
+  "subcategory": "method",
+  "authors": [
+   "Yong-Hyuk Kim"
+  ],
+  "abstract": "Supplementary material for the paper \"Reconstructing a Legacy Binary as Maintainable C with an LLM Agent: What Verification Must Catch\" (Yong-Hyuk Kim, Kwangwoon University). The paper reports a case study in which an LLM agent, directed by one person, reconstructed all 1,765 routines of the 16-bit DOS game Romance of the Three Kingdoms II (KOEI, English DOS release, 1991) as rewritten C. Seven oracles checked every step against an executable reference, built by static recompilation and itself checked against the original in DOSBox. The study evaluates these oracles with mutants, re-injected historical defects and held-out inputs; compares one-shot LLM translation and the Ghidra decompiler under the same oracles; and makes five maintenance changes to the reconstructed C. A partial replication rewrote the 160 game routines of a second program, Conflict: Middle East Political Simulator (1990), built with another compiler. Contents- rtk2_port.zip: the static recompiler, the runtime, all 1,765 rewritten routines, every oracle (lockstep, differential unit tests, context replay, strict mode, DOSBox check, byte map, objcmp) and the documentation, including docs/history.md, the written account of each package of the reconstruction.- rtk2_experiment.tar.gz: the study's experiments: the baseline packet generator and the subagents' instruction file, the candidate C of every baseline condition and run, mutation analysis, re-injected historical defects, held-out validation, readability measures, the subagents' token and time use, and exp/RESULTS.md with every table and how to rerun it.- conflict_supplement.zip: the second program: the reference builder, the 160 rewritten game routines, the oracles, the defect-injection experiment and its results, coverage and the held-out DOSBox check.- maint_supplement.zip (new in version 2): the five maintenance changes to the reconstructed C: their patches, the harness scripts that checked them, and the results.- README.md: how the packages fit together, and the SHA-256 digest of each package.- LICENSE.md: code under the MIT License; documentation and results under CC BY 4.0. Not includedNo game files, no text from the games and no recorded game states. Every build and run is rebuilt from the reader's own copy of the games, and the packages list the SHA-256 digests of the executables the study used. The table scripts run from the shipped results alone. Terms\"Rewritten\" means C written routine by routine by an LLM agent (Claude), directed by the author and accepted only when the oracles found no difference; it is not machine translation. VersionsVersion 2 adds maint_supplement.zip and updates the title to the paper's current title; the other packages are unchanged from version 1 (doi:10.5281/zenodo.25477255). README.md gives SHA-256 digests; the checksums Zenodo shows beside each file are MD5.",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
+  "date": "2026-12",
+  "url": "https://arxiv.org/abs/2612.41517",
+  "category": "runtime",
+  "subcategory": "method",
+  "authors": [
+   "Eyal Lenga",
+   "Roy Weiss",
+   "Yisroel Mirsky"
+  ],
+  "abstract": "Autonomous penetration-testing agents have shifted cyberattacks from human-guided workflows to near machine-speed campaigns. Powered by LLMs and tool-use harnesses, these agents probe, exploit, and move laterally around the clock across parallel workers at low marginal cost, while human defenders remain bound to slow, manual response. This creates a sharp asymmetry of speed and scale: offense scales rapidly and cheaply, whereas existing defenses (a single decoy host, isolated decoy copy, or static trap) are quickly exhausted or bypassed in a persistent campaign. We present AgentTreadmill, a network-level cyber deception framework for autonomous and multi-agent campaigns that prolongs intrusions to human timescales, expanding the defender response window while imposing economic deterrence. AgentTreadmill tackles two core challenges: (i) continuous engagement, by dynamically composing, deploying, and recycling real, diverse, exploitable hosts ahead of an attacker's frontier under bounded resources (the treadmill); and (ii) re-engagement, by distributing actionable references across the network that draw wandering agents back onto deceptive paths (the vector field). Across over 1,000 runtime hours on 25 sanitized VulnHub targets, AgentTreadmill cuts 24-hour attack success from 100% to 20% against single-agent PentestGPT and from 96% to 16% against multi-agent ARTEX, extending median time-to-compromise from 36 minutes to over 24 hours while raising attacker LLM inference costs by a median of 33x for PentestGPT and 18x for ARTEX (over 150x on individual targets), all on one modest VM with no defensive LLM in the loop. To enable contamination-free evaluation, we also expose pervasive LLM walkthrough memorization on public CTF benchmarks and introduce a sanitization methodology that eliminates it while preserving real exploitation chains.",
+  "venue": "arXiv"
+ },
+ {
   "title": "The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Chat AI",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.08428",

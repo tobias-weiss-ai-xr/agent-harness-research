@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-29  
-**Corpus:** 616 papers across 9 categories
+**Corpus:** 618 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Agent Runtimes & Harnesses | 522 |
+| 1 | Agent Runtimes & Harnesses | 524 |
 | 2 | Safety, Permissions & Sandboxing | 31 |
 | 3 | Methods & Architectures | 21 |
 | 4 | Interfaces & Meta-Access | 15 |
@@ -21,7 +21,7 @@
 | 8 | Surveys & Taxonomies | 2 |
 
 **Time span:** 2013–2026 (median year 2024)
-**Dominant aspects:** Systems (302), Applications (227), Methods & Architectures (61)
+**Dominant aspects:** Systems (302), Applications (227), Methods & Architectures (63)
 
 ---
 
@@ -29,7 +29,7 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Runtime | 522 | 514 | 8 | +6325% | 98% | 42.8 |
+| Runtime | 524 | 516 | 8 | +6350% | 98% | 43.0 |
 | Safety | 31 | 28 | 1 | +2700% | 90% | 2.3 |
 | Interface | 15 | 12 | 1 | +1100% | 80% | 1.0 |
 | Application | 2 | 2 | 0 | — | 100% | 0.2 |
@@ -61,7 +61,7 @@
 
 ### Agent Runtimes & Harnesses (`runtime`)
 
-**Corpus size:** 522 papers
+**Corpus size:** 524 papers
 
 **Recent papers:**
 
