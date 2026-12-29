@@ -45,6 +45,8 @@
 - [2026] **What Deterministic Runtime Verification Buys in an LLM Agent Pipeline: A Pre-registered Fault-Injection Study (replication package)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25411480)]
 - [2026] **AI Governance Guardrails: a prototype for translating governance obligations into runtime guardrails for AI systems** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25417886)]
 - [2026] **The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation** *arXiv* [[paper](https://arxiv.org/abs/2612.31933)]
+- [2026] **Supplementary material for "Reconstructing a Legacy Binary as Maintainable C with an LLM Agent: What Verification Must Catch"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25477254)]
+- [2026] **AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents** *arXiv* [[paper](https://arxiv.org/abs/2612.41517)]
 - [2026] **Can Coding Agents Sustain Continual Evolution without Forgetting?** [[paper](https://arxiv.org/abs/2611.03219)]
 - [2026] **Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents** [[paper](https://arxiv.org/abs/2610.32578)]
 - [2026] **Agent Harness Awareness: Turning Verified Telemetry into Operational Control for Tool-Using Agents** [[paper](https://arxiv.org/abs/2611.05391)]
