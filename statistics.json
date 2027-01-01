@@ -11,7 +11,7 @@
       "empty_cells": 42
     },
     "analysis_window": {
-      "last_12m_start": "2025-12"
+      "last_12m_start": "2026-01"
     }
   },
   "by_category": {
@@ -87,15 +87,15 @@
     },
     {
       "keyword": "harness",
-      "papers": 569
+      "papers": 568
     },
     {
       "keyword": "runtime",
-      "papers": 287
+      "papers": 286
     },
     {
       "keyword": "agent",
-      "papers": 602
+      "papers": 601
     },
     {
       "keyword": "sandbox",
@@ -111,12 +111,12 @@
       "id": "runtime",
       "name": "Runtime",
       "total": 524,
-      "recent": 516,
-      "prior": 8,
-      "growth_pct": 6350.0,
-      "recent_share": 0.985,
-      "papers_per_month": 43.0,
-      "score": 6448.5
+      "recent": 515,
+      "prior": 9,
+      "growth_pct": 5622.2,
+      "recent_share": 0.983,
+      "papers_per_month": 42.9,
+      "score": 5720.5
     },
     {
       "id": "safety",
@@ -248,21 +248,21 @@
       "recent": 281,
       "total": 282,
       "burst_score": 1.02,
-      "recent_share": 0.4652
+      "recent_share": 0.466
     },
     {
       "keyword": "context",
       "recent": 177,
       "total": 178,
       "burst_score": 1.02,
-      "recent_share": 0.293
+      "recent_share": 0.2935
     },
     {
       "keyword": "orchestration",
       "recent": 43,
       "total": 43,
       "burst_score": 1.02,
-      "recent_share": 0.0712
+      "recent_share": 0.0713
     },
     {
       "keyword": "control plane",
@@ -280,21 +280,21 @@
     },
     {
       "keyword": "harness",
-      "recent": 569,
+      "recent": 568,
       "total": 575,
       "burst_score": 1.01,
-      "recent_share": 0.9421
+      "recent_share": 0.942
     },
     {
       "keyword": "runtime",
-      "recent": 287,
+      "recent": 286,
       "total": 291,
       "burst_score": 1.01,
-      "recent_share": 0.4752
+      "recent_share": 0.4743
     },
     {
       "keyword": "agent",
-      "recent": 602,
+      "recent": 601,
       "total": 614,
       "burst_score": 1.0,
       "recent_share": 0.9967
@@ -304,14 +304,14 @@
       "recent": 45,
       "total": 46,
       "burst_score": 1.0,
-      "recent_share": 0.0745
+      "recent_share": 0.0746
     },
     {
       "keyword": "permission",
       "recent": 22,
       "total": 23,
       "burst_score": 0.98,
-      "recent_share": 0.0364
+      "recent_share": 0.0365
     }
   ],
   "source_breakdown": {

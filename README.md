@@ -160,7 +160,7 @@ Sources: **arXiv** 453 (73%).
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| runtime | **524** | 516 | ████████████ |
+| runtime | **524** | 515 | ████████████ |
 | safety | **31** | 28 | █░░░░░░░░░░░ |
 | method | **21** | 21 | █░░░░░░░░░░░ |
 | interface | **15** | 12 | █░░░░░░░░░░░ |
@@ -184,7 +184,7 @@ Sources: **arXiv** 453 (73%).
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Runtime | 524 | 43.0/mo | 98% | 6448 |
+| Runtime | 524 | 42.9/mo | 98% | 5720 |
 | Safety | 31 | 2.3/mo | 90% | 2790 |
 | Interface | 15 | 1.0/mo | 80% | 1180 |
 | Application | 2 | 0.2/mo | 100% | 100 |
@@ -203,9 +203,9 @@ Sources: **arXiv** 453 (73%).
 | orchestration | 43 | 1.02 |
 | control plane | 3 | 1.02 |
 | meta access | 1 | 1.02 |
-| harness | 569 | 1.01 |
-| runtime | 287 | 1.01 |
-| agent | 602 | 1.0 |
+| harness | 568 | 1.01 |
+| runtime | 286 | 1.01 |
+| agent | 601 | 1.0 |
 
 ### Top venues
 
@@ -232,7 +232,7 @@ Sources: **arXiv** 453 (73%).
 | `survey/survey` | 2 |
 | `runtime/development` | 2 |
 
-*Generated 2026-12 by `scripts/standard_stats.py`.*
+*Generated 2027-01 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 
